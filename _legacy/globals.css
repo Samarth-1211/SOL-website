@@ -1,0 +1,332 @@
+@import "tailwindcss";
+@import "lenis/dist/lenis.css";
+
+/* ------------------------------------------------------------------ */
+/*  SOL — design tokens                                                */
+/*                                                                     */
+/*  "Mono" theme: an editorial black & white system. Sections          */
+/*  alternate between night (near-black) and paper (warm white); the   */
+/*  only accent is stone — a quiet warm taupe — used for kickers,      */
+/*  hairlines and the italic serif accent. Liquid chrome (WebGL)       */
+/*  carries the energy instead of colour.                              */
+/*                                                                     */
+/*  The original showroom tokens (ink, espresso, gold…) are kept for   */
+/*  the legacy ShowroomHero and photographic moments.                  */
+/* ------------------------------------------------------------------ */
+@theme {
+  /* Mono */
+  --color-paper: #f4f2ee;
+  --color-paper-2: #e9e5de;
+  --color-night: #0b0b0c;
+  --color-night-2: #161618;
+  --color-smoke: #2a2a2d;
+  --color-ash: #5e5b56;
+  --color-stone: #8c857a;
+  --color-mist: #c9c4bb;
+
+  /* Showroom (legacy / photography) */
+  --color-ink: #0b0705;
+  --color-espresso: #150e0a;
+  --color-umber: #22170f;
+  --color-cocoa: #3b2a1f;
+  --color-cognac: #7a4a2a;
+  --color-cream: #f2e7d4;
+  --color-sand: #d9c5a4;
+  --color-gold: #cf9c61;
+  --color-gold-soft: #e7c393;
+  --color-amber: #ff9d42;
+
+  --ease-luxe: cubic-bezier(0.22, 1, 0.36, 1);
+  --ease-silk: cubic-bezier(0.65, 0, 0.35, 1);
+
+  --tracking-luxe: 0.18em;
+  --tracking-wide-luxe: 0.32em;
+}
+
+/* Layout modes — keep in sync with STACK_MQ in src/lib/media.ts. */
+@custom-variant stack (@media (max-width: 1023.98px) and (orientation: portrait));
+@custom-variant wide (@media not all and (max-width: 1023.98px) and (orientation: portrait));
+
+@theme inline {
+  --font-display: var(--font-newsreader), "Times New Roman", serif;
+  --font-sans: var(--font-manrope), ui-sans-serif, system-ui, sans-serif;
+  --font-grotesk: var(--font-archivo), "Arial Narrow", ui-sans-serif, sans-serif;
+}
+
+:root {
+  --gutter: clamp(20px, 5.6vw, 104px);
+  --header-h: clamp(68px, 5.2vw, 92px);
+  color-scheme: light;
+}
+
+html {
+  background: var(--color-paper);
+}
+
+html.is-loading,
+html.is-loading body {
+  overflow: hidden;
+}
+
+body {
+  background: var(--color-paper);
+  color: var(--color-night);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: var(--color-night);
+  color: var(--color-paper);
+}
+
+:focus-visible {
+  outline: 1.5px solid var(--color-stone);
+  outline-offset: 4px;
+}
+
+/* ------------------------------------------------------------------ */
+/*  Utilities                                                          */
+/* ------------------------------------------------------------------ */
+
+@utility px-gutter {
+  padding-inline: var(--gutter);
+}
+
+/* Display type: a refined, variable-width grotesk in capitals.
+   Animate --wdth (62–125) on the element or any descendant to stretch it
+   (re-declared on descendants so a child's --wdth takes effect). */
+@utility font-poster {
+  font-family: var(--font-grotesk);
+  font-weight: 640;
+  font-variation-settings: "wdth" var(--wdth, 100);
+  letter-spacing: -0.03em;
+  word-spacing: 0.08em;
+  line-height: 0.9;
+  text-transform: uppercase;
+  & * {
+    font-variation-settings: "wdth" var(--wdth, 100);
+  }
+}
+
+/* The editorial accent: a lowercase italic serif dropped into display
+   lines (e.g. "THE drop"). Replaces colour as the emphasis device. */
+@utility accent-serif {
+  font-family: var(--font-display);
+  font-style: italic;
+  font-weight: 380;
+  text-transform: none;
+  letter-spacing: -0.02em;
+  word-spacing: normal;
+  font-variation-settings: normal !important;
+}
+
+/* Outlined display text. */
+@utility text-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px currentColor;
+}
+
+/* Brushed-satin black surface with a slow sheen (buttons, preloader). */
+@utility bg-satin {
+  background-color: var(--color-night);
+  background-image: linear-gradient(
+    110deg,
+    transparent 30%,
+    rgba(255, 255, 255, 0.09) 45%,
+    rgba(255, 255, 255, 0.02) 55%,
+    transparent 70%
+  );
+  background-size: 250% 100%;
+  animation: satin 6s var(--ease-silk) infinite;
+}
+
+@keyframes satin {
+  0%,
+  20% {
+    background-position: 120% 50%;
+  }
+  80%,
+  100% {
+    background-position: -120% 50%;
+  }
+}
+
+/* Molten-gold text (legacy showroom accent). */
+@utility text-gilded {
+  background-image: linear-gradient(
+    100deg,
+    #a7703e 0%,
+    #d6a46b 22%,
+    #f3d6a8 42%,
+    #e2b47c 52%,
+    #c48b52 70%,
+    #9d6838 100%
+  );
+  background-size: 240% 100%;
+  background-position: 100% 50%;
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+  animation: gold-sheen 7s var(--ease-silk) infinite;
+}
+
+@keyframes gold-sheen {
+  0%,
+  15% {
+    background-position: 100% 50%;
+  }
+  55%,
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Hover "roll" — label slides up and a duplicate rolls in from below. */
+.roll {
+  position: relative;
+  display: inline-flex;
+  overflow: hidden;
+  line-height: 1.25;
+}
+.roll > span {
+  display: block;
+  transition: transform 0.6s var(--ease-luxe);
+}
+.roll > span + span {
+  position: absolute;
+  inset: 0;
+  transform: translateY(105%);
+}
+.group:hover .roll > span:first-child,
+.group:focus-visible .roll > span:first-child {
+  transform: translateY(-105%);
+}
+.group:hover .roll > span + span,
+.group:focus-visible .roll > span + span {
+  transform: translateY(0);
+}
+
+/* Film grain — dark speckle multiplied over the paper so gradients never band. */
+.grain {
+  pointer-events: none;
+  position: fixed;
+  inset: -50%;
+  z-index: 90;
+  width: 200%;
+  height: 200%;
+  opacity: 0.06;
+  mix-blend-mode: multiply;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0.3 0 0 0 0 0.2 0 0 0 0 0.35 0 0 0 0.9 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain 0.9s steps(6) infinite;
+}
+
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  20% { transform: translate(-4%, 3%); }
+  40% { transform: translate(3%, -5%); }
+  60% { transform: translate(-6%, -2%); }
+  80% { transform: translate(5%, 4%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* Infinite CSS marquee (used where scroll-velocity control isn't needed). */
+@keyframes marquee {
+  from { transform: translate3d(0, 0, 0); }
+  to { transform: translate3d(-50%, 0, 0); }
+}
+.animate-marquee {
+  animation: marquee var(--marquee-s, 28s) linear infinite;
+}
+
+/* Animated hairline ring (inputs) — a single light glint orbits the border. */
+@property --angle {
+  syntax: "<angle>";
+  initial-value: 0deg;
+  inherits: false;
+}
+.ring-sheen {
+  --angle: 0deg;
+  background:
+    linear-gradient(var(--ring-fill, var(--color-night)), var(--ring-fill, var(--color-night))) padding-box,
+    conic-gradient(
+        from var(--angle),
+        rgba(255, 255, 255, 0.12),
+        rgba(255, 255, 255, 0.12) 70%,
+        rgba(255, 255, 255, 0.85) 85%,
+        rgba(255, 255, 255, 0.12)
+      )
+      border-box;
+  border: 1px solid transparent;
+  animation: spin-angle 6s linear infinite;
+}
+@keyframes spin-angle {
+  to { --angle: 360deg; }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Legacy showroom hero framing (ShowroomHero.tsx)                    */
+/* ------------------------------------------------------------------ */
+@media (min-width: 1024px) and (min-aspect-ratio: 3/2) {
+  .hero-media {
+    inset: auto 0 4.5% auto;
+    height: min(88%, 49.5vw);
+    aspect-ratio: 1672 / 941;
+    -webkit-mask-image:
+      linear-gradient(90deg, transparent 0%, #000 17%),
+      linear-gradient(0deg, transparent 0%, #000 12%),
+      linear-gradient(180deg, transparent 0%, #000 6%);
+    -webkit-mask-composite: source-in;
+    mask-image:
+      linear-gradient(90deg, transparent 0%, #000 17%),
+      linear-gradient(0deg, transparent 0%, #000 12%),
+      linear-gradient(180deg, transparent 0%, #000 6%);
+    mask-composite: intersect;
+  }
+}
+@media (max-width: 1023.98px) and (orientation: portrait) {
+  .hero-media {
+    --a: max(47svh, 322px);
+    --hi: max(calc((100svh - var(--a)) / 0.632), calc(100vw / 0.5631));
+    inset: auto;
+    top: calc(var(--a) - var(--hi) * 0.368);
+    left: calc((100vw - var(--hi) * 0.5631) * 0.32);
+    width: calc(var(--hi) * 0.5631);
+    height: var(--hi);
+    -webkit-mask-image: linear-gradient(180deg, transparent 0%, #000 12%);
+    mask-image: linear-gradient(180deg, transparent 0%, #000 12%);
+  }
+}
+
+/* Failsafe: if JS never runs, the preloader removes itself. */
+.preloader {
+  animation: preloader-failsafe 0s linear 6s forwards;
+}
+@keyframes preloader-failsafe {
+  to {
+    visibility: hidden;
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .grain,
+  .text-gilded,
+  .bg-satin,
+  .animate-marquee,
+  .ring-sheen {
+    animation: none;
+  }
+  .roll > span {
+    transition: none;
+  }
+}
+
+@keyframes chip-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+}

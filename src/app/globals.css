@@ -1,0 +1,268 @@
+@import "tailwindcss";
+
+/* ------------------------------------------------------------------ */
+/*  SOL — design tokens                                                */
+/*                                                                     */
+/*  A quiet retail system in the spirit of H&M / COS / Zara:           */
+/*  white canvas, near-black type, one warm sand surface tone that     */
+/*  echoes the hero photography, hairline borders. No gradients,       */
+/*  no saturated colour — the photography carries the mood.            */
+/* ------------------------------------------------------------------ */
+@theme {
+  --color-canvas: #ffffff;
+  --color-ink: #141414;
+  --color-muted: #6b6762;
+  --color-line: #e4e0da;
+  --color-sand: #f3efe9;
+  --color-sand-2: #e9e3da;
+  --color-placeholder: #ece8e2;
+
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@theme inline {
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+}
+
+:root {
+  --header-h: 64px;
+}
+
+html {
+  background: var(--color-canvas);
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--color-canvas);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+::selection {
+  background: var(--color-ink);
+  color: var(--color-canvas);
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-ink);
+  outline-offset: 2px;
+}
+
+/* Page container — one consistent gutter across the site. */
+@utility container-x {
+  width: 100%;
+  max-width: 1600px;
+  margin-inline: auto;
+  padding-inline: 16px;
+  @media (min-width: 768px) {
+    padding-inline: 32px;
+  }
+  @media (min-width: 1280px) {
+    padding-inline: 48px;
+  }
+}
+
+/* Small uppercase label used for kickers and section eyebrows. */
+@utility eyebrow {
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+/* Horizontal scroll rail with snap and no visible scrollbar. */
+@utility rail {
+  display: grid;
+  grid-auto-flow: column;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+  & > * {
+    scroll-snap-align: start;
+  }
+}
+
+/* Underline that grows on hover — used for text links. */
+@utility link-underline {
+  background-image: linear-gradient(currentColor, currentColor);
+  background-size: 0% 1px;
+  background-position: 0 100%;
+  background-repeat: no-repeat;
+  transition: background-size 0.3s var(--ease-out-soft);
+  &:hover,
+  &:focus-visible {
+    background-size: 100% 1px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Motion — see components/motion/Motion.tsx                          */
+/* ------------------------------------------------------------------ */
+/* Lenis owns scrolling when active. */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+html.lenis {
+  scroll-behavior: auto;
+}
+.lenis.lenis-stopped {
+  overflow: clip;
+}
+.lenis [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+
+/* Hidden start states, only while motion is on (set by an inline script). */
+html.motion [data-intro],
+html.motion [data-reveal],
+html.motion [data-reveal-stagger],
+html.motion [data-reveal-text],
+html.motion [data-reveal-image] {
+  visibility: hidden;
+}
+
+/* Route change: a soft fade, opacity only (no transform → fixed/sticky children unaffected). */
+@keyframes page-in {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.page-in {
+  animation: page-in 0.6s var(--ease-out-soft) both;
+}
+
+/* Home teaser: runway lines that keep travelling towards the viewer. */
+@keyframes runway-travel {
+  from {
+    background-position: 0 0;
+  }
+  to {
+    background-position: 0 120px;
+  }
+}
+
+/* ------------------------------------------------------------------ */
+/*  Living mannequin — product photos that turn and breathe            */
+/* ------------------------------------------------------------------ */
+/* Card: front "orbits" away and the back view turns in (hover / tap). */
+.m-front,
+.m-back {
+  transition:
+    opacity 0.7s var(--ease-out-soft),
+    transform 0.9s var(--ease-out-soft),
+    filter 0.7s var(--ease-out-soft);
+}
+.m-back {
+  opacity: 0;
+  transform: translateX(6%) scale(1.04);
+  filter: blur(4px);
+}
+.m-card[data-turned] .m-front {
+  opacity: 0;
+  transform: translateX(-6%) scale(1.04);
+  filter: blur(4px);
+}
+.m-card[data-turned] .m-back {
+  opacity: 1;
+  transform: none;
+  filter: none;
+}
+/* A soft band of light passes across the figure as it turns. */
+.m-sweep {
+  pointer-events: none;
+  background: linear-gradient(100deg, transparent 35%, rgb(255 255 255 / 0.32) 50%, transparent 65%);
+  transform: translateX(-130%);
+  transition: transform 1.1s var(--ease-out-soft);
+}
+.m-card[data-turned] .m-sweep {
+  transform: translateX(130%);
+}
+@media (hover: hover) {
+  .m-card:hover .m-front {
+    opacity: 0;
+    transform: translateX(-6%) scale(1.04);
+    filter: blur(4px);
+  }
+  .m-card:hover .m-back {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+  .m-card:hover .m-sweep {
+    transform: translateX(130%);
+  }
+  .m-card:hover .m-chip {
+    opacity: 1;
+    transform: none;
+  }
+}
+
+/* Product page: a slow, barely-there breath from the feet up. */
+@keyframes breathe {
+  0%,
+  100% {
+    transform: scale(1) translateY(0);
+  }
+  50% {
+    transform: scale(1.014) translateY(-0.4%);
+  }
+}
+.m-breathe {
+  transform-origin: 50% 100%;
+  animation: breathe 6.5s ease-in-out infinite;
+}
+
+/* The Ramp intro: a drop of ink running down the scroll cue. */
+@keyframes ramp-scroll {
+  from {
+    transform: translateY(-100%);
+  }
+  to {
+    transform: translateY(200%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  *,
+  *::before,
+  *::after {
+    transition-duration: 0.01ms !important;
+    animation-duration: 0.01ms !important;
+    /* Infinite loops at 0.01ms would jitter — run them once and stop. */
+    animation-iteration-count: 1 !important;
+  }
+}
+
+@keyframes fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes toast-in {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}

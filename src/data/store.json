@@ -1,0 +1,2819 @@
+{
+  "palette": [
+    {
+      "name": "Black",
+      "hex": "#141414"
+    },
+    {
+      "name": "Jet Black",
+      "hex": "#0c0c0c"
+    },
+    {
+      "name": "Charcoal",
+      "hex": "#3a3a3c"
+    },
+    {
+      "name": "Graphite",
+      "hex": "#4a4847"
+    },
+    {
+      "name": "Slate",
+      "hex": "#4d5566"
+    },
+    {
+      "name": "Slate Blue",
+      "hex": "#5a6b82"
+    },
+    {
+      "name": "Steel Blue",
+      "hex": "#7f97a6"
+    },
+    {
+      "name": "Navy",
+      "hex": "#1f2a44"
+    },
+    {
+      "name": "White",
+      "hex": "#f6f5f1"
+    },
+    {
+      "name": "Ivory",
+      "hex": "#efe9dc"
+    },
+    {
+      "name": "Cream",
+      "hex": "#ebe2cf"
+    },
+    {
+      "name": "Ecru",
+      "hex": "#e4dac6"
+    },
+    {
+      "name": "Stone",
+      "hex": "#cbbfa8"
+    },
+    {
+      "name": "Beige",
+      "hex": "#d6c4a3"
+    },
+    {
+      "name": "Beige Check",
+      "hex": "#c9b48f"
+    },
+    {
+      "name": "Khaki",
+      "hex": "#8b7a5a"
+    },
+    {
+      "name": "Sage",
+      "hex": "#a5b39a"
+    },
+    {
+      "name": "Washed Sage",
+      "hex": "#b7bea6"
+    },
+    {
+      "name": "Mint",
+      "hex": "#c6dccd"
+    },
+    {
+      "name": "Seafoam",
+      "hex": "#bcd3c8"
+    },
+    {
+      "name": "Grey Green",
+      "hex": "#8d958a"
+    },
+    {
+      "name": "Olive",
+      "hex": "#5d6340"
+    },
+    {
+      "name": "Olive Gold",
+      "hex": "#9a8f45"
+    },
+    {
+      "name": "Forest Green",
+      "hex": "#2f4a36"
+    },
+    {
+      "name": "Bottle Green",
+      "hex": "#21402f"
+    },
+    {
+      "name": "Lime",
+      "hex": "#cfe36d"
+    },
+    {
+      "name": "Pale Blue",
+      "hex": "#c4d4e6"
+    },
+    {
+      "name": "Sky Blue",
+      "hex": "#a9c4e2"
+    },
+    {
+      "name": "Light Blue",
+      "hex": "#b8cbe0"
+    },
+    {
+      "name": "Periwinkle",
+      "hex": "#9fa9d8"
+    },
+    {
+      "name": "Light Grey",
+      "hex": "#c9c9c6"
+    },
+    {
+      "name": "Grey",
+      "hex": "#a2a2a0"
+    },
+    {
+      "name": "Washed Grey",
+      "hex": "#8f8c86"
+    },
+    {
+      "name": "Washed White",
+      "hex": "#dcdad3"
+    },
+    {
+      "name": "Washed Black",
+      "hex": "#35363a"
+    },
+    {
+      "name": "Washed Green",
+      "hex": "#3f6a45"
+    },
+    {
+      "name": "Red",
+      "hex": "#c8242b"
+    },
+    {
+      "name": "Brick",
+      "hex": "#b4574b"
+    },
+    {
+      "name": "Maroon",
+      "hex": "#6b1f27"
+    },
+    {
+      "name": "Rust",
+      "hex": "#7c3f22"
+    },
+    {
+      "name": "Brown",
+      "hex": "#6a4a33"
+    },
+    {
+      "name": "Mocha",
+      "hex": "#7a5a43"
+    },
+    {
+      "name": "Orange",
+      "hex": "#e8784a"
+    },
+    {
+      "name": "Coral",
+      "hex": "#ef7c71"
+    },
+    {
+      "name": "Peach",
+      "hex": "#e8b49d"
+    },
+    {
+      "name": "Pink",
+      "hex": "#e79bb5"
+    },
+    {
+      "name": "Blush",
+      "hex": "#efc0c0"
+    },
+    {
+      "name": "Dusty Rose",
+      "hex": "#c99aa5"
+    },
+    {
+      "name": "Mauve",
+      "hex": "#9c7c88"
+    },
+    {
+      "name": "Lilac",
+      "hex": "#b7a3d6"
+    },
+    {
+      "name": "Plum",
+      "hex": "#4b1d4f"
+    },
+    {
+      "name": "Yellow",
+      "hex": "#ecc95a"
+    },
+    {
+      "name": "Butter Yellow",
+      "hex": "#f0d48a"
+    },
+    {
+      "name": "Mustard",
+      "hex": "#d2a12a"
+    },
+    {
+      "name": "Ochre",
+      "hex": "#c08a2c"
+    }
+  ],
+  "categories": [
+    {
+      "slug": "shirts",
+      "label": "Shirts",
+      "department": "clothing",
+      "price": 1899,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Cut from soft, breathable cotton with a clean collar and a regular fit that works tucked or untucked.",
+      "details": [
+        "Premium cotton",
+        "Regular fit",
+        "Button-through front",
+        "Machine wash cold"
+      ],
+      "cover": "flame-print-shirt-black",
+      "aliases": [
+        "Shirts"
+      ]
+    },
+    {
+      "slug": "t-shirts",
+      "label": "T-Shirts & Tanks",
+      "department": "clothing",
+      "price": 1199,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Heavyweight washed jersey with a relaxed, boxy shape and dropped armholes.",
+      "details": [
+        "100% cotton jersey",
+        "Garment washed",
+        "Relaxed fit",
+        "Machine wash cold, inside out"
+      ],
+      "cover": "paris-graffiti-sleeveless-tee-washed-green",
+      "aliases": [
+        "T-Shirts"
+      ]
+    },
+    {
+      "slug": "sweatshirts",
+      "label": "Sweatshirts",
+      "department": "clothing",
+      "price": 2299,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Brushed-back fleece crew with ribbed cuffs and hem — warm, soft and made to be worn on repeat.",
+      "details": [
+        "Cotton-rich fleece",
+        "Relaxed fit",
+        "Ribbed crew neck, cuffs and hem",
+        "Machine wash cold, inside out"
+      ],
+      "cover": "baroque-print-sweatshirt-red",
+      "aliases": [
+        "Sweatshirts"
+      ]
+    },
+    {
+      "slug": "hoodies",
+      "label": "Hoodies",
+      "department": "clothing",
+      "price": 2799,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Heavyweight hoodie with a lined hood, kangaroo pocket and an oversized, dropped-shoulder fit.",
+      "details": [
+        "Heavyweight cotton fleece",
+        "Oversized fit",
+        "Lined hood, kangaroo pocket",
+        "Machine wash cold, inside out"
+      ],
+      "cover": "chain-graphic-hoodie-black",
+      "aliases": [
+        "Hoodies"
+      ]
+    },
+    {
+      "slug": "pullovers",
+      "label": "Pullovers & Knits",
+      "department": "clothing",
+      "price": 2499,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "A soft knit layer with a half-zip or polo collar — smart enough for the office, easy at the weekend.",
+      "details": [
+        "Soft knit",
+        "Regular fit",
+        "Ribbed cuffs and hem",
+        "Hand wash or gentle machine wash"
+      ],
+      "cover": "half-zip-pullover-olive",
+      "aliases": [
+        "Pullovers"
+      ]
+    },
+    {
+      "slug": "joggers",
+      "label": "Joggers & Track Pants",
+      "department": "clothing",
+      "price": 1999,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Relaxed track pants with an elasticated drawstring waist, side pockets and a straight, easy leg.",
+      "details": [
+        "Durable woven or knit fabric",
+        "Relaxed straight leg",
+        "Elasticated drawstring waist",
+        "Machine wash cold"
+      ],
+      "cover": "side-stripe-track-pants-olive-gold",
+      "aliases": [
+        "Lowers"
+      ]
+    },
+    {
+      "slug": "trousers",
+      "label": "Trousers",
+      "department": "clothing",
+      "price": 2199,
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "description": "Wide, fluid trousers with a comfortable waistband and a clean drape to the shoe.",
+      "details": [
+        "Soft drape fabric",
+        "Wide leg",
+        "Comfort waistband",
+        "Machine wash cold"
+      ],
+      "cover": "wide-leg-trousers-navy",
+      "aliases": [
+        "Pants"
+      ]
+    },
+    {
+      "slug": "sneakers",
+      "label": "Sneakers",
+      "department": "footwear",
+      "price": 3999,
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "description": "Everyday sneakers built for comfort.",
+      "details": [],
+      "image": "/images/categories/sneakers.jpg",
+      "aliases": []
+    },
+    {
+      "slug": "loafers",
+      "label": "Loafers",
+      "department": "footwear",
+      "price": 3999,
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "description": "Smart slip-on loafers.",
+      "details": [],
+      "image": "/images/categories/loafers.jpg",
+      "aliases": []
+    },
+    {
+      "slug": "boots",
+      "label": "Boots",
+      "department": "footwear",
+      "price": 4999,
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "description": "Boots made to last.",
+      "details": [],
+      "image": "/images/categories/boots.jpg",
+      "aliases": []
+    },
+    {
+      "slug": "belts",
+      "label": "Belts",
+      "department": "accessories",
+      "price": 1290,
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "description": "Leather belts.",
+      "details": [],
+      "image": "/images/categories/belts.jpg",
+      "aliases": []
+    },
+    {
+      "slug": "bags",
+      "label": "Bags",
+      "department": "accessories",
+      "price": 4990,
+      "sizes": [
+        "One Size"
+      ],
+      "description": "Bags for every day and away.",
+      "details": [],
+      "image": "/images/categories/bags.jpg",
+      "aliases": []
+    },
+    {
+      "slug": "eyewear",
+      "label": "Sunglasses",
+      "department": "accessories",
+      "price": 1990,
+      "sizes": [
+        "One Size"
+      ],
+      "description": "Sunglasses with UV400 lenses.",
+      "details": [],
+      "image": "/images/categories/eyewear.jpg",
+      "aliases": []
+    }
+  ],
+  "products": [
+    {
+      "slug": "script-print-shirt-black",
+      "name": "Script Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/script-print-shirt-black-1.jpg",
+        "/images/products/script-print-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/1",
+      "price": 1300
+    },
+    {
+      "slug": "classic-cotton-shirt-slate",
+      "name": "Classic Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Slate",
+          "hex": "#4d5566"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-shirt-slate-1.jpg",
+        "/images/products/classic-cotton-shirt-slate-2.jpg"
+      ],
+      "source": "Shirts/2"
+    },
+    {
+      "slug": "tropical-print-resort-shirt-red",
+      "name": "Tropical Print Resort Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c8242b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/tropical-print-resort-shirt-red-1.jpg",
+        "/images/products/tropical-print-resort-shirt-red-2.jpg"
+      ],
+      "source": "Shirts/3"
+    },
+    {
+      "slug": "essential-oxford-shirt-white",
+      "name": "Essential Oxford Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/essential-oxford-shirt-white-1.jpg",
+        "/images/products/essential-oxford-shirt-white-2.jpg"
+      ],
+      "source": "Shirts/4"
+    },
+    {
+      "slug": "linen-blend-shirt-sage",
+      "name": "Linen-Blend Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Sage",
+          "hex": "#a5b39a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/linen-blend-shirt-sage-1.jpg",
+        "/images/products/linen-blend-shirt-sage-2.jpg"
+      ],
+      "source": "Shirts/5"
+    },
+    {
+      "slug": "classic-cotton-shirt-navy",
+      "name": "Classic Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-shirt-navy-1.jpg",
+        "/images/products/classic-cotton-shirt-navy-2.jpg"
+      ],
+      "source": "Shirts/6"
+    },
+    {
+      "slug": "cotton-pocket-shirt-stone",
+      "name": "Cotton Pocket Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Stone",
+          "hex": "#cbbfa8"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cotton-pocket-shirt-stone-1.jpg",
+        "/images/products/cotton-pocket-shirt-stone-2.jpg"
+      ],
+      "source": "Shirts/7"
+    },
+    {
+      "slug": "classic-cotton-shirt-charcoal",
+      "name": "Classic Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Charcoal",
+          "hex": "#3a3a3c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-shirt-charcoal-1.jpg",
+        "/images/products/classic-cotton-shirt-charcoal-2.jpg"
+      ],
+      "source": "Shirts/8"
+    },
+    {
+      "slug": "linen-blend-shirt-ecru",
+      "name": "Linen-Blend Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Ecru",
+          "hex": "#e4dac6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/linen-blend-shirt-ecru-1.jpg",
+        "/images/products/linen-blend-shirt-ecru-2.jpg"
+      ],
+      "source": "Shirts/9"
+    },
+    {
+      "slug": "embroidered-motif-shirt-pale-blue",
+      "name": "Embroidered Motif Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Pale Blue",
+          "hex": "#c4d4e6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-motif-shirt-pale-blue-1.jpg",
+        "/images/products/embroidered-motif-shirt-pale-blue-2.jpg"
+      ],
+      "source": "Shirts/10"
+    },
+    {
+      "slug": "embroidered-motif-shirt-mint",
+      "name": "Embroidered Motif Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Mint",
+          "hex": "#c6dccd"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-motif-shirt-mint-1.jpg",
+        "/images/products/embroidered-motif-shirt-mint-2.jpg"
+      ],
+      "source": "Shirts/11"
+    },
+    {
+      "slug": "textured-weave-shirt-charcoal",
+      "name": "Textured Weave Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Charcoal",
+          "hex": "#3a3a3c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/textured-weave-shirt-charcoal-1.jpg",
+        "/images/products/textured-weave-shirt-charcoal-2.jpg"
+      ],
+      "source": "Shirts/12"
+    },
+    {
+      "slug": "cotton-pocket-shirt-navy",
+      "name": "Cotton Pocket Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cotton-pocket-shirt-navy-1.jpg",
+        "/images/products/cotton-pocket-shirt-navy-2.jpg"
+      ],
+      "source": "Shirts/13"
+    },
+    {
+      "slug": "embroidered-motif-shirt-cream",
+      "name": "Embroidered Motif Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Cream",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-motif-shirt-cream-1.jpg",
+        "/images/products/embroidered-motif-shirt-cream-2.jpg"
+      ],
+      "source": "Shirts/14"
+    },
+    {
+      "slug": "embroidered-motif-shirt-sky-blue",
+      "name": "Embroidered Motif Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Sky Blue",
+          "hex": "#a9c4e2"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-motif-shirt-sky-blue-1.jpg",
+        "/images/products/embroidered-motif-shirt-sky-blue-2.jpg"
+      ],
+      "source": "Shirts/15"
+    },
+    {
+      "slug": "slim-fit-oxford-shirt-pink",
+      "name": "Slim Fit Oxford Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Pink",
+          "hex": "#e79bb5"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-oxford-shirt-pink-1.jpg",
+        "/images/products/slim-fit-oxford-shirt-pink-2.jpg"
+      ],
+      "source": "Shirts/16"
+    },
+    {
+      "slug": "slim-fit-oxford-shirt-navy",
+      "name": "Slim Fit Oxford Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-oxford-shirt-navy-1.jpg",
+        "/images/products/slim-fit-oxford-shirt-navy-2.jpg"
+      ],
+      "source": "Shirts/17"
+    },
+    {
+      "slug": "embroidered-motif-shirt-grey",
+      "name": "Embroidered Motif Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Grey",
+          "hex": "#a2a2a0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-motif-shirt-grey-1.jpg",
+        "/images/products/embroidered-motif-shirt-grey-2.jpg"
+      ],
+      "source": "Shirts/18"
+    },
+    {
+      "slug": "mini-motif-print-shirt-light-blue",
+      "name": "Mini Motif Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Light Blue",
+          "hex": "#b8cbe0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/mini-motif-print-shirt-light-blue-1.jpg",
+        "/images/products/mini-motif-print-shirt-light-blue-2.jpg"
+      ],
+      "source": "Shirts/19"
+    },
+    {
+      "slug": "script-print-shirt-navy",
+      "name": "Script Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/script-print-shirt-navy-1.jpg",
+        "/images/products/script-print-shirt-navy-2.jpg"
+      ],
+      "source": "Shirts/20"
+    },
+    {
+      "slug": "twill-overshirt-khaki",
+      "name": "Twill Overshirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Khaki",
+          "hex": "#8b7a5a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/twill-overshirt-khaki-1.jpg",
+        "/images/products/twill-overshirt-khaki-2.jpg"
+      ],
+      "source": "Shirts/21"
+    },
+    {
+      "slug": "short-sleeve-textured-shirt-light-grey",
+      "name": "Short Sleeve Textured Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Light Grey",
+          "hex": "#c9c9c6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/short-sleeve-textured-shirt-light-grey-1.jpg",
+        "/images/products/short-sleeve-textured-shirt-light-grey-2.jpg"
+      ],
+      "source": "Shirts/22"
+    },
+    {
+      "slug": "textured-weave-shirt-graphite",
+      "name": "Textured Weave Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Graphite",
+          "hex": "#4a4847"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/textured-weave-shirt-graphite-1.jpg",
+        "/images/products/textured-weave-shirt-graphite-2.jpg"
+      ],
+      "source": "Shirts/23"
+    },
+    {
+      "slug": "classic-cotton-shirt-rust",
+      "name": "Classic Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Rust",
+          "hex": "#7c3f22"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-shirt-rust-1.jpg",
+        "/images/products/classic-cotton-shirt-rust-2.jpg"
+      ],
+      "source": "Shirts/24"
+    },
+    {
+      "slug": "oxford-button-down-shirt-butter-yellow",
+      "name": "Oxford Button-Down Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Butter Yellow",
+          "hex": "#f0d48a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/oxford-button-down-shirt-butter-yellow-1.jpg",
+        "/images/products/oxford-button-down-shirt-butter-yellow-2.jpg"
+      ],
+      "source": "Shirts/25"
+    },
+    {
+      "slug": "slim-fit-poplin-shirt-orange",
+      "name": "Slim Fit Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Orange",
+          "hex": "#e8784a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-poplin-shirt-orange-1.jpg",
+        "/images/products/slim-fit-poplin-shirt-orange-2.jpg"
+      ],
+      "source": "Shirts/26"
+    },
+    {
+      "slug": "washed-twill-shirt-olive",
+      "name": "Washed Twill Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/washed-twill-shirt-olive-1.jpg",
+        "/images/products/washed-twill-shirt-olive-2.jpg"
+      ],
+      "source": "Shirts/27"
+    },
+    {
+      "slug": "slim-fit-poplin-shirt-blush",
+      "name": "Slim Fit Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Blush",
+          "hex": "#efc0c0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-poplin-shirt-blush-1.jpg",
+        "/images/products/slim-fit-poplin-shirt-blush-2.jpg"
+      ],
+      "source": "Shirts/28"
+    },
+    {
+      "slug": "fine-check-shirt-dusty-rose",
+      "name": "Fine Check Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Dusty Rose",
+          "hex": "#c99aa5"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/fine-check-shirt-dusty-rose-1.jpg",
+        "/images/products/fine-check-shirt-dusty-rose-2.jpg"
+      ],
+      "source": "Shirts/29"
+    },
+    {
+      "slug": "linen-blend-shirt-yellow",
+      "name": "Linen-Blend Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Yellow",
+          "hex": "#ecc95a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/linen-blend-shirt-yellow-1.jpg",
+        "/images/products/linen-blend-shirt-yellow-2.jpg"
+      ],
+      "source": "Shirts/30"
+    },
+    {
+      "slug": "fine-stripe-shirt-periwinkle",
+      "name": "Fine Stripe Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Periwinkle",
+          "hex": "#9fa9d8"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/fine-stripe-shirt-periwinkle-1.jpg",
+        "/images/products/fine-stripe-shirt-periwinkle-2.jpg"
+      ],
+      "source": "Shirts/31"
+    },
+    {
+      "slug": "slim-fit-poplin-shirt-bottle-green",
+      "name": "Slim Fit Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Bottle Green",
+          "hex": "#21402f"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-poplin-shirt-bottle-green-1.jpg",
+        "/images/products/slim-fit-poplin-shirt-bottle-green-2.jpg"
+      ],
+      "source": "Shirts/32"
+    },
+    {
+      "slug": "slim-fit-poplin-shirt-ochre",
+      "name": "Slim Fit Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Ochre",
+          "hex": "#c08a2c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-poplin-shirt-ochre-1.jpg",
+        "/images/products/slim-fit-poplin-shirt-ochre-2.jpg"
+      ],
+      "source": "Shirts/33"
+    },
+    {
+      "slug": "relaxed-linen-shirt-peach",
+      "name": "Relaxed Linen Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Peach",
+          "hex": "#e8b49d"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-linen-shirt-peach-1.jpg",
+        "/images/products/relaxed-linen-shirt-peach-2.jpg"
+      ],
+      "source": "Shirts/34"
+    },
+    {
+      "slug": "essential-poplin-shirt-black",
+      "name": "Essential Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/essential-poplin-shirt-black-1.jpg",
+        "/images/products/essential-poplin-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/35"
+    },
+    {
+      "slug": "patch-pocket-shirt-seafoam",
+      "name": "Patch Pocket Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Seafoam",
+          "hex": "#bcd3c8"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/patch-pocket-shirt-seafoam-1.jpg",
+        "/images/products/patch-pocket-shirt-seafoam-2.jpg"
+      ],
+      "source": "Shirts/36"
+    },
+    {
+      "slug": "satin-finish-shirt-plum",
+      "name": "Satin Finish Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Plum",
+          "hex": "#4b1d4f"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/satin-finish-shirt-plum-1.jpg",
+        "/images/products/satin-finish-shirt-plum-2.jpg"
+      ],
+      "source": "Shirts/37"
+    },
+    {
+      "slug": "oxford-button-down-shirt-sky-blue",
+      "name": "Oxford Button-Down Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Sky Blue",
+          "hex": "#a9c4e2"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/oxford-button-down-shirt-sky-blue-1.jpg",
+        "/images/products/oxford-button-down-shirt-sky-blue-2.jpg"
+      ],
+      "source": "Shirts/38"
+    },
+    {
+      "slug": "slim-fit-poplin-shirt-lime",
+      "name": "Slim Fit Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Lime",
+          "hex": "#cfe36d"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-poplin-shirt-lime-1.jpg",
+        "/images/products/slim-fit-poplin-shirt-lime-2.jpg"
+      ],
+      "source": "Shirts/39"
+    },
+    {
+      "slug": "slim-fit-poplin-shirt-coral",
+      "name": "Slim Fit Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Coral",
+          "hex": "#ef7c71"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/slim-fit-poplin-shirt-coral-1.jpg",
+        "/images/products/slim-fit-poplin-shirt-coral-2.jpg"
+      ],
+      "source": "Shirts/40"
+    },
+    {
+      "slug": "leaf-print-shirt-ivory",
+      "name": "Leaf Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Ivory",
+          "hex": "#efe9dc"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/leaf-print-shirt-ivory-1.jpg",
+        "/images/products/leaf-print-shirt-ivory-2.jpg"
+      ],
+      "source": "Shirts/42"
+    },
+    {
+      "slug": "classic-cotton-shirt-black",
+      "name": "Classic Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-shirt-black-1.jpg",
+        "/images/products/classic-cotton-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/43"
+    },
+    {
+      "slug": "poppy-print-shirt-charcoal",
+      "name": "Poppy Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Charcoal",
+          "hex": "#3a3a3c"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/poppy-print-shirt-charcoal-1.jpg",
+        "/images/products/poppy-print-shirt-charcoal-2.jpg"
+      ],
+      "source": "Shirts/44"
+    },
+    {
+      "slug": "chest-script-shirt-black",
+      "name": "Chest Script Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/chest-script-shirt-black-1.jpg",
+        "/images/products/chest-script-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/45"
+    },
+    {
+      "slug": "chest-logo-shirt-black",
+      "name": "Chest Logo Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/chest-logo-shirt-black-1.jpg",
+        "/images/products/chest-logo-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/46"
+    },
+    {
+      "slug": "lightning-print-shirt-black",
+      "name": "Lightning Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/lightning-print-shirt-black-1.jpg",
+        "/images/products/lightning-print-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/47"
+    },
+    {
+      "slug": "sleeve-patch-shirt-black",
+      "name": "Sleeve Patch Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/sleeve-patch-shirt-black-1.jpg",
+        "/images/products/sleeve-patch-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/48"
+    },
+    {
+      "slug": "relaxed-cotton-shirt-jet-black",
+      "name": "Relaxed Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Jet Black",
+          "hex": "#0c0c0c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-cotton-shirt-jet-black-1.jpg",
+        "/images/products/relaxed-cotton-shirt-jet-black-2.jpg"
+      ],
+      "source": "Shirts/49"
+    },
+    {
+      "slug": "flame-print-shirt-black",
+      "name": "Flame Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/flame-print-shirt-black-1.jpg",
+        "/images/products/flame-print-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/50"
+    },
+    {
+      "slug": "jacquard-shirt-black",
+      "name": "Jacquard Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/jacquard-shirt-black-1.jpg",
+        "/images/products/jacquard-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/51"
+    },
+    {
+      "slug": "essential-poplin-shirt-white",
+      "name": "Essential Poplin Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/essential-poplin-shirt-white-1.jpg",
+        "/images/products/essential-poplin-shirt-white-2.jpg"
+      ],
+      "source": "Shirts/52"
+    },
+    {
+      "slug": "flame-print-shirt-white",
+      "name": "Flame Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/flame-print-shirt-white-1.jpg",
+        "/images/products/flame-print-shirt-white-2.jpg"
+      ],
+      "source": "Shirts/53"
+    },
+    {
+      "slug": "botanical-print-shirt-white",
+      "name": "Botanical Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/botanical-print-shirt-white-1.jpg",
+        "/images/products/botanical-print-shirt-white-2.jpg"
+      ],
+      "source": "Shirts/54"
+    },
+    {
+      "slug": "open-collar-shirt-white",
+      "name": "Open Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/open-collar-shirt-white-1.jpg",
+        "/images/products/open-collar-shirt-white-2.jpg"
+      ],
+      "source": "Shirts/55"
+    },
+    {
+      "slug": "classic-cotton-shirt-lilac",
+      "name": "Classic Cotton Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Lilac",
+          "hex": "#b7a3d6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-shirt-lilac-1.jpg",
+        "/images/products/classic-cotton-shirt-lilac-2.jpg"
+      ],
+      "source": "Shirts/56"
+    },
+    {
+      "slug": "cotton-pocket-shirt-brick",
+      "name": "Cotton Pocket Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Brick",
+          "hex": "#b4574b"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cotton-pocket-shirt-brick-1.jpg",
+        "/images/products/cotton-pocket-shirt-brick-2.jpg"
+      ],
+      "source": "Shirts/57"
+    },
+    {
+      "slug": "varsity-patch-shirt-mustard",
+      "name": "Varsity Patch Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Mustard",
+          "hex": "#d2a12a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/varsity-patch-shirt-mustard-1.jpg",
+        "/images/products/varsity-patch-shirt-mustard-2.jpg"
+      ],
+      "source": "Shirts/58"
+    },
+    {
+      "slug": "floral-embroidered-shirt-light-blue",
+      "name": "Floral Embroidered Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Light Blue",
+          "hex": "#b8cbe0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/floral-embroidered-shirt-light-blue-1.jpg",
+        "/images/products/floral-embroidered-shirt-light-blue-2.jpg"
+      ],
+      "source": "Shirts/59"
+    },
+    {
+      "slug": "number-print-shirt-mauve",
+      "name": "Number Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Mauve",
+          "hex": "#9c7c88"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/number-print-shirt-mauve-1.jpg",
+        "/images/products/number-print-shirt-mauve-2.jpg"
+      ],
+      "source": "Shirts/60"
+    },
+    {
+      "slug": "contrast-collar-shirt-light-blue",
+      "name": "Contrast Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Light Blue",
+          "hex": "#b8cbe0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/contrast-collar-shirt-light-blue-1.jpg",
+        "/images/products/contrast-collar-shirt-light-blue-2.jpg"
+      ],
+      "source": "Shirts/61"
+    },
+    {
+      "slug": "line-art-print-shirt-white",
+      "name": "Line Art Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/line-art-print-shirt-white-1.jpg",
+        "/images/products/line-art-print-shirt-white-2.jpg"
+      ],
+      "source": "Shirts/62"
+    },
+    {
+      "slug": "number-print-shirt-pink",
+      "name": "Number Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Pink",
+          "hex": "#e79bb5"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/number-print-shirt-pink-1.jpg",
+        "/images/products/number-print-shirt-pink-2.jpg"
+      ],
+      "source": "Shirts/63"
+    },
+    {
+      "slug": "crest-camp-collar-shirt-cream",
+      "name": "Crest Camp Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Cream",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/crest-camp-collar-shirt-cream-1.jpg",
+        "/images/products/crest-camp-collar-shirt-cream-2.jpg"
+      ],
+      "source": "Shirts/64"
+    },
+    {
+      "slug": "crest-camp-collar-shirt-maroon",
+      "name": "Crest Camp Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Maroon",
+          "hex": "#6b1f27"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/crest-camp-collar-shirt-maroon-1.jpg",
+        "/images/products/crest-camp-collar-shirt-maroon-2.jpg"
+      ],
+      "source": "Shirts/65"
+    },
+    {
+      "slug": "crest-camp-collar-shirt-brown",
+      "name": "Crest Camp Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6a4a33"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/crest-camp-collar-shirt-brown-1.jpg",
+        "/images/products/crest-camp-collar-shirt-brown-2.jpg"
+      ],
+      "source": "Shirts/66"
+    },
+    {
+      "slug": "crest-camp-collar-shirt-olive",
+      "name": "Crest Camp Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/crest-camp-collar-shirt-olive-1.jpg",
+        "/images/products/crest-camp-collar-shirt-olive-2.jpg"
+      ],
+      "source": "Shirts/67"
+    },
+    {
+      "slug": "embroidered-camp-collar-shirt-black",
+      "name": "Embroidered Camp Collar Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-camp-collar-shirt-black-1.jpg",
+        "/images/products/embroidered-camp-collar-shirt-black-2.jpg"
+      ],
+      "source": "Shirts/68"
+    },
+    {
+      "slug": "1997-check-shirt-beige-check",
+      "name": "1997 Check Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Beige Check",
+          "hex": "#c9b48f"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/1997-check-shirt-beige-check-1.jpg",
+        "/images/products/1997-check-shirt-beige-check-2.jpg"
+      ],
+      "source": "Shirts/69"
+    },
+    {
+      "slug": "badge-patch-shirt-cream",
+      "name": "Badge Patch Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Cream",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/badge-patch-shirt-cream-1.jpg",
+        "/images/products/badge-patch-shirt-cream-2.jpg"
+      ],
+      "source": "Shirts/70"
+    },
+    {
+      "slug": "leaf-embroidered-camp-shirt-beige",
+      "name": "Leaf Embroidered Camp Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Beige",
+          "hex": "#d6c4a3"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/leaf-embroidered-camp-shirt-beige-1.jpg",
+        "/images/products/leaf-embroidered-camp-shirt-beige-2.jpg"
+      ],
+      "source": "Shirts/71"
+    },
+    {
+      "slug": "photo-print-sleeveless-tee-washed-grey",
+      "name": "Photo Print Sleeveless Tee",
+      "category": "t-shirts",
+      "colours": [
+        {
+          "name": "Washed Grey",
+          "hex": "#8f8c86"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/photo-print-sleeveless-tee-washed-grey-1.jpg",
+        "/images/products/photo-print-sleeveless-tee-washed-grey-2.jpg"
+      ],
+      "source": "T-Shirts/1"
+    },
+    {
+      "slug": "essential-sleeveless-tee-olive",
+      "name": "Essential Sleeveless Tee",
+      "category": "t-shirts",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/essential-sleeveless-tee-olive-1.jpg",
+        "/images/products/essential-sleeveless-tee-olive-2.jpg"
+      ],
+      "source": "T-Shirts/2"
+    },
+    {
+      "slug": "paris-graffiti-sleeveless-tee-washed-white",
+      "name": "Paris Graffiti Sleeveless Tee",
+      "category": "t-shirts",
+      "colours": [
+        {
+          "name": "Washed White",
+          "hex": "#dcdad3"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/paris-graffiti-sleeveless-tee-washed-white-1.jpg",
+        "/images/products/paris-graffiti-sleeveless-tee-washed-white-2.jpg"
+      ],
+      "source": "T-Shirts/3"
+    },
+    {
+      "slug": "paris-graffiti-sleeveless-tee-washed-black",
+      "name": "Paris Graffiti Sleeveless Tee",
+      "category": "t-shirts",
+      "colours": [
+        {
+          "name": "Washed Black",
+          "hex": "#35363a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/paris-graffiti-sleeveless-tee-washed-black-1.jpg",
+        "/images/products/paris-graffiti-sleeveless-tee-washed-black-2.jpg"
+      ],
+      "source": "T-Shirts/4"
+    },
+    {
+      "slug": "paris-graffiti-sleeveless-tee-washed-green",
+      "name": "Paris Graffiti Sleeveless Tee",
+      "category": "t-shirts",
+      "colours": [
+        {
+          "name": "Washed Green",
+          "hex": "#3f6a45"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/paris-graffiti-sleeveless-tee-washed-green-1.jpg",
+        "/images/products/paris-graffiti-sleeveless-tee-washed-green-2.jpg"
+      ],
+      "source": "T-Shirts/5"
+    },
+    {
+      "slug": "paris-graffiti-sleeveless-tee-grey",
+      "name": "Paris Graffiti Sleeveless Tee",
+      "category": "t-shirts",
+      "colours": [
+        {
+          "name": "Grey",
+          "hex": "#a2a2a0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/paris-graffiti-sleeveless-tee-grey-1.jpg",
+        "/images/products/paris-graffiti-sleeveless-tee-grey-2.jpg"
+      ],
+      "source": "T-Shirts/6"
+    },
+    {
+      "slug": "waffle-knit-sweatshirt-cream",
+      "name": "Waffle Knit Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Cream",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/waffle-knit-sweatshirt-cream-1.jpg",
+        "/images/products/waffle-knit-sweatshirt-cream-2.jpg"
+      ],
+      "source": "Sweatshirts/1"
+    },
+    {
+      "slug": "face-graphic-sweatshirt-olive",
+      "name": "Face Graphic Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/face-graphic-sweatshirt-olive-1.jpg",
+        "/images/products/face-graphic-sweatshirt-olive-2.jpg"
+      ],
+      "source": "Sweatshirts/2"
+    },
+    {
+      "slug": "misery-graphic-sweatshirt-black",
+      "name": "Misery Graphic Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/misery-graphic-sweatshirt-black-1.jpg",
+        "/images/products/misery-graphic-sweatshirt-black-2.jpg"
+      ],
+      "source": "Sweatshirts/3"
+    },
+    {
+      "slug": "baroque-print-sweatshirt-brown",
+      "name": "Baroque Print Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6a4a33"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/baroque-print-sweatshirt-brown-1.jpg",
+        "/images/products/baroque-print-sweatshirt-brown-2.jpg"
+      ],
+      "source": "Sweatshirts/4"
+    },
+    {
+      "slug": "baroque-print-sweatshirt-red",
+      "name": "Baroque Print Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c8242b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/baroque-print-sweatshirt-red-1.jpg",
+        "/images/products/baroque-print-sweatshirt-red-2.jpg"
+      ],
+      "source": "Sweatshirts/5"
+    },
+    {
+      "slug": "script-graphic-sweatshirt-brown",
+      "name": "Script Graphic Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6a4a33"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/script-graphic-sweatshirt-brown-1.jpg",
+        "/images/products/script-graphic-sweatshirt-brown-2.jpg"
+      ],
+      "source": "Sweatshirts/6"
+    },
+    {
+      "slug": "baroque-print-sweatshirt-black",
+      "name": "Baroque Print Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/baroque-print-sweatshirt-black-1.jpg",
+        "/images/products/baroque-print-sweatshirt-black-2.jpg"
+      ],
+      "source": "Sweatshirts/7"
+    },
+    {
+      "slug": "all-over-script-sweatshirt-white",
+      "name": "All-Over Script Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/all-over-script-sweatshirt-white-1.jpg",
+        "/images/products/all-over-script-sweatshirt-white-2.jpg"
+      ],
+      "source": "Sweatshirts/8"
+    },
+    {
+      "slug": "misery-graphic-sweatshirt-olive",
+      "name": "Misery Graphic Sweatshirt",
+      "category": "sweatshirts",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/misery-graphic-sweatshirt-olive-1.jpg",
+        "/images/products/misery-graphic-sweatshirt-olive-2.jpg"
+      ],
+      "source": "Sweatshirts/9"
+    },
+    {
+      "slug": "chain-graphic-hoodie-black",
+      "name": "Chain Graphic Hoodie",
+      "category": "hoodies",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/chain-graphic-hoodie-black-1.jpg",
+        "/images/products/chain-graphic-hoodie-black-2.jpg"
+      ],
+      "source": "Hoodies/1"
+    },
+    {
+      "slug": "cable-knit-polo-sweater-brown",
+      "name": "Cable Knit Polo Sweater",
+      "category": "pullovers",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6a4a33"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/cable-knit-polo-sweater-brown-1.jpg",
+        "/images/products/cable-knit-polo-sweater-brown-2.jpg"
+      ],
+      "source": "Pullovers/1"
+    },
+    {
+      "slug": "half-zip-pullover-olive",
+      "name": "Half-Zip Pullover",
+      "category": "pullovers",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/half-zip-pullover-olive-1.jpg",
+        "/images/products/half-zip-pullover-olive-2.jpg"
+      ],
+      "source": "Pullovers/2"
+    },
+    {
+      "slug": "half-zip-pullover-mocha",
+      "name": "Half-Zip Pullover",
+      "category": "pullovers",
+      "colours": [
+        {
+          "name": "Mocha",
+          "hex": "#7a5a43"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/half-zip-pullover-mocha-1.jpg",
+        "/images/products/half-zip-pullover-mocha-2.jpg"
+      ],
+      "source": "Pullovers/3"
+    },
+    {
+      "slug": "half-zip-pullover-slate-blue",
+      "name": "Half-Zip Pullover",
+      "category": "pullovers",
+      "colours": [
+        {
+          "name": "Slate Blue",
+          "hex": "#5a6b82"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/half-zip-pullover-slate-blue-1.jpg",
+        "/images/products/half-zip-pullover-slate-blue-2.jpg"
+      ],
+      "source": "Pullovers/4"
+    },
+    {
+      "slug": "half-zip-pullover-black",
+      "name": "Half-Zip Pullover",
+      "category": "pullovers",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/half-zip-pullover-black-1.jpg",
+        "/images/products/half-zip-pullover-black-2.jpg"
+      ],
+      "source": "Pullovers/5"
+    },
+    {
+      "slug": "relaxed-track-pants-black",
+      "name": "Relaxed Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-track-pants-black-1.jpg",
+        "/images/products/relaxed-track-pants-black-2.jpg"
+      ],
+      "source": "Lowers/1"
+    },
+    {
+      "slug": "panelled-track-pants-khaki",
+      "name": "Panelled Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Khaki",
+          "hex": "#8b7a5a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/panelled-track-pants-khaki-1.jpg",
+        "/images/products/panelled-track-pants-khaki-2.jpg"
+      ],
+      "source": "Lowers/2"
+    },
+    {
+      "slug": "cargo-joggers-sage",
+      "name": "Cargo Joggers",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Sage",
+          "hex": "#a5b39a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cargo-joggers-sage-1.jpg",
+        "/images/products/cargo-joggers-sage-2.jpg"
+      ],
+      "source": "Lowers/3"
+    },
+    {
+      "slug": "tapered-track-pants-charcoal",
+      "name": "Tapered Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Charcoal",
+          "hex": "#3a3a3c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/tapered-track-pants-charcoal-1.jpg",
+        "/images/products/tapered-track-pants-charcoal-2.jpg"
+      ],
+      "source": "Lowers/4"
+    },
+    {
+      "slug": "cargo-joggers-washed-sage",
+      "name": "Cargo Joggers",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Washed Sage",
+          "hex": "#b7bea6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cargo-joggers-washed-sage-1.jpg",
+        "/images/products/cargo-joggers-washed-sage-2.jpg"
+      ],
+      "source": "Lowers/5"
+    },
+    {
+      "slug": "panelled-track-pants-grey-green",
+      "name": "Panelled Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Grey Green",
+          "hex": "#8d958a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/panelled-track-pants-grey-green-1.jpg"
+      ],
+      "source": "Lowers/6"
+    },
+    {
+      "slug": "side-stripe-track-pants-olive-gold",
+      "name": "Side Stripe Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Olive Gold",
+          "hex": "#9a8f45"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/side-stripe-track-pants-olive-gold-1.jpg",
+        "/images/products/side-stripe-track-pants-olive-gold-2.jpg"
+      ],
+      "source": "Lowers/7"
+    },
+    {
+      "slug": "side-stripe-track-pants-mint",
+      "name": "Side Stripe Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Mint",
+          "hex": "#c6dccd"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/side-stripe-track-pants-mint-1.jpg",
+        "/images/products/side-stripe-track-pants-mint-2.jpg"
+      ],
+      "source": "Lowers/8"
+    },
+    {
+      "slug": "side-stripe-track-pants-olive",
+      "name": "Side Stripe Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Olive",
+          "hex": "#5d6340"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/side-stripe-track-pants-olive-1.jpg",
+        "/images/products/side-stripe-track-pants-olive-2.jpg"
+      ],
+      "source": "Lowers/9"
+    },
+    {
+      "slug": "panelled-track-pants-steel-blue",
+      "name": "Panelled Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Steel Blue",
+          "hex": "#7f97a6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/panelled-track-pants-steel-blue-1.jpg",
+        "/images/products/panelled-track-pants-steel-blue-2.jpg"
+      ],
+      "source": "Lowers/10"
+    },
+    {
+      "slug": "piped-track-pants-black-royal",
+      "name": "Piped Track Pants",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Black / Royal",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/piped-track-pants-black-royal-1.jpg",
+        "/images/products/piped-track-pants-black-royal-2.jpg"
+      ],
+      "source": "Lowers/11"
+    },
+    {
+      "slug": "relaxed-joggers-forest-green",
+      "name": "Relaxed Joggers",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Forest Green",
+          "hex": "#2f4a36"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-joggers-forest-green-1.jpg",
+        "/images/products/relaxed-joggers-forest-green-2.jpg"
+      ],
+      "source": "Lowers/12"
+    },
+    {
+      "slug": "relaxed-joggers-sage",
+      "name": "Relaxed Joggers",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Sage",
+          "hex": "#a5b39a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-joggers-sage-1.jpg",
+        "/images/products/relaxed-joggers-sage-2.jpg"
+      ],
+      "source": "Lowers/13"
+    },
+    {
+      "slug": "utility-cargo-joggers-black",
+      "name": "Utility Cargo Joggers",
+      "category": "joggers",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/utility-cargo-joggers-black-1.jpg",
+        "/images/products/utility-cargo-joggers-black-2.jpg"
+      ],
+      "source": "Lowers/14"
+    },
+    {
+      "slug": "drawstring-trousers-mustard",
+      "name": "Drawstring Trousers",
+      "category": "trousers",
+      "colours": [
+        {
+          "name": "Mustard",
+          "hex": "#d2a12a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/drawstring-trousers-mustard-1.jpg",
+        "/images/products/drawstring-trousers-mustard-2.jpg"
+      ],
+      "source": "Pants/1"
+    },
+    {
+      "slug": "wide-leg-trousers-black",
+      "name": "Wide Leg Trousers",
+      "category": "trousers",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/wide-leg-trousers-black-1.jpg",
+        "/images/products/wide-leg-trousers-black-2.jpg"
+      ],
+      "source": "Pants/2"
+    },
+    {
+      "slug": "wide-leg-trousers-navy",
+      "name": "Wide Leg Trousers",
+      "category": "trousers",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/wide-leg-trousers-navy-1.jpg",
+        "/images/products/wide-leg-trousers-navy-2.jpg"
+      ],
+      "source": "Pants/3"
+    },
+    {
+      "slug": "wide-leg-trousers-charcoal",
+      "name": "Wide Leg Trousers",
+      "category": "trousers",
+      "colours": [
+        {
+          "name": "Charcoal",
+          "hex": "#3a3a3c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/wide-leg-trousers-charcoal-1.jpg",
+        "/images/products/wide-leg-trousers-charcoal-2.jpg"
+      ],
+      "source": "Pants/4"
+    },
+    {
+      "slug": "wide-leg-trousers-slate",
+      "name": "Wide Leg Trousers",
+      "category": "trousers",
+      "colours": [
+        {
+          "name": "Slate",
+          "hex": "#4d5566"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/wide-leg-trousers-slate-1.jpg",
+        "/images/products/wide-leg-trousers-slate-2.jpg"
+      ],
+      "source": "Pants/5"
+    },
+    {
+      "slug": "parachute-cargo-pants-black",
+      "name": "Parachute Cargo Pants",
+      "category": "trousers",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/parachute-cargo-pants-black-1.jpg",
+        "/images/products/parachute-cargo-pants-black-2.jpg"
+      ],
+      "source": "Pants/6"
+    },
+    {
+      "slug": "leather-court-sneaker",
+      "name": "Leather Court Sneaker",
+      "category": "sneakers",
+      "price": 7990,
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f7f7f5"
+        },
+        {
+          "name": "Cream",
+          "hex": "#e8dcc6"
+        }
+      ],
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "description": "Minimal low-top sneaker in smooth full-grain leather on a stitched rubber cupsole.",
+      "details": [
+        "Full-grain leather upper",
+        "Leather lining",
+        "Stitched rubber cupsole",
+        "Wipe clean"
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/leather-court-sneaker-1.jpg",
+        "/images/products/leather-court-sneaker-2.jpg"
+      ]
+    },
+    {
+      "slug": "leather-penny-loafer",
+      "name": "Leather Penny Loafer",
+      "category": "loafers",
+      "price": 6990,
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4a3226"
+        }
+      ],
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "description": "A classic penny loafer in polished calf leather with a slim leather sole.",
+      "details": [
+        "Calf leather upper",
+        "Leather sole with rubber heel",
+        "Blake-stitched",
+        "Polish to care"
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/leather-penny-loafer-1.jpg",
+        "/images/products/leather-penny-loafer-2.jpg"
+      ]
+    },
+    {
+      "slug": "suede-chelsea-boot",
+      "name": "Suede Chelsea Boot",
+      "category": "boots",
+      "price": 8490,
+      "colours": [
+        {
+          "name": "Chocolate",
+          "hex": "#4a3226"
+        },
+        {
+          "name": "Sand",
+          "hex": "#cbb89a"
+        }
+      ],
+      "sizes": [
+        "UK 6",
+        "UK 7",
+        "UK 8",
+        "UK 9",
+        "UK 10",
+        "UK 11"
+      ],
+      "description": "Soft suede Chelsea boot with elastic side panels and a lightweight crepe sole.",
+      "details": [
+        "Suede upper",
+        "Elastic side gussets",
+        "Crepe rubber sole",
+        "Brush to care"
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/suede-chelsea-boot-1.jpg",
+        "/images/products/suede-chelsea-boot-2.jpg"
+      ]
+    },
+    {
+      "slug": "full-grain-leather-belt",
+      "name": "Full-Grain Leather Belt",
+      "category": "belts",
+      "price": 1890,
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        },
+        {
+          "name": "Tan",
+          "hex": "#9a6a43"
+        }
+      ],
+      "sizes": [
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "description": "A 3.5cm belt in vegetable-tanned leather with a brushed metal buckle.",
+      "details": [
+        "Full-grain leather",
+        "3.5cm width",
+        "Brushed metal buckle",
+        "Condition occasionally"
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/full-grain-leather-belt-1.jpg",
+        "/images/products/full-grain-leather-belt-2.jpg"
+      ]
+    },
+    {
+      "slug": "leather-weekender-bag",
+      "name": "Leather Weekender Bag",
+      "category": "bags",
+      "price": 9990,
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4a3226"
+        }
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "description": "A structured leather holdall sized for two nights away, with a detachable shoulder strap.",
+      "details": [
+        "Full-grain leather",
+        "Cotton-lined interior with zip pocket",
+        "Detachable strap",
+        "48 × 28 × 24 cm"
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/leather-weekender-bag-1.jpg",
+        "/images/products/leather-weekender-bag-2.jpg"
+      ]
+    },
+    {
+      "slug": "acetate-sunglasses",
+      "name": "Classic Acetate Sunglasses",
+      "category": "eyewear",
+      "price": 2490,
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        },
+        {
+          "name": "Chocolate",
+          "hex": "#4a3226"
+        }
+      ],
+      "sizes": [
+        "One Size"
+      ],
+      "description": "Rounded-square acetate frames with UV400 tinted lenses and a protective case.",
+      "details": [
+        "Acetate frame",
+        "UV400 lenses",
+        "Case and cloth included"
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/acetate-sunglasses-1.jpg",
+        "/images/products/acetate-sunglasses-2.jpg"
+      ]
+    }
+  ]
+}

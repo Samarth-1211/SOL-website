@@ -1,0 +1,113 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>S.O.L Admin</title>
+    <link rel="stylesheet" href="/app.css" />
+    <script type="module" src="/app.js"></script>
+  </head>
+  <body>
+    <header class="top">
+      <div class="brand">S.O.L <span>Admin</span></div>
+      <label class="search">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" /><path d="m15.5 15.5 5 5" /></svg>
+        <input id="search" type="search" placeholder="Search name, colour or ID…" aria-label="Search products" />
+      </label>
+      <div class="top-actions">
+        <a class="btn ghost" href="http://localhost:3000" target="_blank" rel="noopener">View site ↗</a>
+        <button id="btn-bulk" class="btn">Bulk upload</button>
+        <button id="btn-add" class="btn solid">+ Add product</button>
+        <button id="btn-publish" class="btn publish"><span class="dot" id="git-dot"></span>Publish</button>
+      </div>
+    </header>
+
+    <div class="layout">
+      <aside class="side">
+        <nav id="sections" aria-label="Sections"></nav>
+        <div class="side-tools">
+          <button id="btn-sections" class="btn ghost small">Manage sections</button>
+          <button id="btn-cleanup" class="btn ghost small">Clean up unused photos</button>
+        </div>
+      </aside>
+
+      <main>
+        <div class="toolbar">
+          <div>
+            <h1 id="view-title">All products</h1>
+            <p id="view-meta" class="muted"></p>
+          </div>
+          <div class="tools">
+            <label class="inline"><input type="checkbox" id="select-all" /> Select all</label>
+            <select id="sort" aria-label="Sort">
+              <option value="store">Site order</option>
+              <option value="name">Name A–Z</option>
+              <option value="price-asc">Price ↑</option>
+              <option value="price-desc">Price ↓</option>
+              <option value="photos">Missing photos first</option>
+            </select>
+          </div>
+        </div>
+
+        <div id="bulkbar" class="bulkbar" hidden>
+          <strong id="bulk-count"></strong>
+          <span class="group">
+            <input id="bulk-price" type="number" min="0" step="1" placeholder="Price ₹" />
+            <button class="btn small" data-bulk="price">Set price</button>
+          </span>
+          <span class="group">
+            <select id="bulk-section" aria-label="Move to section"></select>
+            <button class="btn small" data-bulk="move">Move</button>
+          </span>
+          <span class="group">
+            <select id="bulk-flag" aria-label="Change">
+              <option value="">Change…</option>
+              <option value="new-on">Mark as New In</option>
+              <option value="new-off">Remove from New In</option>
+              <option value="best-on">Mark as Bestseller</option>
+              <option value="best-off">Remove Bestseller</option>
+              <option value="draft-on">Hide from site (draft)</option>
+              <option value="draft-off">Show on site</option>
+              <option value="price-reset">Use section price</option>
+            </select>
+            <button class="btn small" data-bulk="flag">Apply</button>
+          </span>
+          <button class="btn small danger" data-bulk="delete">Delete</button>
+          <button class="btn small ghost" data-bulk="clear">Clear</button>
+        </div>
+
+        <ul id="grid" class="grid"></ul>
+        <p id="empty" class="empty" hidden>No products here yet — use <b>+ Add product</b> or <b>Bulk upload</b>.</p>
+      </main>
+    </div>
+
+    <!-- Product editor -->
+    <div id="editor" class="drawer-wrap" hidden>
+      <div class="scrim" data-close></div>
+      <aside class="drawer" role="dialog" aria-modal="true" aria-labelledby="editor-title">
+        <header class="drawer-head">
+          <h2 id="editor-title">Edit product</h2>
+          <button class="icon-btn" data-close aria-label="Close">✕</button>
+        </header>
+        <div class="drawer-body" id="editor-body"></div>
+        <footer class="drawer-foot" id="editor-foot"></footer>
+      </aside>
+    </div>
+
+    <!-- Generic modal (bulk upload, sections, publish) -->
+    <div id="modal" class="modal-wrap" hidden>
+      <div class="scrim" data-close></div>
+      <section class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <header class="drawer-head">
+          <h2 id="modal-title"></h2>
+          <button class="icon-btn" data-close aria-label="Close">✕</button>
+        </header>
+        <div class="modal-body" id="modal-body"></div>
+        <footer class="drawer-foot" id="modal-foot"></footer>
+      </section>
+    </div>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>

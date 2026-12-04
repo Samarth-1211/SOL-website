@@ -4,7 +4,7 @@ import Link from "next/link";
 import Image from "next/image";
 import { useState } from "react";
 import { SmartImage } from "@/components/ui/SmartImage";
-import { TurnIcon } from "@/components/icons/UiIcons";
+import { ArrowRightIcon, TurnIcon } from "@/components/icons/UiIcons";
 import { WishlistButton } from "./WishlistButton";
 import { formatPrice, productHref, type Product } from "@/data/catalog";
 
@@ -21,7 +21,7 @@ export function ProductCard({ product, preload }: { product: Product; preload?: 
   const [turned, setTurned] = useState(false);
 
   return (
-    <article className="m-card group relative" data-turned={turned || undefined}>
+    <article className={back ? "m-card group relative" : "z-card group relative"} data-turned={turned || undefined}>
       <Link href={productHref(product)} className="block">
         <div className="relative aspect-[4/5] overflow-hidden bg-placeholder">
           <div className="m-front absolute inset-0">
@@ -37,6 +37,13 @@ export function ProductCard({ product, preload }: { product: Product; preload?: 
                 Back view
               </span>
             </>
+          )}
+          {!back && front && (
+            /* Single-photo products (e.g. footwear): the photo pushes in on the product and a "view" bar rises. */
+            <span aria-hidden="true" className="z-bar absolute inset-x-3 bottom-3 flex h-10 items-center justify-between bg-white/92 px-3.5 text-[11px] font-semibold tracking-[0.12em] uppercase backdrop-blur-sm">
+              View product
+              <ArrowRightIcon className="size-4" />
+            </span>
           )}
           {product.isNew && (
             <span className="absolute top-3 left-3 bg-white px-2 py-1 text-[10px] font-semibold tracking-[0.12em] uppercase">

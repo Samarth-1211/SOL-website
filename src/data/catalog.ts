@@ -21,7 +21,6 @@ export const formatPrice = (amount: number) =>
     maximumFractionDigits: 0,
   }).format(amount);
 
-export const FREE_SHIPPING_FROM = 2999;
 
 /* ------------------------------------------------------------------ */
 /*  Departments & categories                                           */
@@ -36,7 +35,7 @@ export type Category = {
   image: string;
 };
 
-export const departments: { id: DepartmentId; label: string }[] = [
+const allDepartments: { id: DepartmentId; label: string }[] = [
   { id: "clothing", label: "Clothing" },
   { id: "footwear", label: "Footwear" },
   { id: "accessories", label: "Accessories" },
@@ -87,12 +86,23 @@ const data = store as Store;
 
 const firstImage = (slug?: string) => data.products.find((p) => p.slug === slug)?.images[0];
 
-export const categories: Category[] = data.categories.map((c) => ({
+/**
+ * Only sections with at least one live (non-draft) product appear on the
+ * site — menus, chips, footer, listing pages. An empty section (e.g. no
+ * loafers yet) disappears on its own and comes back once a product is
+ * published into it; a department with no live sections disappears too.
+ * Products without photos are kept as drafts in the portal.
+ */
+const liveSections = new Set(data.products.filter((p) => !p.draft).map((p) => p.category));
+
+export const categories: Category[] = data.categories.filter((c) => liveSections.has(c.slug)).map((c) => ({
   slug: c.slug,
   label: c.label,
   department: c.department,
   image: firstImage(c.cover) ?? c.image ?? `/images/categories/${c.slug}.jpg`,
 }));
+
+export const departments = allDepartments.filter((d) => categories.some((c) => c.department === d.id));
 
 /* ------------------------------------------------------------------ */
 /*  Products                                                           */

@@ -15,6 +15,7 @@ import {
   UserIcon,
 } from "@/components/icons/UiIcons";
 import { useBag } from "@/components/bag/BagProvider";
+import { SoundToggle } from "@/components/layout/SoundToggle";
 import { announcements } from "@/data/home";
 import { categoriesIn, departments, formatPrice, type DepartmentId } from "@/data/catalog";
 
@@ -131,9 +132,9 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
         )}
         onMouseLeave={scheduleClose}
       >
-        <div className="container-x flex h-16 items-center gap-6">
+        <div className="container-x flex h-16 items-center gap-2 sm:gap-6">
           {/* Mobile: menu + search on the left */}
-          <div className="flex flex-1 items-center gap-1 lg:hidden">
+          <div className="flex flex-1 items-center sm:gap-1 lg:hidden">
             <IconButton label="Open menu" onClick={() => setDrawer(true)}>
               <MenuIcon className="size-6" />
             </IconButton>
@@ -143,7 +144,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
           </div>
 
           <Link href="/" aria-label="S.O.L — home" className="shrink-0" onClick={() => setMega(null)}>
-            <SolMark aria-hidden="true" className="h-[18px] w-auto lg:h-5" />
+            <SolMark aria-hidden="true" className="h-auto w-[min(34vw,140px)] sm:h-[18px] sm:w-auto lg:h-5" />
           </Link>
 
           {/* Desktop nav */}
@@ -174,7 +175,7 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
           </nav>
 
           {/* Right-hand actions */}
-          <div className="flex flex-1 items-center justify-end gap-1 lg:flex-none">
+          <div className="flex flex-1 items-center justify-end sm:gap-1 lg:flex-none">
             <button
               type="button"
               onClick={() => setSearch(true)}
@@ -183,10 +184,11 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               <SearchIcon className="size-[18px] text-ink" />
               Search products
             </button>
-            <IconButton label="Account" href="/account" className="hidden sm:inline-flex">
+            <SoundToggle />
+            <IconButton label="Account" href="/account" className="max-sm:hidden">
               <UserIcon className="size-[22px]" />
             </IconButton>
-            <IconButton label={`Wishlist (${wishlist.length})`} href="/wishlist" className="hidden sm:inline-flex">
+            <IconButton label={`Wishlist (${wishlist.length})`} href="/wishlist" className="max-sm:hidden">
               <HeartIcon className="size-[22px]" />
               <Badge n={wishlist.length} />
             </IconButton>
@@ -381,6 +383,8 @@ const popularSearches = [
   { label: "Printed shirts", href: "/shop/clothing/shirts" },
   { label: "Sweatshirts", href: "/shop/clothing/sweatshirts" },
   { label: "Half-zips", href: "/shop/clothing/pullovers" },
+  { label: "Jeans", href: "/shop/clothing/jeans" },
+  { label: "Sneakers", href: "/shop/footwear/sneakers" },
   { label: "Track pants", href: "/shop/clothing/joggers" },
   { label: "Wide-leg trousers", href: "/shop/clothing/trousers" },
 ];
@@ -441,7 +445,7 @@ function SearchPanel({ open, onClose, index }: { open: boolean; onClose: () => v
               <p className="eyebrow mb-4 text-muted">Popular searches</p>
               <ul className="flex flex-wrap gap-2">
                 {popularSearches.map((s) => (
-                  <li key={s.href}>
+                  <li key={s.label}>
                     <Link href={s.href} onClick={close} className="inline-flex h-10 items-center border border-line px-4 text-[13px] transition-colors hover:border-ink">
                       {s.label}
                     </Link>

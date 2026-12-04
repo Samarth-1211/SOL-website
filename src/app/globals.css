@@ -89,6 +89,35 @@ body {
   }
 }
 
+/* Horizontal overflow with the scrollbar hidden. */
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Round icon button used by carousel controls. */
+@utility ctrl {
+  display: inline-flex;
+  width: 44px;
+  height: 44px;
+  flex-shrink: 0;
+  align-items: center;
+  justify-content: center;
+  border-radius: 9999px;
+  border: 1px solid rgb(20 20 20 / 0.15);
+  transition:
+    border-color 0.3s,
+    background-color 0.3s,
+    color 0.3s;
+  &:hover {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-canvas);
+  }
+}
+
 /* Underline that grows on hover — used for text links. */
 @utility link-underline {
   background-image: linear-gradient(currentColor, currentColor);
@@ -127,6 +156,64 @@ html.motion [data-reveal-stagger],
 html.motion [data-reveal-text],
 html.motion [data-reveal-image] {
   visibility: hidden;
+}
+
+/* Home hero: copy, look lines and hotspots wait for their entrance. */
+html.motion [data-hero-in],
+html.motion [data-hero-line],
+html.motion [data-hotspot] {
+  visibility: hidden;
+}
+
+/* Opening intro — only rendered visible when the boot script opted in. */
+.sol-intro {
+  display: none;
+}
+html.intro-on .sol-intro {
+  display: block;
+}
+html.intro-on {
+  overflow: hidden;
+}
+
+/* Hero hotspots: a ring that keeps breathing out from the dot. */
+@keyframes hotspot-pulse {
+  from {
+    transform: scale(1);
+    opacity: 0.75;
+  }
+  to {
+    transform: scale(2.4);
+    opacity: 0;
+  }
+}
+.hotspot-pulse {
+  animation: hotspot-pulse 2.2s var(--ease-out-soft) infinite;
+}
+
+/* Category index preview: the new photo wipes up over the old one,
+   settling from a slight zoom; the old one drops out once covered. */
+.cat-layer {
+  z-index: 1;
+  clip-path: inset(100% 0 0 0);
+  transition: clip-path 0s linear 0.95s;
+}
+.cat-layer.is-active {
+  z-index: 2;
+  clip-path: inset(0 0 0 0);
+  transition: clip-path 0.95s cubic-bezier(0.76, 0, 0.24, 1);
+}
+.cat-layer .cat-img {
+  transform: scale(1.14);
+  transition: transform 1.6s var(--ease-out-soft);
+}
+.cat-layer.is-active .cat-img {
+  transform: scale(1);
+}
+@media (hover: hover) {
+  a:hover > div > .cat-layer.is-active .cat-img {
+    transform: scale(1.04);
+  }
 }
 
 /* Route change: a soft fade, opacity only (no transform → fixed/sticky children unaffected). */
@@ -208,7 +295,130 @@ html.motion [data-reveal-image] {
   }
 }
 
+/* Home "Sneaker Edit" (FootwearShowcase). */
+.sneaker-outline {
+  color: transparent;
+  -webkit-text-stroke: 1px rgb(255 255 255 / 0.2);
+}
+.sneaker-layer {
+  visibility: hidden;
+  z-index: 0;
+}
+.sneaker-layer.is-prev {
+  visibility: visible;
+  z-index: 1;
+}
+.sneaker-layer.is-active {
+  visibility: visible;
+  z-index: 2;
+}
+.sneaker-caption {
+  animation: sneaker-rise 0.7s var(--ease-out-soft) both;
+}
+.sneaker-timer {
+  transform-origin: left;
+  animation: sneaker-timer linear both;
+}
+@keyframes sneaker-rise {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+}
+@keyframes sneaker-timer {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .sneaker-caption,
+  .sneaker-timer {
+    animation: none;
+  }
+}
+
+/* WhatsApp checkout drawer. */
+.checkout-dialog[open] {
+  animation: checkout-in 0.55s var(--ease-out-soft);
+}
+.checkout-dialog[open]::backdrop {
+  animation: checkout-fade 0.4s ease;
+}
+@keyframes checkout-in {
+  from {
+    transform: translateX(100%);
+  }
+}
+@keyframes checkout-fade {
+  from {
+    opacity: 0;
+  }
+}
+
+/* Visit Store map: quiet greyscale that warms into colour on hover / touch. */
+.store-map iframe {
+  filter: grayscale(1) contrast(1.05);
+  transition: filter 0.9s var(--ease-out-soft);
+}
+.store-map:hover iframe,
+.store-map:focus-within iframe,
+.store-map:active iframe {
+  filter: none;
+}
+.store-pin {
+  animation: store-pin-bob 3.2s ease-in-out infinite;
+}
+@keyframes store-pin-bob {
+  50% {
+    transform: translateY(-4px);
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .store-pin {
+    animation: none;
+  }
+}
+
+/* Single-photo card (footwear): push in toward the product, raise a view bar. */
+.z-card .m-front img {
+  transform-origin: 52% 66%;
+  transition: transform 1.1s var(--ease-out-soft);
+}
+.z-bar {
+  opacity: 0;
+  transform: translateY(10px);
+  transition:
+    opacity 0.45s var(--ease-out-soft),
+    transform 0.6s var(--ease-out-soft);
+}
+@media (hover: hover) {
+  .z-card:hover .m-front img {
+    transform: scale(1.12);
+  }
+  .z-card:hover .z-bar {
+    opacity: 1;
+    transform: none;
+  }
+}
+
 /* Product page: a slow, barely-there breath from the feet up. */
+/* Ramp teaser photo: a slow camera push toward the walking mannequins. */
+.ramp-push {
+  transform-origin: 50% 60%;
+  animation: ramp-push 28s ease-in-out infinite alternate;
+}
+@keyframes ramp-push {
+  from {
+    transform: scale(1);
+  }
+  to {
+    transform: scale(1.09);
+  }
+}
+
 @keyframes breathe {
   0%,
   100% {

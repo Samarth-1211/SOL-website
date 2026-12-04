@@ -15,21 +15,31 @@ const S =
   "M10,1H49L42,10.5H13V15.5H41Q51,15.5 51,23.5V30Q51,38.5 41,38.5H0L7,28.5H40V23.5H12Q1,23.5 1,15V10Q1,1 10,1Z";
 const O = `${rr(74, 0.5, 52.5, 38.5, 20, 17.5)}${rr(86.2, 10.4, 30.2, 18.6, 9, 8)}`;
 const L = "M152,1H164V28.6H192.6L186,38.5H152Z";
+const DOTS = [
+  { cx: 62.6, cy: 33.3, r: 5.6 },
+  { cx: 140.6, cy: 33.3, r: 5.6 },
+];
+
+/**
+ * Raw geometry of the mark (viewBox units), shared with the intro's WebGL
+ * particle system so particles land exactly on the vector logo.
+ */
+export const MARK = { width: 193, height: 39.5, paths: [S, O, L], dots: DOTS } as const;
 
 export function SolMark(props: SVGProps<SVGSVGElement>) {
   return (
-    <svg viewBox="0 0 193 39.5" fill="currentColor" role="img" aria-label="S.O.L" {...props}>
+    <svg viewBox={`0 0 ${MARK.width} ${MARK.height}`} fill="currentColor" role="img" aria-label="S.O.L" {...props}>
       <g data-mark-part>
         <path d={S} />
       </g>
       <g data-mark-part>
-        <circle cx="62.6" cy="33.3" r="5.6" />
+        <circle {...DOTS[0]} />
       </g>
       <g data-mark-part>
         <path d={O} fillRule="evenodd" />
       </g>
       <g data-mark-part>
-        <circle cx="140.6" cy="33.3" r="5.6" />
+        <circle {...DOTS[1]} />
       </g>
       <g data-mark-part>
         <path d={L} />

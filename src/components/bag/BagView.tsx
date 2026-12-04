@@ -1,22 +1,24 @@
 "use client";
 
 import Link from "next/link";
+import { useState } from "react";
 import { useBag } from "./BagProvider";
+import { CheckoutDialog } from "./CheckoutDialog";
 import { SmartImage } from "@/components/ui/SmartImage";
 import { ButtonLink } from "@/components/ui/Button";
-import { MinusIcon, PlusIcon } from "@/components/icons/UiIcons";
+import { MinusIcon, PlusIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 import { ProductCard } from "@/components/product/ProductCard";
-import { FREE_SHIPPING_FROM, formatPrice, productHref, type Product } from "@/data/catalog";
+import { formatPrice, productHref, type Product } from "@/data/catalog";
 
 export function BagView({ catalog }: { catalog: Product[] }) {
-  const { lines, setQty, remove } = useBag();
+  const { lines, setQty, remove, clear } = useBag();
+  const [checkout, setCheckout] = useState(false);
   const bySlug = new Map(catalog.map((p) => [p.slug, p]));
   const items = lines
     .map((line, index) => ({ line, index, product: bySlug.get(line.slug) }))
     .filter((x): x is typeof x & { product: Product } => Boolean(x.product));
 
   const subtotal = items.reduce((sum, { line, product }) => sum + product.price * line.qty, 0);
-  const toFree = Math.max(0, FREE_SHIPPING_FROM - subtotal);
 
   if (!items.length) {
     return (
@@ -78,26 +80,33 @@ export function BagView({ catalog }: { catalog: Product[] }) {
           </div>
           <div className="flex justify-between">
             <dt>Delivery</dt>
-            <dd>{toFree ? "Calculated at checkout" : "Free"}</dd>
+            <dd className="text-muted">Confirmed on WhatsApp</dd>
           </div>
           <div className="flex justify-between border-t border-sand-2 pt-3 text-[15px] font-semibold">
             <dt>Total</dt>
             <dd>{formatPrice(subtotal)}</dd>
           </div>
         </dl>
-        {toFree > 0 && (
-          <p className="mt-4 text-[13px] text-muted">Add {formatPrice(toFree)} more for free delivery.</p>
-        )}
         <button
           type="button"
-          disabled
-          title="Checkout is coming soon"
-          className="mt-6 h-12 w-full bg-ink text-[13px] font-semibold tracking-[0.08em] text-white uppercase disabled:opacity-60"
+          onClick={() => setCheckout(true)}
+          className="mt-6 h-12 w-full bg-ink text-[13px] font-semibold tracking-[0.08em] text-white uppercase transition-colors hover:bg-black/80"
         >
           Checkout
         </button>
-        <p className="mt-3 text-center text-[12px] text-muted">Online checkout is coming soon.</p>
+        <p className="mt-3 flex items-center justify-center gap-1.5 text-center text-[12px] text-muted">
+          <WhatsAppIcon className="size-4" /> Order confirmed with you on WhatsApp
+        </p>
       </aside>
+
+      {checkout && (
+        <CheckoutDialog
+          onClose={() => setCheckout(false)}
+          items={items.map(({ line, product }) => ({ line, product }))}
+          subtotal={subtotal}
+          onSent={clear}
+        />
+      )}
     </div>
   );
 }

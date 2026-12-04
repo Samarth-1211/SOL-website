@@ -13,12 +13,29 @@ gsap.registerPlugin(ScrollTrigger, SplitText);
 /*  Smooth scroll                                                      */
 /* ------------------------------------------------------------------ */
 let lenis: Lenis | null = null;
+let scrollLocked = false;
+
+/** Freeze page scrolling (e.g. during the opening intro). */
+export function setScrollLock(locked: boolean) {
+  scrollLocked = locked;
+  if (locked) lenis?.stop();
+  else lenis?.start();
+}
 
 /** Scroll the page — smoothly via Lenis when it's running, natively otherwise. */
 export function scrollToY(y: number) {
   if (lenis) lenis.scrollTo(y, { duration: 1.4 });
   else window.scrollTo({ top: y, behavior: "smooth" });
 }
+
+/**
+ * Elements on the page being shown. With cacheComponents, Next keeps pages
+ * you navigated away from mounted but hidden (display: none); animating
+ * those breaks ScrollTrigger, so they are skipped — they get wired up again
+ * when you navigate back and they become visible.
+ */
+const inHiddenPage = (el: Element) => !el.isConnected || Boolean(el.closest('[style*="display: none"]'));
+const onPage = (selector: string) => gsap.utils.toArray<HTMLElement>(selector).filter((el) => !inHiddenPage(el));
 
 /**
  * Site-wide motion. Renders nothing; it wires up:
@@ -32,6 +49,7 @@ export function scrollToY(y: number) {
  *    data-reveal-text      heading lines rise out of a mask
  *    data-reveal-image     image wrapper wipes up, inner image settles
  *    data-parallax="12"    element drifts ±12% while its parent scrolls past
+ *    data-scrub-words      words light up one by one as the block scrolls through
  *    data-intro            direct children fade in on load (hero copy)
  *
  * Elements start hidden via CSS only when <html> has the `motion` class,
@@ -47,6 +65,7 @@ export function Motion() {
     if (reduce || coarse) return;
 
     lenis = new Lenis({ lerp: 0.11, anchors: true });
+    if (scrollLocked) lenis.stop();
     lenis.on("scroll", ScrollTrigger.update);
     const tick = (time: number) => lenis?.raf(time * 1000);
     gsap.ticker.add(tick);
@@ -67,7 +86,7 @@ export function Motion() {
     const start = "top 88%";
 
     const ctx = gsap.context(() => {
-      gsap.utils.toArray<HTMLElement>("[data-intro]").forEach((el) => {
+      onPage("[data-intro]").forEach((el) => {
         gsap.fromTo(
           el.children,
           { autoAlpha: 0, y: 24 },
@@ -76,7 +95,7 @@ export function Motion() {
         gsap.set(el, { autoAlpha: 1 });
       });
 
-      gsap.utils.toArray<HTMLElement>("[data-reveal]").forEach((el) => {
+      onPage("[data-reveal]").forEach((el) => {
         gsap.fromTo(
           el,
           { autoAlpha: 0, y: 32 },
@@ -84,7 +103,7 @@ export function Motion() {
         );
       });
 
-      gsap.utils.toArray<HTMLElement>("[data-reveal-stagger]").forEach((list) => {
+      onPage("[data-reveal-stagger]").forEach((list) => {
         const items = Array.from(list.children) as HTMLElement[];
         gsap.set(list, { autoAlpha: 1 });
         gsap.set(items, { autoAlpha: 0, y: 28 });
@@ -95,13 +114,14 @@ export function Motion() {
         });
       });
 
-      gsap.utils.toArray<HTMLElement>("[data-reveal-text]").forEach((el) => {
+      onPage("[data-reveal-text]").forEach((el) => {
         SplitText.create(el, {
           type: "lines",
           mask: "lines",
           autoSplit: true,
           onSplit(self) {
             gsap.set(el, { autoAlpha: 1 });
+            if (inHiddenPage(el)) return;
             return gsap.from(self.lines, {
               yPercent: 110,
               duration: 1.1,
@@ -113,7 +133,7 @@ export function Motion() {
         });
       });
 
-      gsap.utils.toArray<HTMLElement>("[data-reveal-image]").forEach((el) => {
+      onPage("[data-reveal-image]").forEach((el) => {
         const tl = gsap.timeline({ scrollTrigger: { trigger: el, start: "top 85%", once: true } });
         tl.fromTo(
           el,
@@ -125,7 +145,7 @@ export function Motion() {
         }
       });
 
-      gsap.utils.toArray<HTMLElement>("[data-parallax]").forEach((el) => {
+      onPage("[data-parallax]").forEach((el) => {
         const amount = Number(el.dataset.parallax) || 10;
         gsap.fromTo(
           el,
@@ -136,6 +156,26 @@ export function Motion() {
             scrollTrigger: { trigger: el.parentElement ?? el, start: "top bottom", end: "bottom top", scrub: true },
           },
         );
+      });
+
+      onPage("[data-scrub-words]").forEach((el) => {
+        SplitText.create(el, {
+          type: "words",
+          autoSplit: true,
+          onSplit(self) {
+            if (inHiddenPage(el)) return;
+            return gsap.fromTo(
+              self.words,
+              { opacity: 0.16 },
+              {
+                opacity: 1,
+                ease: "none",
+                stagger: 0.1,
+                scrollTrigger: { trigger: el, start: "top 82%", end: "bottom 50%", scrub: 0.6 },
+              },
+            );
+          },
+        });
       });
     });
 
@@ -155,10 +195,3 @@ export function Motion() {
 
   return null;
 }
-
-/**
- * Inline <head> script: opt into reveal states before first paint (so
- * nothing flashes in then hides), unless the user prefers reduced motion.
- * If the Motion component hasn't started within 4s, show everything.
- */
-export const motionBootScript = `(function(){var d=document.documentElement;if(window.matchMedia('(prefers-reduced-motion: reduce)').matches)return;d.classList.add('motion');setTimeout(function(){if(!d.classList.contains('motion-ready'))d.classList.remove('motion')},4000)})();`;

@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { SolMark } from "@/components/brand/SolMark";
 import { categoriesIn, departments } from "@/data/catalog";
+import { site, whatsappLink } from "@/data/site";
 
 const columns = [
   {
@@ -13,7 +14,7 @@ const columns = [
   },
   {
     title: "Popular",
-    links: [...categoriesIn("clothing").slice(0, 4), ...categoriesIn("footwear").slice(0, 2)].map((cat) => ({
+    links: [...categoriesIn("clothing").slice(0, 4), ...categoriesIn("footwear").slice(0, 1), ...categoriesIn("accessories").slice(0, 1)].map((cat) => ({
       label: cat.label,
       href: `/shop/${cat.department}/${cat.slug}`,
     })),
@@ -21,9 +22,7 @@ const columns = [
   {
     title: "Help",
     links: [
-      { label: "Contact us", href: "/help/contact" },
-      { label: "Delivery", href: "/help/delivery" },
-      { label: "Returns & exchanges", href: "/help/returns" },
+      { label: "Contact us", href: "/#contact" },
       { label: "Size guide", href: "/help/size-guide" },
       { label: "Track your order", href: "/help/track-order" },
       { label: "FAQs", href: "/help/faq" },
@@ -34,16 +33,16 @@ const columns = [
     links: [
       { label: "Our story", href: "/about" },
       { label: "Styling service", href: "/styling" },
-      { label: "Stores", href: "/stores" },
+      { label: "Visit the store", href: "/#visit-store" },
       { label: "Careers", href: "/careers" },
     ],
   },
 ];
 
 const socials = [
-  { label: "Instagram", href: "https://instagram.com" },
-  { label: "YouTube", href: "https://youtube.com" },
-  { label: "Pinterest", href: "https://pinterest.com" },
+  { label: "Instagram", href: site.instagram.url },
+  { label: "WhatsApp", href: whatsappLink() },
+  { label: "Email", href: `mailto:${site.email}` },
 ];
 
 export function Footer() {
@@ -54,8 +53,18 @@ export function Footer() {
           <SolMark aria-hidden="true" className="h-5 w-auto" />
           <p className="mt-2 text-[11px] font-semibold tracking-[0.3em] text-muted uppercase">Soul of Lifestyle</p>
           <p className="mt-5 text-[14px] leading-relaxed text-muted">
-            Considered menswear, footwear and accessories — designed to be worn on repeat.
+            Considered menswear and footwear — designed to be worn on repeat.
           </p>
+          <address className="mt-5 text-[13px] leading-relaxed text-ink/70 not-italic">
+            {site.store.lines.map((l) => (
+              <span key={l} className="block">
+                {l}
+              </span>
+            ))}
+            <a href={`tel:${site.phone.tel}`} className="mt-2 block font-semibold text-ink hover:underline">
+              {site.phone.display}
+            </a>
+          </address>
           <ul className="mt-6 flex gap-5 text-[13px] font-medium">
             {socials.map((s) => (
               <li key={s.label}>

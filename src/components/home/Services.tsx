@@ -1,7 +1,7 @@
-import { ChatIcon, LockIcon, ReturnIcon, TruckIcon } from "@/components/icons/UiIcons";
+import { ChatIcon, CheckIcon, PinIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 import { services } from "@/data/home";
 
-const icons = [TruckIcon, ReturnIcon, LockIcon, ChatIcon];
+const icons = [CheckIcon, WhatsAppIcon, ChatIcon, PinIcon];
 
 export function Services() {
   return (

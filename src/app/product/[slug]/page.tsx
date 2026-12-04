@@ -34,13 +34,23 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
   ];
 
   // Same category first, then the rest of the department, then bestsellers.
+  // Clothing and footwear end with two caps to finish the look (picked per
+  // product, so different pages suggest different caps).
+  const caps = products.filter((p) => p.category === "caps" && p.slug !== slug);
+  const capPicks =
+    product.category === "caps" || !caps.length
+      ? []
+      : [0, 1].map((k) => caps[([...slug].reduce((n, ch) => n + ch.charCodeAt(0), 0) + k) % caps.length]).filter((p, i, a) => a.indexOf(p) === i);
   const related = [
-    ...products.filter((p) => p.slug !== slug && p.category === product.category),
-    ...products.filter((p) => p.slug !== slug && p.category !== product.category && getCategory(p.category)?.department === dept?.id),
-    ...products.filter((p) => p.bestseller && getCategory(p.category)?.department !== dept?.id),
-  ]
-    .slice(0, 8)
-    .map(withImages);
+    ...[
+      ...products.filter((p) => p.slug !== slug && p.category === product.category),
+      ...products.filter((p) => p.slug !== slug && p.category !== product.category && getCategory(p.category)?.department === dept?.id),
+      ...products.filter((p) => p.bestseller && getCategory(p.category)?.department !== dept?.id),
+    ]
+      .filter((p) => !capPicks.includes(p))
+      .slice(0, 8 - capPicks.length),
+    ...capPicks,
+  ].map(withImages);
 
   const sections = [
     {
@@ -57,12 +67,8 @@ export default async function ProductPage({ params }: PageProps<"/product/[slug]
       ),
     },
     {
-      title: "Delivery",
-      body: <p>Free standard delivery on orders over ₹2,999 (3–5 working days). Express delivery available in metro cities.</p>,
-    },
-    {
-      title: "Returns & exchanges",
-      body: <p>Return or exchange unworn items within 30 days for free. Start a return from your account or contact us.</p>,
+      title: "Ordering",
+      body: <p>Add to bag and send your order on WhatsApp — we&rsquo;ll confirm availability, delivery and payment with you directly before anything is placed.</p>,
     },
   ];
 

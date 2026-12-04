@@ -219,6 +219,78 @@
     {
       "name": "Ochre",
       "hex": "#c08a2c"
+    },
+    {
+      "name": "Mid Blue",
+      "hex": "#4a6a9c"
+    },
+    {
+      "name": "Light Wash",
+      "hex": "#b9c9dc"
+    },
+    {
+      "name": "Tobacco",
+      "hex": "#6e5a45"
+    },
+    {
+      "name": "Ice Blue",
+      "hex": "#cbdbe6"
+    },
+    {
+      "name": "Tinted Blue",
+      "hex": "#b6c4c4"
+    },
+    {
+      "name": "Bleached Blue",
+      "hex": "#bccfdf"
+    },
+    {
+      "name": "Vintage Blue",
+      "hex": "#6f8fb3"
+    },
+    {
+      "name": "Faded Black",
+      "hex": "#4b4b4d"
+    },
+    {
+      "name": "Dark Indigo",
+      "hex": "#1e2a4a"
+    },
+    {
+      "name": "Raw Indigo",
+      "hex": "#2a3a5e"
+    },
+    {
+      "name": "Rust Black",
+      "hex": "#3a2a22"
+    },
+    {
+      "name": "Olive Tint",
+      "hex": "#6b6538"
+    },
+    {
+      "name": "Smoke Brown",
+      "hex": "#5a5047"
+    },
+    {
+      "name": "Sand",
+      "hex": "#c8b48a"
+    },
+    {
+      "name": "Light Vintage",
+      "hex": "#a9bccd"
+    },
+    {
+      "name": "Mid Vintage",
+      "hex": "#7f97b0"
+    },
+    {
+      "name": "Royal Blue",
+      "hex": "#3550e0"
+    },
+    {
+      "name": "Lavender",
+      "hex": "#b59ad8"
     }
   ],
   "categories": [
@@ -367,6 +439,31 @@
       ]
     },
     {
+      "slug": "jeans",
+      "label": "Jeans",
+      "department": "clothing",
+      "price": 2499,
+      "sizes": [
+        "28",
+        "30",
+        "32",
+        "34",
+        "36",
+        "38"
+      ],
+      "description": "Sturdy cotton denim with a classic five-pocket build, washed for a soft hand and a lived-in look from the first wear.",
+      "details": [
+        "100% cotton denim",
+        "Five-pocket styling",
+        "Zip fly with button fastening",
+        "Machine wash cold, inside out"
+      ],
+      "cover": "relaxed-wide-leg-jeans-mid-blue",
+      "aliases": [
+        "Jeans"
+      ]
+    },
+    {
       "slug": "trousers",
       "label": "Trousers",
       "department": "clothing",
@@ -404,10 +501,18 @@
         "UK 10",
         "UK 11"
       ],
-      "description": "Everyday sneakers built for comfort.",
-      "details": [],
+      "description": "Everyday sneakers built for comfort — cushioned, broken-in from day one, and styled to go with the rest of your wardrobe.",
+      "details": [
+        "Cushioned footbed",
+        "Durable rubber outsole",
+        "Sizes UK 6–11 — true to size"
+      ],
       "image": "/images/categories/sneakers.jpg",
-      "aliases": []
+      "aliases": [
+        "Shoes",
+        "Sneakers"
+      ],
+      "cover": "classic-leather-low-white"
     },
     {
       "slug": "loafers",
@@ -444,6 +549,28 @@
       "details": [],
       "image": "/images/categories/boots.jpg",
       "aliases": []
+    },
+    {
+      "slug": "caps",
+      "label": "Caps",
+      "department": "accessories",
+      "price": 1299,
+      "sizes": [
+        "One Size"
+      ],
+      "description": "A soft, six-panel cotton cap with a curved peak and an adjustable strap — the easy finishing touch to any look.",
+      "details": [
+        "100% cotton twill",
+        "Six-panel, curved peak",
+        "Adjustable back strap with metal buckle",
+        "One size fits most",
+        "Spot clean only"
+      ],
+      "cover": "washed-cotton-cap-royal-blue",
+      "aliases": [
+        "Caps",
+        "SOL Caps"
+      ]
     },
     {
       "slug": "belts",
@@ -2631,7 +2758,7 @@
       ],
       "isNew": false,
       "bestseller": false,
-      "draft": false,
+      "draft": true,
       "images": [
         "/images/products/leather-court-sneaker-1.jpg",
         "/images/products/leather-court-sneaker-2.jpg"
@@ -2669,7 +2796,7 @@
       ],
       "isNew": false,
       "bestseller": false,
-      "draft": false,
+      "draft": true,
       "images": [
         "/images/products/leather-penny-loafer-1.jpg",
         "/images/products/leather-penny-loafer-2.jpg"
@@ -2707,7 +2834,7 @@
       ],
       "isNew": false,
       "bestseller": false,
-      "draft": false,
+      "draft": true,
       "images": [
         "/images/products/suede-chelsea-boot-1.jpg",
         "/images/products/suede-chelsea-boot-2.jpg"
@@ -2744,7 +2871,7 @@
       ],
       "isNew": false,
       "bestseller": false,
-      "draft": false,
+      "draft": true,
       "images": [
         "/images/products/full-grain-leather-belt-1.jpg",
         "/images/products/full-grain-leather-belt-2.jpg"
@@ -2777,7 +2904,7 @@
       ],
       "isNew": false,
       "bestseller": false,
-      "draft": false,
+      "draft": true,
       "images": [
         "/images/products/leather-weekender-bag-1.jpg",
         "/images/products/leather-weekender-bag-2.jpg"
@@ -2809,11 +2936,733 @@
       ],
       "isNew": false,
       "bestseller": false,
-      "draft": false,
+      "draft": true,
       "images": [
         "/images/products/acetate-sunglasses-1.jpg",
         "/images/products/acetate-sunglasses-2.jpg"
       ]
+    },
+    {
+      "slug": "straight-leg-jeans-mid-blue",
+      "name": "Straight Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Mid Blue",
+          "hex": "#4a6a9c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/straight-leg-jeans-mid-blue-1.jpg"
+      ],
+      "source": "Jeans/1"
+    },
+    {
+      "slug": "straight-leg-jeans-light-wash",
+      "name": "Straight Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Light Wash",
+          "hex": "#b9c9dc"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/straight-leg-jeans-light-wash-1.jpg"
+      ],
+      "source": "Jeans/10"
+    },
+    {
+      "slug": "straight-leg-jeans-washed-black",
+      "name": "Straight Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Washed Black",
+          "hex": "#35363a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/straight-leg-jeans-washed-black-1.jpg",
+        "/images/products/straight-leg-jeans-washed-black-2.jpg"
+      ],
+      "source": "Jeans/13"
+    },
+    {
+      "slug": "straight-leg-jeans-tobacco",
+      "name": "Straight Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Tobacco",
+          "hex": "#6e5a45"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/straight-leg-jeans-tobacco-1.jpg"
+      ],
+      "source": "Jeans/19"
+    },
+    {
+      "slug": "relaxed-wide-leg-jeans-mid-blue",
+      "name": "Relaxed Wide-Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Mid Blue",
+          "hex": "#4a6a9c"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-wide-leg-jeans-mid-blue-1.jpg"
+      ],
+      "source": "Jeans/5"
+    },
+    {
+      "slug": "relaxed-wide-leg-jeans-ice-blue",
+      "name": "Relaxed Wide-Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Ice Blue",
+          "hex": "#cbdbe6"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/relaxed-wide-leg-jeans-ice-blue-1.jpg"
+      ],
+      "source": "Jeans/6"
+    },
+    {
+      "slug": "vintage-tint-wide-leg-jeans-tinted-blue",
+      "name": "Vintage Tint Wide-Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Tinted Blue",
+          "hex": "#b6c4c4"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/vintage-tint-wide-leg-jeans-tinted-blue-1.jpg",
+        "/images/products/vintage-tint-wide-leg-jeans-tinted-blue-2.jpg"
+      ],
+      "source": "Jeans/2"
+    },
+    {
+      "slug": "patched-distressed-jeans-bleached-blue",
+      "name": "Patched Distressed Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Bleached Blue",
+          "hex": "#bccfdf"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/patched-distressed-jeans-bleached-blue-1.jpg"
+      ],
+      "source": "Jeans/3"
+    },
+    {
+      "slug": "distressed-straight-jeans-vintage-blue",
+      "name": "Distressed Straight Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Vintage Blue",
+          "hex": "#6f8fb3"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/distressed-straight-jeans-vintage-blue-1.jpg",
+        "/images/products/distressed-straight-jeans-vintage-blue-2.jpg"
+      ],
+      "source": "Jeans/14"
+    },
+    {
+      "slug": "distressed-straight-jeans-faded-black",
+      "name": "Distressed Straight Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Faded Black",
+          "hex": "#4b4b4d"
+        }
+      ],
+      "isNew": false,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/distressed-straight-jeans-faded-black-1.jpg",
+        "/images/products/distressed-straight-jeans-faded-black-2.jpg"
+      ],
+      "source": "Jeans/15"
+    },
+    {
+      "slug": "contrast-stitch-jeans-dark-indigo",
+      "name": "Contrast Stitch Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Dark Indigo",
+          "hex": "#1e2a4a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/contrast-stitch-jeans-dark-indigo-1.jpg",
+        "/images/products/contrast-stitch-jeans-dark-indigo-2.jpg"
+      ],
+      "source": "Jeans/4"
+    },
+    {
+      "slug": "rigid-straight-jeans-raw-indigo",
+      "name": "Rigid Straight Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Raw Indigo",
+          "hex": "#2a3a5e"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/rigid-straight-jeans-raw-indigo-1.jpg",
+        "/images/products/rigid-straight-jeans-raw-indigo-2.jpg"
+      ],
+      "source": "Jeans/11"
+    },
+    {
+      "slug": "overdyed-baggy-jeans-rust-black",
+      "name": "Overdyed Baggy Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Rust Black",
+          "hex": "#3a2a22"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/overdyed-baggy-jeans-rust-black-1.jpg",
+        "/images/products/overdyed-baggy-jeans-rust-black-2.jpg"
+      ],
+      "source": "Jeans/7"
+    },
+    {
+      "slug": "overdyed-baggy-jeans-olive-tint",
+      "name": "Overdyed Baggy Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Olive Tint",
+          "hex": "#6b6538"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/overdyed-baggy-jeans-olive-tint-1.jpg",
+        "/images/products/overdyed-baggy-jeans-olive-tint-2.jpg"
+      ],
+      "source": "Jeans/9"
+    },
+    {
+      "slug": "checkerboard-wash-jeans-vintage-blue",
+      "name": "Checkerboard Wash Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Vintage Blue",
+          "hex": "#6f8fb3"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/checkerboard-wash-jeans-vintage-blue-1.jpg"
+      ],
+      "source": "Jeans/8"
+    },
+    {
+      "slug": "cargo-jeans-smoke-brown",
+      "name": "Cargo Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Smoke Brown",
+          "hex": "#5a5047"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cargo-jeans-smoke-brown-1.jpg",
+        "/images/products/cargo-jeans-smoke-brown-2.jpg"
+      ],
+      "source": "Jeans/12"
+    },
+    {
+      "slug": "cargo-jeans-sand",
+      "name": "Cargo Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Sand",
+          "hex": "#c8b48a"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/cargo-jeans-sand-1.jpg",
+        "/images/products/cargo-jeans-sand-2.jpg"
+      ],
+      "source": "Jeans/17"
+    },
+    {
+      "slug": "vintage-straight-jeans-light-vintage",
+      "name": "Vintage Straight Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Light Vintage",
+          "hex": "#a9bccd"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/vintage-straight-jeans-light-vintage-1.jpg",
+        "/images/products/vintage-straight-jeans-light-vintage-2.jpg"
+      ],
+      "source": "Jeans/16"
+    },
+    {
+      "slug": "embroidered-pocket-jeans-mid-vintage",
+      "name": "Embroidered Pocket Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Mid Vintage",
+          "hex": "#7f97b0"
+        }
+      ],
+      "isNew": false,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-pocket-jeans-mid-vintage-1.jpg",
+        "/images/products/embroidered-pocket-jeans-mid-vintage-2.jpg"
+      ],
+      "source": "Jeans/18"
+    },
+    {
+      "slug": "knit-runner-black",
+      "name": "Knit Runner",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "price": 4499,
+      "description": "A sock-like knit upper on a ribbed, cushioned sole — the all-black runner that goes with everything you own.",
+      "isNew": true,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/knit-runner-black-1.jpg"
+      ],
+      "source": "Shoes/black-knit-350-style"
+    },
+    {
+      "slug": "wave-panel-low-sea-green",
+      "name": "Wave Panel Low",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "Sea Green",
+          "hex": "#8fb8a0"
+        },
+        {
+          "name": "White",
+          "hex": "#f5f4f0"
+        }
+      ],
+      "price": 4299,
+      "description": "A skate-inspired low-top with marbled sea-green overlays and a hand-drawn wave panel. The pair people ask about.",
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/wave-panel-low-sea-green-1.jpg"
+      ],
+      "source": "Shoes/green-marble-dunk-style-low"
+    },
+    {
+      "slug": "chunky-runner-grey-black",
+      "name": "Chunky Runner",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "Grey",
+          "hex": "#9a9a9c"
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "price": 4999,
+      "description": "Layered suede and mesh on a sculpted, chunky midsole — retro running lines with serious all-day cushioning.",
+      "isNew": true,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/chunky-runner-grey-black-1.jpg"
+      ],
+      "source": "Shoes/grey-black-chunky-runner"
+    },
+    {
+      "slug": "strap-court-low-cloud-grey",
+      "name": "Strap Court Low",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "Cloud Grey",
+          "hex": "#c9c9c7"
+        }
+      ],
+      "price": 4499,
+      "description": "A tonal grey court shoe with a buckled ankle strap, suede overlays and a translucent cupsole.",
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/strap-court-low-cloud-grey-1.jpg"
+      ],
+      "source": "Shoes/grey-white-forum-style-low"
+    },
+    {
+      "slug": "terrace-trainer-white-black",
+      "name": "Gum Sole Terrace Trainer",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f5f4f0"
+        },
+        {
+          "name": "Black",
+          "hex": "#1a1a1a"
+        }
+      ],
+      "price": 3799,
+      "description": "The low-profile terrace classic — smooth white leather, three black stripes, a suede toe and a gum sole.",
+      "isNew": true,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/terrace-trainer-white-black-1.jpg"
+      ],
+      "source": "Shoes/samba-white-black-stripes"
+    },
+    {
+      "slug": "retro-runner-silver",
+      "name": "Metallic Retro Runner",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "Silver",
+          "hex": "#c0c0c0"
+        }
+      ],
+      "price": 4799,
+      "description": "Y2K running lines in liquid silver with breathable mesh windows and a cushioned, lugged sole.",
+      "isNew": true,
+      "bestseller": false,
+      "draft": false,
+      "images": [
+        "/images/products/retro-runner-silver-1.jpg"
+      ],
+      "source": "Shoes/silver-metallic-runner"
+    },
+    {
+      "slug": "classic-leather-low-white",
+      "name": "Classic Leather Low",
+      "category": "sneakers",
+      "colours": [
+        {
+          "name": "Triple White",
+          "hex": "#f7f7f5"
+        }
+      ],
+      "price": 3999,
+      "description": "Clean, all-white leather on a stitched cupsole. The low-top you'll wear with everything, every day.",
+      "isNew": true,
+      "bestseller": true,
+      "draft": false,
+      "images": [
+        "/images/products/classic-leather-low-white-1.jpg"
+      ],
+      "source": "Shoes/white-air-force-1"
+    },
+    {
+      "slug": "washed-cotton-cap-royal-blue",
+      "name": "Washed Cotton Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Royal Blue",
+          "hex": "#3550e0"
+        }
+      ],
+      "isNew": true,
+      "bestseller": true,
+      "description": "Garment-washed cotton cap in a bold royal blue, with a softly faded finish and a relaxed, unstructured crown.",
+      "details": [
+        "100% washed cotton twill",
+        "Unstructured six-panel crown",
+        "Adjustable strap with metal buckle",
+        "One size fits most",
+        "Spot clean only"
+      ],
+      "draft": false,
+      "images": [
+        "/images/products/washed-cotton-cap-royal-blue-1.jpg",
+        "/images/products/washed-cotton-cap-royal-blue-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "orbit-logo-cap-black",
+      "name": "Orbit Logo Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": true,
+      "description": "A clean black cap with a tonal-blue orbit logo embroidered on the front panel.",
+      "draft": false,
+      "images": [
+        "/images/products/orbit-logo-cap-black-1.jpg",
+        "/images/products/orbit-logo-cap-black-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "brooklyn-washed-cap-washed-black",
+      "name": "Brooklyn Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Black",
+          "hex": "#35363a"
+        }
+      ],
+      "price": 1499,
+      "isNew": true,
+      "description": "Faded washed-black cap with BROOKLYN embroidered in tonal ecru across the front — lived-in from the first wear.",
+      "details": [
+        "100% washed cotton twill",
+        "Embroidered front lettering",
+        "Adjustable strap with metal buckle",
+        "One size fits most",
+        "Spot clean only"
+      ],
+      "draft": false,
+      "images": [
+        "/images/products/brooklyn-washed-cap-washed-black-1.jpg",
+        "/images/products/brooklyn-washed-cap-washed-black-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "cross-two-tone-cap-ivory-black",
+      "name": "Cross Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Ivory Black",
+          "hex": "#efe9dc"
+        }
+      ],
+      "price": 1499,
+      "isNew": true,
+      "description": "Ivory crown, contrast black peak and eyelets, finished with an embroidered cross motif.",
+      "draft": false,
+      "images": [
+        "/images/products/cross-two-tone-cap-ivory-black-1.jpg",
+        "/images/products/cross-two-tone-cap-ivory-black-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "eagle-two-tone-cap-cream-lavender",
+      "name": "Eagle Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Cream Lavender",
+          "hex": "#e3e2c6"
+        }
+      ],
+      "price": 1499,
+      "isNew": true,
+      "description": "Soft cream crown with a lavender peak, button and strap, and a small embroidered eagle on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/eagle-two-tone-cap-cream-lavender-1.jpg",
+        "/images/products/eagle-two-tone-cap-cream-lavender-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "wing-badge-two-tone-cap-white-red",
+      "name": "Wing Badge Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "White Red",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "price": 1499,
+      "bestseller": true,
+      "description": "White cap with a contrast red peak, button and strap, finished with an embroidered winged badge.",
+      "draft": false,
+      "images": [
+        "/images/products/wing-badge-two-tone-cap-white-red-1.jpg",
+        "/images/products/wing-badge-two-tone-cap-white-red-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "wing-patch-cap-charcoal-khaki",
+      "name": "Wing Patch Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Charcoal Khaki",
+          "hex": "#4a4847"
+        }
+      ],
+      "price": 1599,
+      "bestseller": true,
+      "description": "Washed charcoal crown and khaki peak with a vintage-style winged patch on the front.",
+      "details": [
+        "100% washed cotton twill",
+        "Woven vintage-style patch",
+        "Adjustable strap with metal buckle",
+        "One size fits most",
+        "Spot clean only"
+      ],
+      "draft": false,
+      "images": [
+        "/images/products/wing-patch-cap-charcoal-khaki-1.jpg",
+        "/images/products/wing-patch-cap-charcoal-khaki-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "crest-patch-cap-grey",
+      "name": "Crest Patch Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Grey",
+          "hex": "#a2a2a0"
+        }
+      ],
+      "price": 1499,
+      "description": "Mid-grey cotton cap with an embroidered crest patch on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/crest-patch-cap-grey-1.jpg",
+        "/images/products/crest-patch-cap-grey-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "minimal-logo-cap-navy",
+      "name": "Minimal Logo Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "description": "Deep navy cap with a small embroidered logo on the side — quiet enough to wear with anything.",
+      "draft": false,
+      "images": [
+        "/images/products/minimal-logo-cap-navy-1.jpg",
+        "/images/products/minimal-logo-cap-navy-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
+    },
+    {
+      "slug": "classic-cotton-cap-red",
+      "name": "Classic Cotton Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c8242b"
+        }
+      ],
+      "description": "A plain, bright red cotton cap — the simplest way to add a hit of colour to a look.",
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-cap-red-1.jpg",
+        "/images/products/classic-cotton-cap-red-2.jpg"
+      ],
+      "source": "caps/SOL Caps"
     }
   ]
 }

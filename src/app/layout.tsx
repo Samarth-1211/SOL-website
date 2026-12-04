@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from "next";
 import { Suspense } from "react";
-import { Motion, motionBootScript } from "@/components/motion/Motion";
+import { Motion } from "@/components/motion/Motion";
+import { Intro } from "@/components/intro/Intro";
+import { bootScript } from "@/lib/bootScripts";
 import { Inter } from "next/font/google";
 import { BagProvider } from "@/components/bag/BagProvider";
 import { BagToast } from "@/components/bag/BagToast";
@@ -18,11 +20,11 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   title: {
-    default: "S.O.L — Soul of Lifestyle | Men's Clothing, Footwear & Accessories",
+    default: "S.O.L — Soul of Lifestyle | Men's Clothing & Footwear",
     template: "%s | S.O.L",
   },
   description:
-    "Shop considered menswear: shirts, graphic sweatshirts, half-zips, track pants and trousers. Free delivery over ₹2,999 and free 30-day returns.",
+    "Shop considered menswear: shirts, graphic sweatshirts, half-zips, jeans, track pants and trousers. Styled into complete looks — order on WhatsApp.",
 };
 
 export const viewport: Viewport = {
@@ -46,9 +48,10 @@ export default function RootLayout({ children }: LayoutProps<"/">) {
   return (
     <html lang="en" className={inter.variable} suppressHydrationWarning>
       <head>
-        <script dangerouslySetInnerHTML={{ __html: motionBootScript }} />
+        <script dangerouslySetInnerHTML={{ __html: bootScript }} />
       </head>
       <body>
+        <Intro />
         <Suspense fallback={null}>
           <Motion />
         </Suspense>

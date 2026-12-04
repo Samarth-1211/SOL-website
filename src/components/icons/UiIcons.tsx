@@ -152,3 +152,38 @@ export const ZoomOutIcon = (p: P) => (
     <path d="m15.5 15.5 5.25 5.25M7.75 10.5h5.5" />
   </svg>
 );
+
+export const PhoneIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M6.6 3.75h2.6l1.4 4-1.9 1.3a11 11 0 0 0 6.25 6.25l1.3-1.9 4 1.4v2.6a2 2 0 0 1-2.2 2A16.5 16.5 0 0 1 4.6 5.95a2 2 0 0 1 2-2.2z" />
+  </svg>
+);
+
+export const MailIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="3.25" y="5.5" width="17.5" height="13" rx="1.5" />
+    <path d="m3.75 6.5 8.25 6.25 8.25-6.25" />
+  </svg>
+);
+
+export const PinIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M12 21s-6.75-6.1-6.75-11.25a6.75 6.75 0 0 1 13.5 0C18.75 14.9 12 21 12 21z" />
+    <circle cx="12" cy="9.75" r="2.5" />
+  </svg>
+);
+
+export const InstagramIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <rect x="3.5" y="3.5" width="17" height="17" rx="5" />
+    <circle cx="12" cy="12" r="4" />
+    <circle cx="17.25" cy="6.75" r="0.6" fill="currentColor" />
+  </svg>
+);
+
+export const WhatsAppIcon = (p: P) => (
+  <svg {...base} {...p}>
+    <path d="M4.2 19.8l1.1-3.9A8.25 8.25 0 1 1 8.4 19l-4.2.8z" />
+    <path d="M9.1 8.6c.2-.5.6-.5.9-.5h.4c.2 0 .4.1.5.4l.6 1.5c.1.2 0 .4-.1.6l-.5.6c.6 1.1 1.5 2 2.6 2.6l.6-.5c.2-.1.4-.2.6-.1l1.5.6c.3.1.4.3.4.5v.4c0 .3 0 .7-.5.9-.7.4-1.6.5-2.5.1a8 8 0 0 1-4.4-4.4c-.4-.9-.3-1.8.1-2.5z" />
+  </svg>
+);

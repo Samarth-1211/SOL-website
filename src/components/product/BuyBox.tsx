@@ -5,8 +5,8 @@ import clsx from "clsx";
 import { useState } from "react";
 import { useBag } from "@/components/bag/BagProvider";
 import { WishlistButton } from "./WishlistButton";
-import { FREE_SHIPPING_FROM, formatPrice, type Product } from "@/data/catalog";
-import { ReturnIcon, TruckIcon } from "@/components/icons/UiIcons";
+import { formatPrice, type Product } from "@/data/catalog";
+import { ChatIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 
 export function BuyBox({ product }: { product: Product }) {
   const { add } = useBag();
@@ -106,12 +106,12 @@ export function BuyBox({ product }: { product: Product }) {
 
       <ul className="mt-6 space-y-3 text-[13px]">
         <li className="flex items-center gap-3">
-          <TruckIcon className="size-5 shrink-0" />
-          Free delivery on orders over {formatPrice(FREE_SHIPPING_FROM)}
+          <WhatsAppIcon className="size-5 shrink-0" />
+          Order confirmed with you on WhatsApp
         </li>
         <li className="flex items-center gap-3">
-          <ReturnIcon className="size-5 shrink-0" />
-          Free returns within 30 days
+          <ChatIcon className="size-5 shrink-0" />
+          Need help with sizing or styling? Just ask
         </li>
       </ul>
     </div>

@@ -15,6 +15,8 @@ type BagState = {
   add: (line: Omit<BagLine, "qty">) => void;
   setQty: (index: number, qty: number) => void;
   remove: (index: number) => void;
+  /** Empty the bag (after an order is sent). */
+  clear: () => void;
   wishlist: string[];
   toggleWish: (slug: string) => void;
   /** Latest "added to bag" notice for the toast. */
@@ -85,6 +87,8 @@ export function BagProvider({ children }: { children: ReactNode }) {
     setLines((prev) => prev.filter((_, j) => j !== index));
   }, []);
 
+  const clear = useCallback(() => setLines([]), []);
+
   const toggleWish = useCallback((slug: string) => {
     setWishlist((prev) => (prev.includes(slug) ? prev.filter((s) => s !== slug) : [...prev, slug]));
   }, []);
@@ -98,12 +102,13 @@ export function BagProvider({ children }: { children: ReactNode }) {
       add,
       setQty,
       remove,
+      clear,
       wishlist,
       toggleWish,
       notice,
       clearNotice,
     }),
-    [lines, add, setQty, remove, wishlist, toggleWish, notice, clearNotice],
+    [lines, add, setQty, remove, clear, wishlist, toggleWish, notice, clearNotice],
   );
 
   return <BagContext value={value}>{children}</BagContext>;

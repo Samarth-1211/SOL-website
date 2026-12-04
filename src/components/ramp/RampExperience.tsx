@@ -77,15 +77,15 @@ export function RampExperience({ looks }: { looks: RampLook[] }) {
         {/* Intro — fades as the first look walks in */}
         <div
           className={clsx(
-            "pointer-events-none absolute inset-0 flex flex-col items-center px-4 pt-[16svh] pb-8 text-center transition-all duration-700 ease-[var(--ease-out-soft)] md:pt-[14svh]",
+            "pointer-events-none absolute inset-0 flex flex-col items-center px-4 pt-[5svh] pb-8 text-center transition-all duration-700 ease-[var(--ease-out-soft)] md:pt-[14svh]",
             view.intro ? "opacity-100" : "-translate-y-6 opacity-0",
           )}
         >
           <p className="eyebrow text-muted">S.O.L · The Ramp</p>
-          <h1 className="mt-3 text-[40px] leading-[1.02] font-semibold tracking-[-0.03em] text-balance md:text-[72px]">
+          <h1 className="mt-2 text-[30px] leading-[1.02] font-semibold tracking-[-0.03em] text-balance sm:mt-3 sm:text-[40px] md:text-[72px]">
             The season, walked.
           </h1>
-          <p className="mx-auto mt-4 max-w-sm text-[15px] text-muted">
+          <p className="mx-auto mt-2.5 max-w-[19rem] text-[13px] leading-snug text-muted sm:mt-4 sm:max-w-sm sm:text-[15px] sm:leading-normal">
             Scroll to bring each look down the ramp — every look turns at the end. Tap one to shop it.
           </p>
           <div aria-hidden="true" className="mt-auto h-12 w-px overflow-hidden bg-ink/15">

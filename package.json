@@ -7,6 +7,7 @@
     "dev": "next dev",
     "prebuild": "node scripts/gen-public-manifest.mjs",
     "build": "next build",
+    "build:cf": "opennextjs-cloudflare build",
     "start": "next start",
     "lint": "eslint",
     "admin": "node admin/server.mjs",

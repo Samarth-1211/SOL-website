@@ -468,7 +468,7 @@
       "slug": "jeans",
       "label": "Jeans",
       "department": "clothing",
-      "price": 2499,
+      "price": 1999,
       "sizes": [
         "28",
         "30",
@@ -1793,7 +1793,8 @@
         "/images/products/stitched-pocket-baggy-jeans-light-vintage-mxae69ur-1.jpg",
         "/images/products/stitched-pocket-baggy-jeans-light-vintage-mxae69ur-2.jpg"
       ],
-      "source": "Jeans/1_jeans"
+      "source": "Jeans/1_jeans",
+      "price": 1999
     },
     {
       "slug": "faded-wide-leg-jeans-bleached-blue",
@@ -1813,7 +1814,8 @@
         "/images/products/faded-wide-leg-jeans-bleached-blue-mxae69ur-1.jpg",
         "/images/products/faded-wide-leg-jeans-bleached-blue-mxae69ur-2.jpg"
       ],
-      "source": "Jeans/2_jeans"
+      "source": "Jeans/2_jeans",
+      "price": 1999
     },
     {
       "slug": "script-print-shirt-black",
@@ -4266,7 +4268,8 @@
       "images": [
         "/images/products/straight-leg-jeans-mid-blue-1.jpg"
       ],
-      "source": "Jeans/1"
+      "source": "Jeans/1",
+      "price": 1999
     },
     {
       "slug": "straight-leg-jeans-light-wash",
@@ -4284,7 +4287,8 @@
       "images": [
         "/images/products/straight-leg-jeans-light-wash-1.jpg"
       ],
-      "source": "Jeans/10"
+      "source": "Jeans/10",
+      "price": 1999
     },
     {
       "slug": "straight-leg-jeans-washed-black",
@@ -4303,7 +4307,8 @@
         "/images/products/straight-leg-jeans-washed-black-1.jpg",
         "/images/products/straight-leg-jeans-washed-black-2.jpg"
       ],
-      "source": "Jeans/13"
+      "source": "Jeans/13",
+      "price": 1999
     },
     {
       "slug": "straight-leg-jeans-tobacco",
@@ -4321,7 +4326,8 @@
       "images": [
         "/images/products/straight-leg-jeans-tobacco-1.jpg"
       ],
-      "source": "Jeans/19"
+      "source": "Jeans/19",
+      "price": 1999
     },
     {
       "slug": "relaxed-wide-leg-jeans-mid-blue",
@@ -4339,7 +4345,8 @@
       "images": [
         "/images/products/relaxed-wide-leg-jeans-mid-blue-1.jpg"
       ],
-      "source": "Jeans/5"
+      "source": "Jeans/5",
+      "price": 1999
     },
     {
       "slug": "relaxed-wide-leg-jeans-ice-blue",
@@ -4357,7 +4364,8 @@
       "images": [
         "/images/products/relaxed-wide-leg-jeans-ice-blue-1.jpg"
       ],
-      "source": "Jeans/6"
+      "source": "Jeans/6",
+      "price": 1999
     },
     {
       "slug": "vintage-tint-wide-leg-jeans-tinted-blue",
@@ -4376,7 +4384,8 @@
         "/images/products/vintage-tint-wide-leg-jeans-tinted-blue-1.jpg",
         "/images/products/vintage-tint-wide-leg-jeans-tinted-blue-2.jpg"
       ],
-      "source": "Jeans/2"
+      "source": "Jeans/2",
+      "price": 1999
     },
     {
       "slug": "patched-distressed-jeans-bleached-blue",
@@ -4394,7 +4403,8 @@
       "images": [
         "/images/products/patched-distressed-jeans-bleached-blue-1.jpg"
       ],
-      "source": "Jeans/3"
+      "source": "Jeans/3",
+      "price": 1999
     },
     {
       "slug": "distressed-straight-jeans-vintage-blue",
@@ -4413,7 +4423,8 @@
         "/images/products/distressed-straight-jeans-vintage-blue-1.jpg",
         "/images/products/distressed-straight-jeans-vintage-blue-2.jpg"
       ],
-      "source": "Jeans/14"
+      "source": "Jeans/14",
+      "price": 1999
     },
     {
       "slug": "distressed-straight-jeans-faded-black",
@@ -4433,7 +4444,7 @@
         "/images/products/distressed-straight-jeans-faded-black-2.jpg"
       ],
       "source": "Jeans/15",
-      "price": 2399
+      "price": 1999
     },
     {
       "slug": "contrast-stitch-jeans-dark-indigo",
@@ -4452,7 +4463,8 @@
         "/images/products/contrast-stitch-jeans-dark-indigo-1.jpg",
         "/images/products/contrast-stitch-jeans-dark-indigo-2.jpg"
       ],
-      "source": "Jeans/4"
+      "source": "Jeans/4",
+      "price": 1999
     },
     {
       "slug": "rigid-straight-jeans-raw-indigo",
@@ -4471,7 +4483,8 @@
         "/images/products/rigid-straight-jeans-raw-indigo-1.jpg",
         "/images/products/rigid-straight-jeans-raw-indigo-2.jpg"
       ],
-      "source": "Jeans/11"
+      "source": "Jeans/11",
+      "price": 1999
     },
     {
       "slug": "overdyed-baggy-jeans-rust-black",
@@ -4490,7 +4503,8 @@
         "/images/products/overdyed-baggy-jeans-rust-black-1.jpg",
         "/images/products/overdyed-baggy-jeans-rust-black-2.jpg"
       ],
-      "source": "Jeans/7"
+      "source": "Jeans/7",
+      "price": 1999
     },
     {
       "slug": "overdyed-baggy-jeans-olive-tint",
@@ -4509,7 +4523,8 @@
         "/images/products/overdyed-baggy-jeans-olive-tint-1.jpg",
         "/images/products/overdyed-baggy-jeans-olive-tint-2.jpg"
       ],
-      "source": "Jeans/9"
+      "source": "Jeans/9",
+      "price": 1999
     },
     {
       "slug": "checkerboard-wash-jeans-vintage-blue",
@@ -4527,7 +4542,8 @@
       "images": [
         "/images/products/checkerboard-wash-jeans-vintage-blue-1.jpg"
       ],
-      "source": "Jeans/8"
+      "source": "Jeans/8",
+      "price": 1999
     },
     {
       "slug": "cargo-jeans-smoke-brown",
@@ -4546,7 +4562,8 @@
         "/images/products/cargo-jeans-smoke-brown-1.jpg",
         "/images/products/cargo-jeans-smoke-brown-2.jpg"
       ],
-      "source": "Jeans/12"
+      "source": "Jeans/12",
+      "price": 1999
     },
     {
       "slug": "cargo-jeans-sand",
@@ -4565,7 +4582,8 @@
         "/images/products/cargo-jeans-sand-1.jpg",
         "/images/products/cargo-jeans-sand-2.jpg"
       ],
-      "source": "Jeans/17"
+      "source": "Jeans/17",
+      "price": 1999
     },
     {
       "slug": "vintage-straight-jeans-light-vintage",
@@ -4584,7 +4602,8 @@
         "/images/products/vintage-straight-jeans-light-vintage-1.jpg",
         "/images/products/vintage-straight-jeans-light-vintage-2.jpg"
       ],
-      "source": "Jeans/16"
+      "source": "Jeans/16",
+      "price": 1999
     },
     {
       "slug": "embroidered-pocket-jeans-mid-vintage",
@@ -4603,7 +4622,8 @@
         "/images/products/embroidered-pocket-jeans-mid-vintage-1.jpg",
         "/images/products/embroidered-pocket-jeans-mid-vintage-2.jpg"
       ],
-      "source": "Jeans/18"
+      "source": "Jeans/18",
+      "price": 1999
     },
     {
       "slug": "knit-runner-black",

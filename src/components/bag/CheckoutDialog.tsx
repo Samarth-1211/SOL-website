@@ -6,6 +6,7 @@ import { CheckIcon, CloseIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 import { setScrollLock } from "@/components/motion/Motion";
 import { formatPrice, productHref, type Product } from "@/data/catalog";
 import { site, whatsappLink } from "@/data/site";
+import { discountFor, type AppliedCoupon } from "@/data/coupons";
 import type { BagLine } from "./BagProvider";
 
 export type CheckoutItem = { line: BagLine; product: Product };
@@ -29,7 +30,8 @@ const field =
   "h-12 w-full border border-ink/15 bg-white px-4 text-[14px] outline-none transition-colors placeholder:text-ink/35 focus:border-ink";
 
 /** The WhatsApp message the store receives. */
-function orderMessage(items: CheckoutItem[], subtotal: number, d: Details) {
+function orderMessage(items: CheckoutItem[], subtotal: number, coupon: AppliedCoupon | null, d: Details) {
+  const discount = discountFor(subtotal, coupon);
   const origin = typeof window === "undefined" ? "" : window.location.origin;
   const rows = items.map(({ line, product }, i) =>
     [
@@ -47,8 +49,9 @@ function orderMessage(items: CheckoutItem[], subtotal: number, d: Details) {
     rows.join("\n\n"),
     "",
     `Subtotal: ${formatPrice(subtotal)}`,
+    ...(coupon ? [`Coupon: ${coupon.code} (${coupon.percent}% off) − ${formatPrice(discount)}`] : []),
     "Delivery: To be confirmed",
-    `*Total: ${formatPrice(subtotal)}* + delivery, if any`,
+    `*Total: ${formatPrice(subtotal - discount)}* + delivery, if any`,
     "",
     "*Billing & delivery details*",
     `Name: ${d.name}`,
@@ -70,11 +73,14 @@ export function CheckoutDialog({
   onClose,
   items,
   subtotal,
+  coupon,
   onSent,
 }: {
   onClose: () => void;
   items: CheckoutItem[];
   subtotal: number;
+  /** Applied coupon, if any — its discount comes off the whole bill. */
+  coupon: AppliedCoupon | null;
   /** Called after the shopper chooses to empty the bag. */
   onSent: () => void;
 }) {
@@ -89,6 +95,8 @@ export function CheckoutDialog({
     }
   });
   const [sentUrl, setSentUrl] = useState<string | null>(null);
+  const discount = discountFor(subtotal, coupon);
+  const total = subtotal - discount;
 
   useEffect(() => {
     const el = dialog.current;
@@ -109,7 +117,7 @@ export function CheckoutDialog({
     } catch {
       /* storage unavailable */
     }
-    const url = whatsappLink(orderMessage(items, subtotal, clean));
+    const url = whatsappLink(orderMessage(items, subtotal, coupon, clean));
     window.open(url, "_blank", "noopener");
     setSentUrl(url);
   }
@@ -181,7 +189,7 @@ export function CheckoutDialog({
             <form id="checkout-form" onSubmit={send} className="grid gap-4">
               <section className="bg-sand p-4 text-[13px]">
                 <p className="font-semibold">
-                  {items.reduce((n, i) => n + i.line.qty, 0)} item(s) · {formatPrice(subtotal)}
+                  {items.reduce((n, i) => n + i.line.qty, 0)} item(s) · {formatPrice(total)}
                 </p>
                 <ul className="mt-2 space-y-1 text-ink/70">
                   {items.map(({ line, product }) => (
@@ -192,6 +200,14 @@ export function CheckoutDialog({
                       <span className="shrink-0">{formatPrice(product.price * line.qty)}</span>
                     </li>
                   ))}
+                  {coupon && (
+                    <li className="flex justify-between gap-4 border-t border-sand-2 pt-1.5 font-medium text-[#2f7a4b]">
+                      <span>
+                        Coupon {coupon.code} · {coupon.percent}% off
+                      </span>
+                      <span className="shrink-0">−{formatPrice(discount)}</span>
+                    </li>
+                  )}
                 </ul>
               </section>
 
@@ -265,7 +281,8 @@ export function CheckoutDialog({
             <div className="mb-3 flex justify-between text-[15px] font-semibold">
               <span>Total</span>
               <span>
-                {formatPrice(subtotal)}
+                {discount > 0 && <span className="mr-2 text-[13px] font-normal text-muted line-through">{formatPrice(subtotal)}</span>}
+                {formatPrice(total)}
                 <span className="ml-1 text-[12px] font-normal text-muted">+ delivery, if any</span>
               </span>
             </div>

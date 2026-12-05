@@ -1,24 +1,52 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { useEffect, useState } from "react";
 import { useBag } from "./BagProvider";
 import { CheckoutDialog } from "./CheckoutDialog";
+import { AnimatedPrice, CouponBox } from "./Coupon";
 import { SmartImage } from "@/components/ui/SmartImage";
 import { ButtonLink } from "@/components/ui/Button";
 import { MinusIcon, PlusIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 import { ProductCard } from "@/components/product/ProductCard";
 import { formatPrice, productHref, type Product } from "@/data/catalog";
+import { discountFor, findCoupon, type AppliedCoupon } from "@/data/coupons";
+
+const COUPON_KEY = "sol.coupon.v1";
 
 export function BagView({ catalog }: { catalog: Product[] }) {
   const { lines, setQty, remove, clear } = useBag();
   const [checkout, setCheckout] = useState(false);
+  const [coupon, setCoupon] = useState<AppliedCoupon | null>(null);
+
+  // Remember an applied code on this device (re-checked against the current list).
+  useEffect(() => {
+    try {
+      const saved = window.localStorage.getItem(COUPON_KEY);
+      // eslint-disable-next-line react-hooks/set-state-in-effect
+      if (saved) setCoupon(findCoupon(saved));
+    } catch {
+      /* storage unavailable */
+    }
+  }, []);
+
+  const applyCoupon = (c: AppliedCoupon | null) => {
+    setCoupon(c);
+    try {
+      if (c) window.localStorage.setItem(COUPON_KEY, c.code);
+      else window.localStorage.removeItem(COUPON_KEY);
+    } catch {
+      /* storage unavailable */
+    }
+  };
   const bySlug = new Map(catalog.map((p) => [p.slug, p]));
   const items = lines
     .map((line, index) => ({ line, index, product: bySlug.get(line.slug) }))
     .filter((x): x is typeof x & { product: Product } => Boolean(x.product));
 
   const subtotal = items.reduce((sum, { line, product }) => sum + product.price * line.qty, 0);
+  const discount = discountFor(subtotal, coupon);
+  const total = subtotal - discount;
 
   if (!items.length) {
     return (
@@ -76,17 +104,33 @@ export function BagView({ catalog }: { catalog: Product[] }) {
         <dl className="mt-5 space-y-3 text-[14px]">
           <div className="flex justify-between">
             <dt>Subtotal</dt>
-            <dd>{formatPrice(subtotal)}</dd>
+            <dd>
+              <AnimatedPrice value={subtotal} />
+            </dd>
           </div>
+          {coupon && (
+            <div key={coupon.code} className="discount-row flex justify-between text-[#2f7a4b]">
+              <dt>Discount ({coupon.code} · {coupon.percent}%)</dt>
+              <dd className="font-semibold">
+                −<AnimatedPrice value={discount} />
+              </dd>
+            </div>
+          )}
           <div className="flex justify-between">
             <dt>Delivery</dt>
             <dd className="text-muted">Confirmed on WhatsApp</dd>
           </div>
           <div className="flex justify-between border-t border-sand-2 pt-3 text-[15px] font-semibold">
             <dt>Total</dt>
-            <dd>{formatPrice(subtotal)}</dd>
+            <dd className="text-right">
+              {discount > 0 && (
+                <span className="mr-2 text-[13px] font-normal text-muted line-through">{formatPrice(subtotal)}</span>
+              )}
+              <AnimatedPrice value={total} />
+            </dd>
           </div>
         </dl>
+        <CouponBox coupon={coupon} saving={discount} onApply={applyCoupon} onRemove={() => applyCoupon(null)} />
         <button
           type="button"
           onClick={() => setCheckout(true)}
@@ -104,7 +148,11 @@ export function BagView({ catalog }: { catalog: Product[] }) {
           onClose={() => setCheckout(false)}
           items={items.map(({ line, product }) => ({ line, product }))}
           subtotal={subtotal}
-          onSent={clear}
+          coupon={coupon}
+          onSent={() => {
+            clear();
+            applyCoupon(null);
+          }}
         />
       )}
     </div>

@@ -476,3 +476,88 @@ html.intro-on {
     transform: translateY(0);
   }
 }
+
+/* ------------------------------------------------------------------ */
+/*  Coupon — see components/bag/Coupon.tsx                             */
+/* ------------------------------------------------------------------ */
+.coupon-shake {
+  animation: coupon-shake 0.45s cubic-bezier(0.36, 0.07, 0.19, 0.97);
+}
+@keyframes coupon-shake {
+  15%, 85% { transform: translateX(-2px); }
+  30%, 70% { transform: translateX(5px); }
+  45% { transform: translateX(-7px); }
+  60% { transform: translateX(7px); }
+}
+
+.coupon-applied {
+  animation: coupon-in 0.55s cubic-bezier(0.2, 0.9, 0.25, 1.15) both;
+}
+@keyframes coupon-in {
+  from { opacity: 0; transform: translateY(8px) scale(0.96); }
+  to { opacity: 1; transform: none; }
+}
+
+.coupon-check {
+  animation: coupon-pop 0.6s 0.15s cubic-bezier(0.3, 1.6, 0.5, 1) both;
+}
+@keyframes coupon-pop {
+  from { transform: scale(0) rotate(-45deg); }
+  to { transform: scale(1) rotate(0); }
+}
+
+/* A soft ring + sparkles bursting out from behind the tick. */
+.coupon-burst {
+  position: absolute;
+  left: 32px;
+  top: 50%;
+  width: 8px;
+  height: 8px;
+  margin: -4px 0 0 -4px;
+  border-radius: 9999px;
+  pointer-events: none;
+  box-shadow:
+    0 -22px 0 -1px #2f7a4b, 19px -11px 0 -1px #e3b341, 19px 11px 0 -1px #2f7a4b,
+    0 22px 0 -1px #e3b341, -19px 11px 0 -1px #2f7a4b, -19px -11px 0 -1px #e3b341;
+  animation: coupon-sparkle 0.8s 0.25s ease-out both;
+}
+.coupon-burst::after {
+  content: "";
+  position: absolute;
+  inset: -12px;
+  border-radius: inherit;
+  border: 2px solid #2f7a4b;
+  animation: coupon-ring 0.7s 0.2s ease-out both;
+}
+@keyframes coupon-sparkle {
+  from { opacity: 1; transform: scale(0.3); }
+  70% { opacity: 1; }
+  to { opacity: 0; transform: scale(1.6); }
+}
+@keyframes coupon-ring {
+  from { opacity: 0.7; transform: scale(0.4); }
+  to { opacity: 0; transform: scale(2.2); }
+}
+
+/* Discount row in the order summary slides open. */
+.discount-row {
+  animation: discount-row 0.5s cubic-bezier(0.2, 0.9, 0.25, 1) both;
+}
+@keyframes discount-row {
+  from { opacity: 0; transform: translateX(-10px); clip-path: inset(0 100% 0 0); }
+  to { opacity: 1; transform: none; clip-path: inset(0 0 0 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .coupon-shake,
+  .coupon-applied,
+  .coupon-check,
+  .discount-row,
+  .coupon-burst,
+  .coupon-burst::after {
+    animation: none;
+  }
+  .coupon-burst {
+    display: none;
+  }
+}

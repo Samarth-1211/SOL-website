@@ -343,6 +343,32 @@
       ]
     },
     {
+      "slug": "polo-t-shirts",
+      "label": "Polo T-Shirts",
+      "department": "clothing",
+      "price": 1299,
+      "sizes": [
+        "S",
+        "M",
+        "L",
+        "XL",
+        "XXL"
+      ],
+      "description": "Cotton piqué polo with a ribbed collar and cuffs and a classic regular fit.",
+      "details": [
+        "Cotton-rich piqué",
+        "Ribbed collar and cuffs",
+        "Regular fit",
+        "Machine wash cold"
+      ],
+      "cover": "crest-graphic-polo-red",
+      "aliases": [
+        "Polo T-Shirts",
+        "Polos",
+        "Polo"
+      ]
+    },
+    {
       "slug": "sweatshirts",
       "label": "Sweatshirts",
       "department": "clothing",
@@ -573,6 +599,27 @@
       ]
     },
     {
+      "slug": "perfumes",
+      "label": "Perfumes",
+      "department": "accessories",
+      "price": 999,
+      "sizes": [
+        "60 ml"
+      ],
+      "description": "A long-lasting fragrance in a 60 ml spray bottle.",
+      "details": [
+        "60 ml spray bottle",
+        "Apply to pulse points",
+        "Store away from heat and direct sunlight"
+      ],
+      "cover": "king-of-rome-black-gold",
+      "aliases": [
+        "perfumes",
+        "Perfumes",
+        "Fragrance"
+      ]
+    },
+    {
       "slug": "belts",
       "label": "Belts",
       "department": "accessories",
@@ -618,6 +665,1157 @@
   ],
   "products": [
     {
+      "slug": "colour-block-zip-polo-green",
+      "name": "Colour-Block Zip Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Green",
+          "hex": "#4f7d63"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Short-sleeve piqué polo with a quarter-zip placket and crisp white side panels.",
+      "draft": false,
+      "images": [
+        "/images/products/colour-block-zip-polo-green-mxae69ur-1.jpg",
+        "/images/products/colour-block-zip-polo-green-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/1"
+    },
+    {
+      "slug": "crest-graphic-polo-sage-green",
+      "name": "Crest Graphic Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Sage Green",
+          "hex": "#6f9585"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Piqué polo with a chest crest, bold front lettering and tipped collar and cuffs.",
+      "draft": false,
+      "images": [
+        "/images/products/crest-graphic-polo-sage-green-mxae69ur-1.jpg"
+      ],
+      "source": "Polo T-Shirts/2"
+    },
+    {
+      "slug": "colour-block-zip-polo-ice-blue",
+      "name": "Colour-Block Zip Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Ice Blue",
+          "hex": "#cbdbe6"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Quarter-zip piqué polo in pale ice blue with contrast black side panels.",
+      "draft": false,
+      "images": [
+        "/images/products/colour-block-zip-polo-ice-blue-mxae69ur-1.jpg",
+        "/images/products/colour-block-zip-polo-ice-blue-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/3"
+    },
+    {
+      "slug": "racing-panel-polo-navy",
+      "name": "Racing Panel Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Motorsport-inspired polo with a contrast shoulder stripe and embroidered badges.",
+      "draft": false,
+      "images": [
+        "/images/products/racing-panel-polo-navy-mxae69ur-1.jpg",
+        "/images/products/racing-panel-polo-navy-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/4"
+    },
+    {
+      "slug": "racing-panel-polo-green",
+      "name": "Racing Panel Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Green",
+          "hex": "#1f9a4b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Motorsport-inspired polo in vivid green with navy shoulder panels and embroidered badges.",
+      "draft": false,
+      "images": [
+        "/images/products/racing-panel-polo-green-mxae69ur-1.jpg",
+        "/images/products/racing-panel-polo-green-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/5"
+    },
+    {
+      "slug": "contrast-yoke-polo-black",
+      "name": "Contrast Yoke Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Black piqué polo with a two-tone shoulder yoke, tipped sleeves and an embroidered chest logo.",
+      "draft": false,
+      "images": [
+        "/images/products/contrast-yoke-polo-black-mxae69ur-1.jpg",
+        "/images/products/contrast-yoke-polo-black-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/6"
+    },
+    {
+      "slug": "racing-panel-polo-black",
+      "name": "Racing Panel Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Motorsport-inspired black polo with a white shoulder stripe and embroidered badges.",
+      "draft": false,
+      "images": [
+        "/images/products/racing-panel-polo-black-mxae69ur-1.jpg",
+        "/images/products/racing-panel-polo-black-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/7"
+    },
+    {
+      "slug": "crest-graphic-polo-red",
+      "name": "Crest Graphic Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c8242b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Piqué polo in bright red with a chest crest, front lettering and a navy sleeve panel.",
+      "draft": false,
+      "images": [
+        "/images/products/crest-graphic-polo-red-mxae69ur-1.jpg",
+        "/images/products/crest-graphic-polo-red-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/8"
+    },
+    {
+      "slug": "crest-graphic-polo-yellow",
+      "name": "Crest Graphic Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Yellow",
+          "hex": "#d9c63a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Piqué polo in sunny yellow with a chest crest, front lettering and tipped collar.",
+      "draft": false,
+      "images": [
+        "/images/products/crest-graphic-polo-yellow-mxae69ur-1.jpg",
+        "/images/products/crest-graphic-polo-yellow-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/9"
+    },
+    {
+      "slug": "embroidered-vine-polo-sage",
+      "name": "Embroidered Vine Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Sage",
+          "hex": "#a5b39a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Soft sage polo with tonal vine embroidery across the chest and a tipped collar.",
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-vine-polo-sage-mxae69ur-1.jpg",
+        "/images/products/embroidered-vine-polo-sage-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/10"
+    },
+    {
+      "slug": "colour-block-polo-brick",
+      "name": "Colour-Block Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Brick",
+          "hex": "#b4574b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Two-tone polo with a cream yoke over a brick-red body and contrast trims.",
+      "draft": false,
+      "images": [
+        "/images/products/colour-block-polo-brick-mxae69ur-1.jpg",
+        "/images/products/colour-block-polo-brick-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/11"
+    },
+    {
+      "slug": "embroidered-palm-polo-slate-green",
+      "name": "Embroidered Palm Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Slate Green",
+          "hex": "#6f8c86"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Slate-green polo with scattered palm embroidery and a tipped collar.",
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-palm-polo-slate-green-mxae69ur-1.jpg",
+        "/images/products/embroidered-palm-polo-slate-green-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/12"
+    },
+    {
+      "slug": "vintage-graphic-polo-black",
+      "name": "Vintage Graphic Polo",
+      "category": "polo-t-shirts",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Black polo with a large vintage polo-club print on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/vintage-graphic-polo-black-mxae69ur-1.jpg",
+        "/images/products/vintage-graphic-polo-black-mxae69ur-2.jpg"
+      ],
+      "source": "Polo T-Shirts/13"
+    },
+    {
+      "slug": "distressed-slogan-cap-washed-grey",
+      "name": "Distressed Slogan Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Grey",
+          "hex": "#6e7680"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed cotton cap with raised slogan embroidery and a frayed, distressed peak.",
+      "draft": false,
+      "images": [
+        "/images/products/distressed-slogan-cap-washed-grey-mxae69ur-1.jpg",
+        "/images/products/distressed-slogan-cap-washed-grey-mxae69ur-2.jpg"
+      ],
+      "source": "caps/1"
+    },
+    {
+      "slug": "distressed-slogan-cap-washed-berry",
+      "name": "Distressed Slogan Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Berry",
+          "hex": "#a8475a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed berry-red cap with raised slogan embroidery and a frayed, distressed peak.",
+      "draft": false,
+      "images": [
+        "/images/products/distressed-slogan-cap-washed-berry-mxae69ur-1.jpg",
+        "/images/products/distressed-slogan-cap-washed-berry-mxae69ur-2.jpg"
+      ],
+      "source": "caps/2"
+    },
+    {
+      "slug": "monogram-two-tone-cap-cream-lilac",
+      "name": "Monogram Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Cream / Lilac",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Cream cap with an embroidered monogram and a soft lilac peak.",
+      "draft": false,
+      "images": [
+        "/images/products/monogram-two-tone-cap-cream-lilac-mxae69ur-1.jpg",
+        "/images/products/monogram-two-tone-cap-cream-lilac-mxae69ur-2.jpg"
+      ],
+      "source": "caps/3"
+    },
+    {
+      "slug": "cross-two-tone-cap-cream-olive",
+      "name": "Cross Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Cream / Olive",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Cream cotton cap with an embroidered cross and an olive peak.",
+      "draft": false,
+      "images": [
+        "/images/products/cross-two-tone-cap-cream-olive-mxae69ur-1.jpg",
+        "/images/products/cross-two-tone-cap-cream-olive-mxae69ur-2.jpg"
+      ],
+      "source": "caps/4"
+    },
+    {
+      "slug": "crest-patch-cap-grey",
+      "name": "Crest Patch Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Grey",
+          "hex": "#a2a6ab"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Grey cap with an embroidered football crest patch on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/crest-patch-cap-grey-mxae69ur-1.jpg",
+        "/images/products/crest-patch-cap-grey-mxae69ur-2.jpg"
+      ],
+      "source": "caps/5"
+    },
+    {
+      "slug": "brooklyn-washed-cap-washed-charcoal",
+      "name": "Brooklyn Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Charcoal",
+          "hex": "#4f4f4c"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Garment-washed charcoal cap with raised Brooklyn 1947 embroidery.",
+      "draft": false,
+      "images": [
+        "/images/products/brooklyn-washed-cap-washed-charcoal-mxae69ur-1.jpg",
+        "/images/products/brooklyn-washed-cap-washed-charcoal-mxae69ur-2.jpg"
+      ],
+      "source": "caps/6"
+    },
+    {
+      "slug": "distressed-cotton-cap-sand",
+      "name": "Distressed Cotton Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Sand",
+          "hex": "#c8b48a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Plain sand cotton cap with a lightly distressed peak — an easy everyday cap.",
+      "draft": false,
+      "images": [
+        "/images/products/distressed-cotton-cap-sand-mxae69ur-1.jpg",
+        "/images/products/distressed-cotton-cap-sand-mxae69ur-2.jpg"
+      ],
+      "source": "caps/7"
+    },
+    {
+      "slug": "minimal-logo-cap-black",
+      "name": "Minimal Logo Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Clean black cap with a small tonal logo on the side.",
+      "draft": false,
+      "images": [
+        "/images/products/minimal-logo-cap-black-mxae69ur-1.jpg",
+        "/images/products/minimal-logo-cap-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/8"
+    },
+    {
+      "slug": "wing-patch-cap-charcoal-khaki",
+      "name": "Wing Patch Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Charcoal / Khaki",
+          "hex": "#4f4f4c"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed charcoal cap with an embroidered wing patch and a khaki peak.",
+      "draft": false,
+      "images": [
+        "/images/products/wing-patch-cap-charcoal-khaki-mxae69ur-1.jpg",
+        "/images/products/wing-patch-cap-charcoal-khaki-mxae69ur-2.jpg"
+      ],
+      "source": "caps/9"
+    },
+    {
+      "slug": "statement-slogan-cap-red",
+      "name": "Statement Slogan Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#b8202e"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Red cotton cap with layered slogan embroidery on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/statement-slogan-cap-red-mxae69ur-1.jpg",
+        "/images/products/statement-slogan-cap-red-mxae69ur-2.jpg"
+      ],
+      "source": "caps/10"
+    },
+    {
+      "slug": "city-script-two-tone-cap-black-brown",
+      "name": "City Script Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Black / Brown",
+          "hex": "#2a2a2a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed black cap with New York script embroidery and a suede-look brown peak.",
+      "draft": false,
+      "images": [
+        "/images/products/city-script-two-tone-cap-black-brown-mxae69ur-1.jpg",
+        "/images/products/city-script-two-tone-cap-black-brown-mxae69ur-2.jpg"
+      ],
+      "source": "caps/11"
+    },
+    {
+      "slug": "classic-cotton-cap-navy",
+      "name": "Classic Cotton Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Navy",
+          "hex": "#1f2a44"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A clean, unbranded navy cotton cap with a curved peak.",
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-cap-navy-mxae69ur-1.jpg",
+        "/images/products/classic-cotton-cap-navy-mxae69ur-2.jpg"
+      ],
+      "source": "caps/12"
+    },
+    {
+      "slug": "tonal-slogan-washed-cap-washed-blue-grey",
+      "name": "Tonal Slogan Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Blue Grey",
+          "hex": "#6c7a88"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed blue-grey cap with tonal raised lettering.",
+      "draft": false,
+      "images": [
+        "/images/products/tonal-slogan-washed-cap-washed-blue-grey-mxae69ur-1.jpg",
+        "/images/products/tonal-slogan-washed-cap-washed-blue-grey-mxae69ur-2.jpg"
+      ],
+      "source": "caps/13"
+    },
+    {
+      "slug": "orbit-logo-cap-black",
+      "name": "Orbit Logo Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Black cotton cap with a bright blue embroidered orbit logo.",
+      "draft": false,
+      "images": [
+        "/images/products/orbit-logo-cap-black-mxae69ur-1.jpg",
+        "/images/products/orbit-logo-cap-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/14"
+    },
+    {
+      "slug": "monogram-cap-royal-blue",
+      "name": "Monogram Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Royal Blue",
+          "hex": "#2f4fd0"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Structured royal-blue cap with a bold white embroidered monogram.",
+      "draft": false,
+      "images": [
+        "/images/products/monogram-cap-royal-blue-mxae69ur-1.jpg",
+        "/images/products/monogram-cap-royal-blue-mxae69ur-2.jpg"
+      ],
+      "source": "caps/15"
+    },
+    {
+      "slug": "racing-badge-cap-black",
+      "name": "Racing Badge Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Black cap with an embroidered racing badge on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/racing-badge-cap-black-mxae69ur-1.jpg",
+        "/images/products/racing-badge-cap-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/16"
+    },
+    {
+      "slug": "script-monogram-cap-dark-brown",
+      "name": "Script Monogram Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Dark Brown",
+          "hex": "#3a2a22"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Dark brown cap with a light blue script monogram.",
+      "draft": false,
+      "images": [
+        "/images/products/script-monogram-cap-dark-brown-mxae69ur-1.jpg",
+        "/images/products/script-monogram-cap-dark-brown-mxae69ur-2.jpg"
+      ],
+      "source": "caps/17"
+    },
+    {
+      "slug": "west-coast-washed-cap-denim-blue",
+      "name": "West Coast Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Denim Blue",
+          "hex": "#5b7d9e"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed denim-blue cap with W.Coast embroidery.",
+      "draft": false,
+      "images": [
+        "/images/products/west-coast-washed-cap-denim-blue-mxae69ur-1.jpg",
+        "/images/products/west-coast-washed-cap-denim-blue-mxae69ur-2.jpg"
+      ],
+      "source": "caps/18"
+    },
+    {
+      "slug": "washed-cotton-cap-royal-blue",
+      "name": "Washed Cotton Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Royal Blue",
+          "hex": "#3d63c0"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Garment-washed cotton cap in royal blue with a softly faded finish.",
+      "draft": false,
+      "images": [
+        "/images/products/washed-cotton-cap-royal-blue-mxae69ur-1.jpg",
+        "/images/products/washed-cotton-cap-royal-blue-mxae69ur-2.jpg"
+      ],
+      "source": "caps/19"
+    },
+    {
+      "slug": "city-script-two-tone-cap-cream-navy",
+      "name": "City Script Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Cream / Navy",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Cream cap with New York City script embroidery and a navy peak.",
+      "draft": false,
+      "images": [
+        "/images/products/city-script-two-tone-cap-cream-navy-mxae69ur-1.jpg",
+        "/images/products/city-script-two-tone-cap-cream-navy-mxae69ur-2.jpg"
+      ],
+      "source": "caps/20"
+    },
+    {
+      "slug": "varsity-letter-cap-maroon-white",
+      "name": "Varsity Letter Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Maroon / White",
+          "hex": "#6b1f27"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Maroon cap with a white varsity letter and a white peak.",
+      "draft": false,
+      "images": [
+        "/images/products/varsity-letter-cap-maroon-white-mxae69ur-1.jpg",
+        "/images/products/varsity-letter-cap-maroon-white-mxae69ur-2.jpg"
+      ],
+      "source": "caps/21"
+    },
+    {
+      "slug": "club-crest-cap-red",
+      "name": "Club Crest Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c8242b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Red cap with an embroidered football club crest.",
+      "draft": false,
+      "images": [
+        "/images/products/club-crest-cap-red-mxae69ur-1.jpg",
+        "/images/products/club-crest-cap-red-mxae69ur-2.jpg"
+      ],
+      "source": "caps/22"
+    },
+    {
+      "slug": "bull-logo-two-tone-cap-white-black",
+      "name": "Bull Logo Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "White / Black",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Soft white cap with an embroidered bull logo and a black peak.",
+      "draft": false,
+      "images": [
+        "/images/products/bull-logo-two-tone-cap-white-black-mxae69ur-1.jpg",
+        "/images/products/bull-logo-two-tone-cap-white-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/23"
+    },
+    {
+      "slug": "crest-patch-cap-red",
+      "name": "Crest Patch Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Red",
+          "hex": "#c8242b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Red cap with an embroidered football crest patch on the front.",
+      "draft": false,
+      "images": [
+        "/images/products/crest-patch-cap-red-mxae69ur-1.jpg",
+        "/images/products/crest-patch-cap-red-mxae69ur-2.jpg"
+      ],
+      "source": "caps/24"
+    },
+    {
+      "slug": "nyc-washed-cap-washed-navy",
+      "name": "NYC Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Navy",
+          "hex": "#3b4a63"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed navy cap with tonal raised NYC embroidery.",
+      "draft": false,
+      "images": [
+        "/images/products/nyc-washed-cap-washed-navy-mxae69ur-1.jpg",
+        "/images/products/nyc-washed-cap-washed-navy-mxae69ur-2.jpg"
+      ],
+      "source": "caps/25"
+    },
+    {
+      "slug": "classic-cotton-cap-black",
+      "name": "Classic Cotton Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Black",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A clean, unbranded black cotton cap with a curved peak.",
+      "draft": false,
+      "images": [
+        "/images/products/classic-cotton-cap-black-mxae69ur-1.jpg",
+        "/images/products/classic-cotton-cap-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/26"
+    },
+    {
+      "slug": "hoops-logo-two-tone-cap-white-purple",
+      "name": "Hoops Logo Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "White / Purple",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "White cap with an embroidered basketball logo and a purple peak.",
+      "draft": false,
+      "images": [
+        "/images/products/hoops-logo-two-tone-cap-white-purple-mxae69ur-1.jpg",
+        "/images/products/hoops-logo-two-tone-cap-white-purple-mxae69ur-2.jpg"
+      ],
+      "source": "caps/27"
+    },
+    {
+      "slug": "royal-crest-cap-white",
+      "name": "Royal Crest Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "White",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "White cap with an embroidered gold football crest.",
+      "draft": false,
+      "images": [
+        "/images/products/royal-crest-cap-white-mxae69ur-1.jpg",
+        "/images/products/royal-crest-cap-white-mxae69ur-2.jpg"
+      ],
+      "source": "caps/28"
+    },
+    {
+      "slug": "monogram-two-tone-cap-cream-pink",
+      "name": "Monogram Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Cream / Pink",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Cream cap with a pink embroidered monogram and a pink peak.",
+      "draft": false,
+      "images": [
+        "/images/products/monogram-two-tone-cap-cream-pink-mxae69ur-1.jpg",
+        "/images/products/monogram-two-tone-cap-cream-pink-mxae69ur-2.jpg"
+      ],
+      "source": "caps/29"
+    },
+    {
+      "slug": "nyc-washed-cap-stone",
+      "name": "NYC Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Stone",
+          "hex": "#cbbfa8"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed stone cap with tonal raised NYC embroidery.",
+      "draft": false,
+      "images": [
+        "/images/products/nyc-washed-cap-stone-mxae69ur-1.jpg",
+        "/images/products/nyc-washed-cap-stone-mxae69ur-2.jpg"
+      ],
+      "source": "caps/30"
+    },
+    {
+      "slug": "brooklyn-washed-cap-brown",
+      "name": "Brooklyn Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Brown",
+          "hex": "#6a4a33"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Garment-washed brown cap with Brooklyn 1947 embroidery.",
+      "draft": false,
+      "images": [
+        "/images/products/brooklyn-washed-cap-brown-mxae69ur-1.jpg",
+        "/images/products/brooklyn-washed-cap-brown-mxae69ur-2.jpg"
+      ],
+      "source": "caps/31"
+    },
+    {
+      "slug": "nyc-washed-cap-washed-black",
+      "name": "NYC Washed Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Washed Black",
+          "hex": "#35363a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed black cap with tonal raised NYC embroidery.",
+      "draft": false,
+      "images": [
+        "/images/products/nyc-washed-cap-washed-black-mxae69ur-1.jpg",
+        "/images/products/nyc-washed-cap-washed-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/32"
+    },
+    {
+      "slug": "bull-logo-structured-cap-white-black",
+      "name": "Bull Logo Structured Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "White / Black",
+          "hex": "#f6f5f1"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Structured white cap with a bull logo, a side flag and a black peak.",
+      "draft": false,
+      "images": [
+        "/images/products/bull-logo-structured-cap-white-black-mxae69ur-1.jpg",
+        "/images/products/bull-logo-structured-cap-white-black-mxae69ur-2.jpg"
+      ],
+      "source": "caps/33"
+    },
+    {
+      "slug": "cross-two-tone-cap-cream-navy",
+      "name": "Cross Two-Tone Cap",
+      "category": "caps",
+      "colours": [
+        {
+          "name": "Cream / Navy",
+          "hex": "#ebe2cf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Cream cotton cap with an embroidered navy cross and a navy peak.",
+      "draft": false,
+      "images": [
+        "/images/products/cross-two-tone-cap-cream-navy-mxae69ur-1.jpg",
+        "/images/products/cross-two-tone-cap-cream-navy-mxae69ur-2.jpg"
+      ],
+      "source": "caps/34"
+    },
+    {
+      "slug": "king-of-rome-black-gold",
+      "name": "King of Rome",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Black / Gold",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A bold, warm fragrance in a black bottle with a knurled gold cap.",
+      "draft": false,
+      "images": [
+        "/images/products/king-of-rome-black-gold-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/01-king-of-rome"
+    },
+    {
+      "slug": "imagination-black-gold",
+      "name": "Imagination",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Black / Gold",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A fresh, airy fragrance in a matte black bottle with a gold sphere cap.",
+      "draft": false,
+      "images": [
+        "/images/products/imagination-black-gold-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/02-imagination"
+    },
+    {
+      "slug": "ombre-leather-black-gold",
+      "name": "Ombre Leather",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Black / Gold",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A rich, smoky leather fragrance in a black bottle with a gold sphere cap.",
+      "draft": false,
+      "images": [
+        "/images/products/ombre-leather-black-gold-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/03-ombre-leather"
+    },
+    {
+      "slug": "tus-leather-black-gold",
+      "name": "Tus Leather",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Black / Gold",
+          "hex": "#141414"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A warm leather fragrance in a black bottle with a gold sphere cap.",
+      "draft": false,
+      "images": [
+        "/images/products/tus-leather-black-gold-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/04-tus-leather"
+    },
+    {
+      "slug": "coco-channel-amber",
+      "name": "Coco Channel",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Amber",
+          "hex": "#b5651d"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A classic, elegant fragrance in a faceted amber bottle.",
+      "draft": false,
+      "images": [
+        "/images/products/coco-channel-amber-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/05-coco-channel"
+    },
+    {
+      "slug": "pfum-signature-amber",
+      "name": "PFUM Signature",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Amber",
+          "hex": "#e8784a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Inhale confidence, exhale elegance — our signature PFUM fragrance.",
+      "draft": false,
+      "images": [
+        "/images/products/pfum-signature-amber-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/06-pfum"
+    },
+    {
+      "slug": "hawas-ice-red-gold",
+      "name": "Hawas Ice",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Red / Gold",
+          "hex": "#c8242b"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "A cool, icy-fresh fragrance in a gradient red bottle.",
+      "draft": false,
+      "images": [
+        "/images/products/hawas-ice-red-gold-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/07-hawas-ice"
+    },
+    {
+      "slug": "azzaro-most-wanted-red-gold",
+      "name": "Azzaro Most Wanted",
+      "category": "perfumes",
+      "colours": [
+        {
+          "name": "Red / Gold",
+          "hex": "#9a1f1f"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "An intense, spicy-warm fragrance in a deep red bottle.",
+      "draft": false,
+      "images": [
+        "/images/products/azzaro-most-wanted-red-gold-mxae69ur-1.jpg"
+      ],
+      "source": "perfumes/08-azzaro-most-wanted"
+    },
+    {
+      "slug": "back-print-shirt-dusty-pink",
+      "name": "Back Print Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Dusty Pink",
+          "hex": "#c48a86"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Dusty-pink cotton shirt with a clean front and a bold graphic print across the back.",
+      "draft": false,
+      "images": [
+        "/images/products/back-print-shirt-dusty-pink-mxae69ur-1.jpg",
+        "/images/products/back-print-shirt-dusty-pink-mxae69ur-2.jpg"
+      ],
+      "source": "Shirts/1_shirt"
+    },
+    {
+      "slug": "stitched-pocket-baggy-jeans-light-vintage",
+      "name": "Stitched Pocket Baggy Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Light Vintage",
+          "hex": "#a9bccd"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Light-wash baggy jeans with sun-faded whiskering and contrast-stitched back pockets.",
+      "draft": false,
+      "images": [
+        "/images/products/stitched-pocket-baggy-jeans-light-vintage-mxae69ur-1.jpg",
+        "/images/products/stitched-pocket-baggy-jeans-light-vintage-mxae69ur-2.jpg"
+      ],
+      "source": "Jeans/1_jeans"
+    },
+    {
+      "slug": "faded-wide-leg-jeans-bleached-blue",
+      "name": "Faded Wide-Leg Jeans",
+      "category": "jeans",
+      "colours": [
+        {
+          "name": "Bleached Blue",
+          "hex": "#bccfdf"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Wide-leg jeans in a bleached blue wash with heavy fading through the leg.",
+      "draft": false,
+      "images": [
+        "/images/products/faded-wide-leg-jeans-bleached-blue-mxae69ur-1.jpg",
+        "/images/products/faded-wide-leg-jeans-bleached-blue-mxae69ur-2.jpg"
+      ],
+      "source": "Jeans/2_jeans"
+    },
+    {
       "slug": "script-print-shirt-black",
       "name": "Script Print Shirt",
       "category": "shirts",
@@ -635,7 +1833,7 @@
         "/images/products/script-print-shirt-black-2.jpg"
       ],
       "source": "Shirts/1",
-      "price": 1300
+      "price": 849
     },
     {
       "slug": "classic-cotton-shirt-slate",
@@ -654,7 +1852,8 @@
         "/images/products/classic-cotton-shirt-slate-1.jpg",
         "/images/products/classic-cotton-shirt-slate-2.jpg"
       ],
-      "source": "Shirts/2"
+      "source": "Shirts/2",
+      "price": 949
     },
     {
       "slug": "tropical-print-resort-shirt-red",
@@ -673,7 +1872,8 @@
         "/images/products/tropical-print-resort-shirt-red-1.jpg",
         "/images/products/tropical-print-resort-shirt-red-2.jpg"
       ],
-      "source": "Shirts/3"
+      "source": "Shirts/3",
+      "price": 1349
     },
     {
       "slug": "essential-oxford-shirt-white",
@@ -692,7 +1892,8 @@
         "/images/products/essential-oxford-shirt-white-1.jpg",
         "/images/products/essential-oxford-shirt-white-2.jpg"
       ],
-      "source": "Shirts/4"
+      "source": "Shirts/4",
+      "price": 949
     },
     {
       "slug": "linen-blend-shirt-sage",
@@ -711,7 +1912,8 @@
         "/images/products/linen-blend-shirt-sage-1.jpg",
         "/images/products/linen-blend-shirt-sage-2.jpg"
       ],
-      "source": "Shirts/5"
+      "source": "Shirts/5",
+      "price": 849
     },
     {
       "slug": "classic-cotton-shirt-navy",
@@ -730,7 +1932,8 @@
         "/images/products/classic-cotton-shirt-navy-1.jpg",
         "/images/products/classic-cotton-shirt-navy-2.jpg"
       ],
-      "source": "Shirts/6"
+      "source": "Shirts/6",
+      "price": 949
     },
     {
       "slug": "cotton-pocket-shirt-stone",
@@ -749,7 +1952,8 @@
         "/images/products/cotton-pocket-shirt-stone-1.jpg",
         "/images/products/cotton-pocket-shirt-stone-2.jpg"
       ],
-      "source": "Shirts/7"
+      "source": "Shirts/7",
+      "price": 1249
     },
     {
       "slug": "classic-cotton-shirt-charcoal",
@@ -768,7 +1972,8 @@
         "/images/products/classic-cotton-shirt-charcoal-1.jpg",
         "/images/products/classic-cotton-shirt-charcoal-2.jpg"
       ],
-      "source": "Shirts/8"
+      "source": "Shirts/8",
+      "price": 949
     },
     {
       "slug": "linen-blend-shirt-ecru",
@@ -787,7 +1992,8 @@
         "/images/products/linen-blend-shirt-ecru-1.jpg",
         "/images/products/linen-blend-shirt-ecru-2.jpg"
       ],
-      "source": "Shirts/9"
+      "source": "Shirts/9",
+      "price": 849
     },
     {
       "slug": "embroidered-motif-shirt-pale-blue",
@@ -806,7 +2012,8 @@
         "/images/products/embroidered-motif-shirt-pale-blue-1.jpg",
         "/images/products/embroidered-motif-shirt-pale-blue-2.jpg"
       ],
-      "source": "Shirts/10"
+      "source": "Shirts/10",
+      "price": 899
     },
     {
       "slug": "embroidered-motif-shirt-mint",
@@ -825,7 +2032,8 @@
         "/images/products/embroidered-motif-shirt-mint-1.jpg",
         "/images/products/embroidered-motif-shirt-mint-2.jpg"
       ],
-      "source": "Shirts/11"
+      "source": "Shirts/11",
+      "price": 899
     },
     {
       "slug": "textured-weave-shirt-charcoal",
@@ -844,7 +2052,8 @@
         "/images/products/textured-weave-shirt-charcoal-1.jpg",
         "/images/products/textured-weave-shirt-charcoal-2.jpg"
       ],
-      "source": "Shirts/12"
+      "source": "Shirts/12",
+      "price": 849
     },
     {
       "slug": "cotton-pocket-shirt-navy",
@@ -863,7 +2072,8 @@
         "/images/products/cotton-pocket-shirt-navy-1.jpg",
         "/images/products/cotton-pocket-shirt-navy-2.jpg"
       ],
-      "source": "Shirts/13"
+      "source": "Shirts/13",
+      "price": 849
     },
     {
       "slug": "embroidered-motif-shirt-cream",
@@ -882,7 +2092,8 @@
         "/images/products/embroidered-motif-shirt-cream-1.jpg",
         "/images/products/embroidered-motif-shirt-cream-2.jpg"
       ],
-      "source": "Shirts/14"
+      "source": "Shirts/14",
+      "price": 899
     },
     {
       "slug": "embroidered-motif-shirt-sky-blue",
@@ -901,7 +2112,8 @@
         "/images/products/embroidered-motif-shirt-sky-blue-1.jpg",
         "/images/products/embroidered-motif-shirt-sky-blue-2.jpg"
       ],
-      "source": "Shirts/15"
+      "source": "Shirts/15",
+      "price": 899
     },
     {
       "slug": "slim-fit-oxford-shirt-pink",
@@ -920,7 +2132,8 @@
         "/images/products/slim-fit-oxford-shirt-pink-1.jpg",
         "/images/products/slim-fit-oxford-shirt-pink-2.jpg"
       ],
-      "source": "Shirts/16"
+      "source": "Shirts/16",
+      "price": 899
     },
     {
       "slug": "slim-fit-oxford-shirt-navy",
@@ -939,7 +2152,8 @@
         "/images/products/slim-fit-oxford-shirt-navy-1.jpg",
         "/images/products/slim-fit-oxford-shirt-navy-2.jpg"
       ],
-      "source": "Shirts/17"
+      "source": "Shirts/17",
+      "price": 949
     },
     {
       "slug": "embroidered-motif-shirt-grey",
@@ -958,7 +2172,8 @@
         "/images/products/embroidered-motif-shirt-grey-1.jpg",
         "/images/products/embroidered-motif-shirt-grey-2.jpg"
       ],
-      "source": "Shirts/18"
+      "source": "Shirts/18",
+      "price": 899
     },
     {
       "slug": "mini-motif-print-shirt-light-blue",
@@ -977,7 +2192,8 @@
         "/images/products/mini-motif-print-shirt-light-blue-1.jpg",
         "/images/products/mini-motif-print-shirt-light-blue-2.jpg"
       ],
-      "source": "Shirts/19"
+      "source": "Shirts/19",
+      "price": 899
     },
     {
       "slug": "script-print-shirt-navy",
@@ -996,7 +2212,8 @@
         "/images/products/script-print-shirt-navy-1.jpg",
         "/images/products/script-print-shirt-navy-2.jpg"
       ],
-      "source": "Shirts/20"
+      "source": "Shirts/20",
+      "price": 849
     },
     {
       "slug": "twill-overshirt-khaki",
@@ -1015,7 +2232,8 @@
         "/images/products/twill-overshirt-khaki-1.jpg",
         "/images/products/twill-overshirt-khaki-2.jpg"
       ],
-      "source": "Shirts/21"
+      "source": "Shirts/21",
+      "price": 949
     },
     {
       "slug": "short-sleeve-textured-shirt-light-grey",
@@ -1034,7 +2252,8 @@
         "/images/products/short-sleeve-textured-shirt-light-grey-1.jpg",
         "/images/products/short-sleeve-textured-shirt-light-grey-2.jpg"
       ],
-      "source": "Shirts/22"
+      "source": "Shirts/22",
+      "price": 1249
     },
     {
       "slug": "textured-weave-shirt-graphite",
@@ -1053,7 +2272,8 @@
         "/images/products/textured-weave-shirt-graphite-1.jpg",
         "/images/products/textured-weave-shirt-graphite-2.jpg"
       ],
-      "source": "Shirts/23"
+      "source": "Shirts/23",
+      "price": 849
     },
     {
       "slug": "classic-cotton-shirt-rust",
@@ -1072,7 +2292,8 @@
         "/images/products/classic-cotton-shirt-rust-1.jpg",
         "/images/products/classic-cotton-shirt-rust-2.jpg"
       ],
-      "source": "Shirts/24"
+      "source": "Shirts/24",
+      "price": 949
     },
     {
       "slug": "oxford-button-down-shirt-butter-yellow",
@@ -1091,7 +2312,8 @@
         "/images/products/oxford-button-down-shirt-butter-yellow-1.jpg",
         "/images/products/oxford-button-down-shirt-butter-yellow-2.jpg"
       ],
-      "source": "Shirts/25"
+      "source": "Shirts/25",
+      "price": 1049
     },
     {
       "slug": "slim-fit-poplin-shirt-orange",
@@ -1110,7 +2332,8 @@
         "/images/products/slim-fit-poplin-shirt-orange-1.jpg",
         "/images/products/slim-fit-poplin-shirt-orange-2.jpg"
       ],
-      "source": "Shirts/26"
+      "source": "Shirts/26",
+      "price": 1349
     },
     {
       "slug": "washed-twill-shirt-olive",
@@ -1129,7 +2352,8 @@
         "/images/products/washed-twill-shirt-olive-1.jpg",
         "/images/products/washed-twill-shirt-olive-2.jpg"
       ],
-      "source": "Shirts/27"
+      "source": "Shirts/27",
+      "price": 1299
     },
     {
       "slug": "slim-fit-poplin-shirt-blush",
@@ -1148,7 +2372,8 @@
         "/images/products/slim-fit-poplin-shirt-blush-1.jpg",
         "/images/products/slim-fit-poplin-shirt-blush-2.jpg"
       ],
-      "source": "Shirts/28"
+      "source": "Shirts/28",
+      "price": 899
     },
     {
       "slug": "fine-check-shirt-dusty-rose",
@@ -1167,7 +2392,8 @@
         "/images/products/fine-check-shirt-dusty-rose-1.jpg",
         "/images/products/fine-check-shirt-dusty-rose-2.jpg"
       ],
-      "source": "Shirts/29"
+      "source": "Shirts/29",
+      "price": 1349
     },
     {
       "slug": "linen-blend-shirt-yellow",
@@ -1186,7 +2412,8 @@
         "/images/products/linen-blend-shirt-yellow-1.jpg",
         "/images/products/linen-blend-shirt-yellow-2.jpg"
       ],
-      "source": "Shirts/30"
+      "source": "Shirts/30",
+      "price": 1349
     },
     {
       "slug": "fine-stripe-shirt-periwinkle",
@@ -1205,7 +2432,8 @@
         "/images/products/fine-stripe-shirt-periwinkle-1.jpg",
         "/images/products/fine-stripe-shirt-periwinkle-2.jpg"
       ],
-      "source": "Shirts/31"
+      "source": "Shirts/31",
+      "price": 1349
     },
     {
       "slug": "slim-fit-poplin-shirt-bottle-green",
@@ -1224,7 +2452,8 @@
         "/images/products/slim-fit-poplin-shirt-bottle-green-1.jpg",
         "/images/products/slim-fit-poplin-shirt-bottle-green-2.jpg"
       ],
-      "source": "Shirts/32"
+      "source": "Shirts/32",
+      "price": 1099
     },
     {
       "slug": "slim-fit-poplin-shirt-ochre",
@@ -1243,7 +2472,8 @@
         "/images/products/slim-fit-poplin-shirt-ochre-1.jpg",
         "/images/products/slim-fit-poplin-shirt-ochre-2.jpg"
       ],
-      "source": "Shirts/33"
+      "source": "Shirts/33",
+      "price": 1099
     },
     {
       "slug": "relaxed-linen-shirt-peach",
@@ -1262,7 +2492,8 @@
         "/images/products/relaxed-linen-shirt-peach-1.jpg",
         "/images/products/relaxed-linen-shirt-peach-2.jpg"
       ],
-      "source": "Shirts/34"
+      "source": "Shirts/34",
+      "price": 1499
     },
     {
       "slug": "essential-poplin-shirt-black",
@@ -1281,7 +2512,8 @@
         "/images/products/essential-poplin-shirt-black-1.jpg",
         "/images/products/essential-poplin-shirt-black-2.jpg"
       ],
-      "source": "Shirts/35"
+      "source": "Shirts/35",
+      "price": 1049
     },
     {
       "slug": "patch-pocket-shirt-seafoam",
@@ -1300,7 +2532,8 @@
         "/images/products/patch-pocket-shirt-seafoam-1.jpg",
         "/images/products/patch-pocket-shirt-seafoam-2.jpg"
       ],
-      "source": "Shirts/36"
+      "source": "Shirts/36",
+      "price": 1349
     },
     {
       "slug": "satin-finish-shirt-plum",
@@ -1319,7 +2552,8 @@
         "/images/products/satin-finish-shirt-plum-1.jpg",
         "/images/products/satin-finish-shirt-plum-2.jpg"
       ],
-      "source": "Shirts/37"
+      "source": "Shirts/37",
+      "price": 1049
     },
     {
       "slug": "oxford-button-down-shirt-sky-blue",
@@ -1338,7 +2572,8 @@
         "/images/products/oxford-button-down-shirt-sky-blue-1.jpg",
         "/images/products/oxford-button-down-shirt-sky-blue-2.jpg"
       ],
-      "source": "Shirts/38"
+      "source": "Shirts/38",
+      "price": 1049
     },
     {
       "slug": "slim-fit-poplin-shirt-lime",
@@ -1357,7 +2592,8 @@
         "/images/products/slim-fit-poplin-shirt-lime-1.jpg",
         "/images/products/slim-fit-poplin-shirt-lime-2.jpg"
       ],
-      "source": "Shirts/39"
+      "source": "Shirts/39",
+      "price": 1049
     },
     {
       "slug": "slim-fit-poplin-shirt-coral",
@@ -1376,7 +2612,8 @@
         "/images/products/slim-fit-poplin-shirt-coral-1.jpg",
         "/images/products/slim-fit-poplin-shirt-coral-2.jpg"
       ],
-      "source": "Shirts/40"
+      "source": "Shirts/40",
+      "price": 1049
     },
     {
       "slug": "leaf-print-shirt-ivory",
@@ -1395,7 +2632,8 @@
         "/images/products/leaf-print-shirt-ivory-1.jpg",
         "/images/products/leaf-print-shirt-ivory-2.jpg"
       ],
-      "source": "Shirts/42"
+      "source": "Shirts/42",
+      "price": 1149
     },
     {
       "slug": "classic-cotton-shirt-black",
@@ -1414,7 +2652,8 @@
         "/images/products/classic-cotton-shirt-black-1.jpg",
         "/images/products/classic-cotton-shirt-black-2.jpg"
       ],
-      "source": "Shirts/43"
+      "source": "Shirts/43",
+      "price": 1599
     },
     {
       "slug": "poppy-print-shirt-charcoal",
@@ -1433,7 +2672,8 @@
         "/images/products/poppy-print-shirt-charcoal-1.jpg",
         "/images/products/poppy-print-shirt-charcoal-2.jpg"
       ],
-      "source": "Shirts/44"
+      "source": "Shirts/44",
+      "price": 1399
     },
     {
       "slug": "chest-script-shirt-black",
@@ -1452,7 +2692,8 @@
         "/images/products/chest-script-shirt-black-1.jpg",
         "/images/products/chest-script-shirt-black-2.jpg"
       ],
-      "source": "Shirts/45"
+      "source": "Shirts/45",
+      "price": 1599
     },
     {
       "slug": "chest-logo-shirt-black",
@@ -1471,7 +2712,8 @@
         "/images/products/chest-logo-shirt-black-1.jpg",
         "/images/products/chest-logo-shirt-black-2.jpg"
       ],
-      "source": "Shirts/46"
+      "source": "Shirts/46",
+      "price": 1049
     },
     {
       "slug": "lightning-print-shirt-black",
@@ -1490,7 +2732,8 @@
         "/images/products/lightning-print-shirt-black-1.jpg",
         "/images/products/lightning-print-shirt-black-2.jpg"
       ],
-      "source": "Shirts/47"
+      "source": "Shirts/47",
+      "price": 1299
     },
     {
       "slug": "sleeve-patch-shirt-black",
@@ -1509,7 +2752,8 @@
         "/images/products/sleeve-patch-shirt-black-1.jpg",
         "/images/products/sleeve-patch-shirt-black-2.jpg"
       ],
-      "source": "Shirts/48"
+      "source": "Shirts/48",
+      "price": 1249
     },
     {
       "slug": "relaxed-cotton-shirt-jet-black",
@@ -1528,7 +2772,8 @@
         "/images/products/relaxed-cotton-shirt-jet-black-1.jpg",
         "/images/products/relaxed-cotton-shirt-jet-black-2.jpg"
       ],
-      "source": "Shirts/49"
+      "source": "Shirts/49",
+      "price": 1299
     },
     {
       "slug": "flame-print-shirt-black",
@@ -1547,7 +2792,8 @@
         "/images/products/flame-print-shirt-black-1.jpg",
         "/images/products/flame-print-shirt-black-2.jpg"
       ],
-      "source": "Shirts/50"
+      "source": "Shirts/50",
+      "price": 1299
     },
     {
       "slug": "jacquard-shirt-black",
@@ -1566,7 +2812,8 @@
         "/images/products/jacquard-shirt-black-1.jpg",
         "/images/products/jacquard-shirt-black-2.jpg"
       ],
-      "source": "Shirts/51"
+      "source": "Shirts/51",
+      "price": 1399
     },
     {
       "slug": "essential-poplin-shirt-white",
@@ -1585,7 +2832,8 @@
         "/images/products/essential-poplin-shirt-white-1.jpg",
         "/images/products/essential-poplin-shirt-white-2.jpg"
       ],
-      "source": "Shirts/52"
+      "source": "Shirts/52",
+      "price": 1599
     },
     {
       "slug": "flame-print-shirt-white",
@@ -1604,7 +2852,8 @@
         "/images/products/flame-print-shirt-white-1.jpg",
         "/images/products/flame-print-shirt-white-2.jpg"
       ],
-      "source": "Shirts/53"
+      "source": "Shirts/53",
+      "price": 1299
     },
     {
       "slug": "botanical-print-shirt-white",
@@ -1623,7 +2872,8 @@
         "/images/products/botanical-print-shirt-white-1.jpg",
         "/images/products/botanical-print-shirt-white-2.jpg"
       ],
-      "source": "Shirts/54"
+      "source": "Shirts/54",
+      "price": 1399
     },
     {
       "slug": "open-collar-shirt-white",
@@ -1642,7 +2892,8 @@
         "/images/products/open-collar-shirt-white-1.jpg",
         "/images/products/open-collar-shirt-white-2.jpg"
       ],
-      "source": "Shirts/55"
+      "source": "Shirts/55",
+      "price": 1399
     },
     {
       "slug": "classic-cotton-shirt-lilac",
@@ -1661,7 +2912,8 @@
         "/images/products/classic-cotton-shirt-lilac-1.jpg",
         "/images/products/classic-cotton-shirt-lilac-2.jpg"
       ],
-      "source": "Shirts/56"
+      "source": "Shirts/56",
+      "price": 1249
     },
     {
       "slug": "cotton-pocket-shirt-brick",
@@ -1680,7 +2932,8 @@
         "/images/products/cotton-pocket-shirt-brick-1.jpg",
         "/images/products/cotton-pocket-shirt-brick-2.jpg"
       ],
-      "source": "Shirts/57"
+      "source": "Shirts/57",
+      "price": 1249
     },
     {
       "slug": "varsity-patch-shirt-mustard",
@@ -1699,7 +2952,8 @@
         "/images/products/varsity-patch-shirt-mustard-1.jpg",
         "/images/products/varsity-patch-shirt-mustard-2.jpg"
       ],
-      "source": "Shirts/58"
+      "source": "Shirts/58",
+      "price": 899
     },
     {
       "slug": "floral-embroidered-shirt-light-blue",
@@ -1718,7 +2972,8 @@
         "/images/products/floral-embroidered-shirt-light-blue-1.jpg",
         "/images/products/floral-embroidered-shirt-light-blue-2.jpg"
       ],
-      "source": "Shirts/59"
+      "source": "Shirts/59",
+      "price": 1599
     },
     {
       "slug": "number-print-shirt-mauve",
@@ -1737,7 +2992,8 @@
         "/images/products/number-print-shirt-mauve-1.jpg",
         "/images/products/number-print-shirt-mauve-2.jpg"
       ],
-      "source": "Shirts/60"
+      "source": "Shirts/60",
+      "price": 1399
     },
     {
       "slug": "contrast-collar-shirt-light-blue",
@@ -1756,7 +3012,8 @@
         "/images/products/contrast-collar-shirt-light-blue-1.jpg",
         "/images/products/contrast-collar-shirt-light-blue-2.jpg"
       ],
-      "source": "Shirts/61"
+      "source": "Shirts/61",
+      "price": 1249
     },
     {
       "slug": "line-art-print-shirt-white",
@@ -1775,7 +3032,8 @@
         "/images/products/line-art-print-shirt-white-1.jpg",
         "/images/products/line-art-print-shirt-white-2.jpg"
       ],
-      "source": "Shirts/62"
+      "source": "Shirts/62",
+      "price": 1299
     },
     {
       "slug": "number-print-shirt-pink",
@@ -1794,7 +3052,8 @@
         "/images/products/number-print-shirt-pink-1.jpg",
         "/images/products/number-print-shirt-pink-2.jpg"
       ],
-      "source": "Shirts/63"
+      "source": "Shirts/63",
+      "price": 1249
     },
     {
       "slug": "crest-camp-collar-shirt-cream",
@@ -1813,7 +3072,8 @@
         "/images/products/crest-camp-collar-shirt-cream-1.jpg",
         "/images/products/crest-camp-collar-shirt-cream-2.jpg"
       ],
-      "source": "Shirts/64"
+      "source": "Shirts/64",
+      "price": 899
     },
     {
       "slug": "crest-camp-collar-shirt-maroon",
@@ -1832,7 +3092,8 @@
         "/images/products/crest-camp-collar-shirt-maroon-1.jpg",
         "/images/products/crest-camp-collar-shirt-maroon-2.jpg"
       ],
-      "source": "Shirts/65"
+      "source": "Shirts/65",
+      "price": 899
     },
     {
       "slug": "crest-camp-collar-shirt-brown",
@@ -1851,7 +3112,8 @@
         "/images/products/crest-camp-collar-shirt-brown-1.jpg",
         "/images/products/crest-camp-collar-shirt-brown-2.jpg"
       ],
-      "source": "Shirts/66"
+      "source": "Shirts/66",
+      "price": 899
     },
     {
       "slug": "crest-camp-collar-shirt-olive",
@@ -1870,7 +3132,8 @@
         "/images/products/crest-camp-collar-shirt-olive-1.jpg",
         "/images/products/crest-camp-collar-shirt-olive-2.jpg"
       ],
-      "source": "Shirts/67"
+      "source": "Shirts/67",
+      "price": 899
     },
     {
       "slug": "embroidered-camp-collar-shirt-black",
@@ -1889,7 +3152,8 @@
         "/images/products/embroidered-camp-collar-shirt-black-1.jpg",
         "/images/products/embroidered-camp-collar-shirt-black-2.jpg"
       ],
-      "source": "Shirts/68"
+      "source": "Shirts/68",
+      "price": 899
     },
     {
       "slug": "1997-check-shirt-beige-check",
@@ -1908,7 +3172,8 @@
         "/images/products/1997-check-shirt-beige-check-1.jpg",
         "/images/products/1997-check-shirt-beige-check-2.jpg"
       ],
-      "source": "Shirts/69"
+      "source": "Shirts/69",
+      "price": 999
     },
     {
       "slug": "badge-patch-shirt-cream",
@@ -1927,7 +3192,8 @@
         "/images/products/badge-patch-shirt-cream-1.jpg",
         "/images/products/badge-patch-shirt-cream-2.jpg"
       ],
-      "source": "Shirts/70"
+      "source": "Shirts/70",
+      "price": 1399
     },
     {
       "slug": "leaf-embroidered-camp-shirt-beige",
@@ -1946,7 +3212,8 @@
         "/images/products/leaf-embroidered-camp-shirt-beige-1.jpg",
         "/images/products/leaf-embroidered-camp-shirt-beige-2.jpg"
       ],
-      "source": "Shirts/71"
+      "source": "Shirts/71",
+      "price": 1199
     },
     {
       "slug": "photo-print-sleeveless-tee-washed-grey",
@@ -1965,7 +3232,8 @@
         "/images/products/photo-print-sleeveless-tee-washed-grey-1.jpg",
         "/images/products/photo-print-sleeveless-tee-washed-grey-2.jpg"
       ],
-      "source": "T-Shirts/1"
+      "source": "T-Shirts/1",
+      "price": 899
     },
     {
       "slug": "essential-sleeveless-tee-olive",
@@ -1984,7 +3252,8 @@
         "/images/products/essential-sleeveless-tee-olive-1.jpg",
         "/images/products/essential-sleeveless-tee-olive-2.jpg"
       ],
-      "source": "T-Shirts/2"
+      "source": "T-Shirts/2",
+      "price": 799
     },
     {
       "slug": "paris-graffiti-sleeveless-tee-washed-white",
@@ -2003,7 +3272,8 @@
         "/images/products/paris-graffiti-sleeveless-tee-washed-white-1.jpg",
         "/images/products/paris-graffiti-sleeveless-tee-washed-white-2.jpg"
       ],
-      "source": "T-Shirts/3"
+      "source": "T-Shirts/3",
+      "price": 799
     },
     {
       "slug": "paris-graffiti-sleeveless-tee-washed-black",
@@ -2022,7 +3292,8 @@
         "/images/products/paris-graffiti-sleeveless-tee-washed-black-1.jpg",
         "/images/products/paris-graffiti-sleeveless-tee-washed-black-2.jpg"
       ],
-      "source": "T-Shirts/4"
+      "source": "T-Shirts/4",
+      "price": 799
     },
     {
       "slug": "paris-graffiti-sleeveless-tee-washed-green",
@@ -2041,7 +3312,8 @@
         "/images/products/paris-graffiti-sleeveless-tee-washed-green-1.jpg",
         "/images/products/paris-graffiti-sleeveless-tee-washed-green-2.jpg"
       ],
-      "source": "T-Shirts/5"
+      "source": "T-Shirts/5",
+      "price": 799
     },
     {
       "slug": "paris-graffiti-sleeveless-tee-grey",
@@ -2060,7 +3332,8 @@
         "/images/products/paris-graffiti-sleeveless-tee-grey-1.jpg",
         "/images/products/paris-graffiti-sleeveless-tee-grey-2.jpg"
       ],
-      "source": "T-Shirts/6"
+      "source": "T-Shirts/6",
+      "price": 799
     },
     {
       "slug": "waffle-knit-sweatshirt-cream",
@@ -2079,7 +3352,8 @@
         "/images/products/waffle-knit-sweatshirt-cream-1.jpg",
         "/images/products/waffle-knit-sweatshirt-cream-2.jpg"
       ],
-      "source": "Sweatshirts/1"
+      "source": "Sweatshirts/1",
+      "price": 899
     },
     {
       "slug": "face-graphic-sweatshirt-olive",
@@ -2098,7 +3372,8 @@
         "/images/products/face-graphic-sweatshirt-olive-1.jpg",
         "/images/products/face-graphic-sweatshirt-olive-2.jpg"
       ],
-      "source": "Sweatshirts/2"
+      "source": "Sweatshirts/2",
+      "price": 1049
     },
     {
       "slug": "misery-graphic-sweatshirt-black",
@@ -2117,7 +3392,8 @@
         "/images/products/misery-graphic-sweatshirt-black-1.jpg",
         "/images/products/misery-graphic-sweatshirt-black-2.jpg"
       ],
-      "source": "Sweatshirts/3"
+      "source": "Sweatshirts/3",
+      "price": 999
     },
     {
       "slug": "baroque-print-sweatshirt-brown",
@@ -2136,7 +3412,8 @@
         "/images/products/baroque-print-sweatshirt-brown-1.jpg",
         "/images/products/baroque-print-sweatshirt-brown-2.jpg"
       ],
-      "source": "Sweatshirts/4"
+      "source": "Sweatshirts/4",
+      "price": 1049
     },
     {
       "slug": "baroque-print-sweatshirt-red",
@@ -2155,7 +3432,8 @@
         "/images/products/baroque-print-sweatshirt-red-1.jpg",
         "/images/products/baroque-print-sweatshirt-red-2.jpg"
       ],
-      "source": "Sweatshirts/5"
+      "source": "Sweatshirts/5",
+      "price": 1049
     },
     {
       "slug": "script-graphic-sweatshirt-brown",
@@ -2174,7 +3452,8 @@
         "/images/products/script-graphic-sweatshirt-brown-1.jpg",
         "/images/products/script-graphic-sweatshirt-brown-2.jpg"
       ],
-      "source": "Sweatshirts/6"
+      "source": "Sweatshirts/6",
+      "price": 999
     },
     {
       "slug": "baroque-print-sweatshirt-black",
@@ -2193,7 +3472,8 @@
         "/images/products/baroque-print-sweatshirt-black-1.jpg",
         "/images/products/baroque-print-sweatshirt-black-2.jpg"
       ],
-      "source": "Sweatshirts/7"
+      "source": "Sweatshirts/7",
+      "price": 1049
     },
     {
       "slug": "all-over-script-sweatshirt-white",
@@ -2212,7 +3492,8 @@
         "/images/products/all-over-script-sweatshirt-white-1.jpg",
         "/images/products/all-over-script-sweatshirt-white-2.jpg"
       ],
-      "source": "Sweatshirts/8"
+      "source": "Sweatshirts/8",
+      "price": 699
     },
     {
       "slug": "misery-graphic-sweatshirt-olive",
@@ -2231,7 +3512,8 @@
         "/images/products/misery-graphic-sweatshirt-olive-1.jpg",
         "/images/products/misery-graphic-sweatshirt-olive-2.jpg"
       ],
-      "source": "Sweatshirts/9"
+      "source": "Sweatshirts/9",
+      "price": 999
     },
     {
       "slug": "chain-graphic-hoodie-black",
@@ -2250,7 +3532,8 @@
         "/images/products/chain-graphic-hoodie-black-1.jpg",
         "/images/products/chain-graphic-hoodie-black-2.jpg"
       ],
-      "source": "Hoodies/1"
+      "source": "Hoodies/1",
+      "price": 1199
     },
     {
       "slug": "cable-knit-polo-sweater-brown",
@@ -2269,7 +3552,8 @@
         "/images/products/cable-knit-polo-sweater-brown-1.jpg",
         "/images/products/cable-knit-polo-sweater-brown-2.jpg"
       ],
-      "source": "Pullovers/1"
+      "source": "Pullovers/1",
+      "price": 1699
     },
     {
       "slug": "half-zip-pullover-olive",
@@ -2288,7 +3572,8 @@
         "/images/products/half-zip-pullover-olive-1.jpg",
         "/images/products/half-zip-pullover-olive-2.jpg"
       ],
-      "source": "Pullovers/2"
+      "source": "Pullovers/2",
+      "price": 1649
     },
     {
       "slug": "half-zip-pullover-mocha",
@@ -2307,7 +3592,8 @@
         "/images/products/half-zip-pullover-mocha-1.jpg",
         "/images/products/half-zip-pullover-mocha-2.jpg"
       ],
-      "source": "Pullovers/3"
+      "source": "Pullovers/3",
+      "price": 1649
     },
     {
       "slug": "half-zip-pullover-slate-blue",
@@ -2326,7 +3612,8 @@
         "/images/products/half-zip-pullover-slate-blue-1.jpg",
         "/images/products/half-zip-pullover-slate-blue-2.jpg"
       ],
-      "source": "Pullovers/4"
+      "source": "Pullovers/4",
+      "price": 1649
     },
     {
       "slug": "half-zip-pullover-black",
@@ -2345,7 +3632,8 @@
         "/images/products/half-zip-pullover-black-1.jpg",
         "/images/products/half-zip-pullover-black-2.jpg"
       ],
-      "source": "Pullovers/5"
+      "source": "Pullovers/5",
+      "price": 1649
     },
     {
       "slug": "relaxed-track-pants-black",
@@ -2364,7 +3652,8 @@
         "/images/products/relaxed-track-pants-black-1.jpg",
         "/images/products/relaxed-track-pants-black-2.jpg"
       ],
-      "source": "Lowers/1"
+      "source": "Lowers/1",
+      "price": 1499
     },
     {
       "slug": "panelled-track-pants-khaki",
@@ -2383,7 +3672,8 @@
         "/images/products/panelled-track-pants-khaki-1.jpg",
         "/images/products/panelled-track-pants-khaki-2.jpg"
       ],
-      "source": "Lowers/2"
+      "source": "Lowers/2",
+      "price": 1399
     },
     {
       "slug": "cargo-joggers-sage",
@@ -2402,7 +3692,8 @@
         "/images/products/cargo-joggers-sage-1.jpg",
         "/images/products/cargo-joggers-sage-2.jpg"
       ],
-      "source": "Lowers/3"
+      "source": "Lowers/3",
+      "price": 1499
     },
     {
       "slug": "tapered-track-pants-charcoal",
@@ -2421,7 +3712,8 @@
         "/images/products/tapered-track-pants-charcoal-1.jpg",
         "/images/products/tapered-track-pants-charcoal-2.jpg"
       ],
-      "source": "Lowers/4"
+      "source": "Lowers/4",
+      "price": 999
     },
     {
       "slug": "cargo-joggers-washed-sage",
@@ -2440,7 +3732,8 @@
         "/images/products/cargo-joggers-washed-sage-1.jpg",
         "/images/products/cargo-joggers-washed-sage-2.jpg"
       ],
-      "source": "Lowers/5"
+      "source": "Lowers/5",
+      "price": 1499
     },
     {
       "slug": "panelled-track-pants-grey-green",
@@ -2458,7 +3751,8 @@
       "images": [
         "/images/products/panelled-track-pants-grey-green-1.jpg"
       ],
-      "source": "Lowers/6"
+      "source": "Lowers/6",
+      "price": 1399
     },
     {
       "slug": "side-stripe-track-pants-olive-gold",
@@ -2477,7 +3771,8 @@
         "/images/products/side-stripe-track-pants-olive-gold-1.jpg",
         "/images/products/side-stripe-track-pants-olive-gold-2.jpg"
       ],
-      "source": "Lowers/7"
+      "source": "Lowers/7",
+      "price": 1399
     },
     {
       "slug": "side-stripe-track-pants-mint",
@@ -2496,7 +3791,8 @@
         "/images/products/side-stripe-track-pants-mint-1.jpg",
         "/images/products/side-stripe-track-pants-mint-2.jpg"
       ],
-      "source": "Lowers/8"
+      "source": "Lowers/8",
+      "price": 1399
     },
     {
       "slug": "side-stripe-track-pants-olive",
@@ -2515,7 +3811,8 @@
         "/images/products/side-stripe-track-pants-olive-1.jpg",
         "/images/products/side-stripe-track-pants-olive-2.jpg"
       ],
-      "source": "Lowers/9"
+      "source": "Lowers/9",
+      "price": 1399
     },
     {
       "slug": "panelled-track-pants-steel-blue",
@@ -2534,7 +3831,8 @@
         "/images/products/panelled-track-pants-steel-blue-1.jpg",
         "/images/products/panelled-track-pants-steel-blue-2.jpg"
       ],
-      "source": "Lowers/10"
+      "source": "Lowers/10",
+      "price": 1399
     },
     {
       "slug": "piped-track-pants-black-royal",
@@ -2553,7 +3851,8 @@
         "/images/products/piped-track-pants-black-royal-1.jpg",
         "/images/products/piped-track-pants-black-royal-2.jpg"
       ],
-      "source": "Lowers/11"
+      "source": "Lowers/11",
+      "price": 1399
     },
     {
       "slug": "relaxed-joggers-forest-green",
@@ -2572,7 +3871,8 @@
         "/images/products/relaxed-joggers-forest-green-1.jpg",
         "/images/products/relaxed-joggers-forest-green-2.jpg"
       ],
-      "source": "Lowers/12"
+      "source": "Lowers/12",
+      "price": 1499
     },
     {
       "slug": "relaxed-joggers-sage",
@@ -2591,7 +3891,8 @@
         "/images/products/relaxed-joggers-sage-1.jpg",
         "/images/products/relaxed-joggers-sage-2.jpg"
       ],
-      "source": "Lowers/13"
+      "source": "Lowers/13",
+      "price": 1299
     },
     {
       "slug": "utility-cargo-joggers-black",
@@ -2610,7 +3911,8 @@
         "/images/products/utility-cargo-joggers-black-1.jpg",
         "/images/products/utility-cargo-joggers-black-2.jpg"
       ],
-      "source": "Lowers/14"
+      "source": "Lowers/14",
+      "price": 1499
     },
     {
       "slug": "drawstring-trousers-mustard",
@@ -2629,7 +3931,8 @@
         "/images/products/drawstring-trousers-mustard-1.jpg",
         "/images/products/drawstring-trousers-mustard-2.jpg"
       ],
-      "source": "Pants/1"
+      "source": "Pants/1",
+      "price": 999
     },
     {
       "slug": "wide-leg-trousers-black",
@@ -2648,7 +3951,8 @@
         "/images/products/wide-leg-trousers-black-1.jpg",
         "/images/products/wide-leg-trousers-black-2.jpg"
       ],
-      "source": "Pants/2"
+      "source": "Pants/2",
+      "price": 1399
     },
     {
       "slug": "wide-leg-trousers-navy",
@@ -2667,7 +3971,8 @@
         "/images/products/wide-leg-trousers-navy-1.jpg",
         "/images/products/wide-leg-trousers-navy-2.jpg"
       ],
-      "source": "Pants/3"
+      "source": "Pants/3",
+      "price": 1399
     },
     {
       "slug": "wide-leg-trousers-charcoal",
@@ -2686,7 +3991,8 @@
         "/images/products/wide-leg-trousers-charcoal-1.jpg",
         "/images/products/wide-leg-trousers-charcoal-2.jpg"
       ],
-      "source": "Pants/4"
+      "source": "Pants/4",
+      "price": 1399
     },
     {
       "slug": "wide-leg-trousers-slate",
@@ -2705,7 +4011,8 @@
         "/images/products/wide-leg-trousers-slate-1.jpg",
         "/images/products/wide-leg-trousers-slate-2.jpg"
       ],
-      "source": "Pants/5"
+      "source": "Pants/5",
+      "price": 1399
     },
     {
       "slug": "parachute-cargo-pants-black",
@@ -2724,7 +4031,8 @@
         "/images/products/parachute-cargo-pants-black-1.jpg",
         "/images/products/parachute-cargo-pants-black-2.jpg"
       ],
-      "source": "Pants/6"
+      "source": "Pants/6",
+      "price": 2499
     },
     {
       "slug": "leather-court-sneaker",
@@ -3124,7 +4432,8 @@
         "/images/products/distressed-straight-jeans-faded-black-1.jpg",
         "/images/products/distressed-straight-jeans-faded-black-2.jpg"
       ],
-      "source": "Jeans/15"
+      "source": "Jeans/15",
+      "price": 2399
     },
     {
       "slug": "contrast-stitch-jeans-dark-indigo",
@@ -3306,7 +4615,7 @@
           "hex": "#1a1a1a"
         }
       ],
-      "price": 4499,
+      "price": 3999,
       "description": "A sock-like knit upper on a ribbed, cushioned sole — the all-black runner that goes with everything you own.",
       "isNew": true,
       "bestseller": true,
@@ -3324,13 +4633,9 @@
         {
           "name": "Sea Green",
           "hex": "#8fb8a0"
-        },
-        {
-          "name": "White",
-          "hex": "#f5f4f0"
         }
       ],
-      "price": 4299,
+      "price": 3999,
       "description": "A skate-inspired low-top with marbled sea-green overlays and a hand-drawn wave panel. The pair people ask about.",
       "isNew": true,
       "bestseller": false,
@@ -3348,13 +4653,9 @@
         {
           "name": "Grey",
           "hex": "#9a9a9c"
-        },
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
         }
       ],
-      "price": 4999,
+      "price": 3999,
       "description": "Layered suede and mesh on a sculpted, chunky midsole — retro running lines with serious all-day cushioning.",
       "isNew": true,
       "bestseller": true,
@@ -3374,7 +4675,7 @@
           "hex": "#c9c9c7"
         }
       ],
-      "price": 4499,
+      "price": 3899,
       "description": "A tonal grey court shoe with a buckled ankle strap, suede overlays and a translucent cupsole.",
       "isNew": true,
       "bestseller": false,
@@ -3392,13 +4693,9 @@
         {
           "name": "White",
           "hex": "#f5f4f0"
-        },
-        {
-          "name": "Black",
-          "hex": "#1a1a1a"
         }
       ],
-      "price": 3799,
+      "price": 2999,
       "description": "The low-profile terrace classic — smooth white leather, three black stripes, a suede toe and a gum sole.",
       "isNew": true,
       "bestseller": true,
@@ -3418,7 +4715,7 @@
           "hex": "#c0c0c0"
         }
       ],
-      "price": 4799,
+      "price": 4199,
       "description": "Y2K running lines in liquid silver with breathable mesh windows and a cushioned, lugged sole.",
       "isNew": true,
       "bestseller": false,
@@ -3438,7 +4735,7 @@
           "hex": "#f7f7f5"
         }
       ],
-      "price": 3999,
+      "price": 2999,
       "description": "Clean, all-white leather on a stitched cupsole. The low-top you'll wear with everything, every day.",
       "isNew": true,
       "bestseller": true,
@@ -3447,222 +4744,6 @@
         "/images/products/classic-leather-low-white-1.jpg"
       ],
       "source": "Shoes/white-air-force-1"
-    },
-    {
-      "slug": "washed-cotton-cap-royal-blue",
-      "name": "Washed Cotton Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Royal Blue",
-          "hex": "#3550e0"
-        }
-      ],
-      "isNew": true,
-      "bestseller": true,
-      "description": "Garment-washed cotton cap in a bold royal blue, with a softly faded finish and a relaxed, unstructured crown.",
-      "details": [
-        "100% washed cotton twill",
-        "Unstructured six-panel crown",
-        "Adjustable strap with metal buckle",
-        "One size fits most",
-        "Spot clean only"
-      ],
-      "draft": false,
-      "images": [
-        "/images/products/washed-cotton-cap-royal-blue-1.jpg",
-        "/images/products/washed-cotton-cap-royal-blue-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "orbit-logo-cap-black",
-      "name": "Orbit Logo Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Black",
-          "hex": "#141414"
-        }
-      ],
-      "isNew": true,
-      "bestseller": true,
-      "description": "A clean black cap with a tonal-blue orbit logo embroidered on the front panel.",
-      "draft": false,
-      "images": [
-        "/images/products/orbit-logo-cap-black-1.jpg",
-        "/images/products/orbit-logo-cap-black-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "brooklyn-washed-cap-washed-black",
-      "name": "Brooklyn Washed Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Washed Black",
-          "hex": "#35363a"
-        }
-      ],
-      "price": 1499,
-      "isNew": true,
-      "description": "Faded washed-black cap with BROOKLYN embroidered in tonal ecru across the front — lived-in from the first wear.",
-      "details": [
-        "100% washed cotton twill",
-        "Embroidered front lettering",
-        "Adjustable strap with metal buckle",
-        "One size fits most",
-        "Spot clean only"
-      ],
-      "draft": false,
-      "images": [
-        "/images/products/brooklyn-washed-cap-washed-black-1.jpg",
-        "/images/products/brooklyn-washed-cap-washed-black-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "cross-two-tone-cap-ivory-black",
-      "name": "Cross Two-Tone Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Ivory Black",
-          "hex": "#efe9dc"
-        }
-      ],
-      "price": 1499,
-      "isNew": true,
-      "description": "Ivory crown, contrast black peak and eyelets, finished with an embroidered cross motif.",
-      "draft": false,
-      "images": [
-        "/images/products/cross-two-tone-cap-ivory-black-1.jpg",
-        "/images/products/cross-two-tone-cap-ivory-black-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "eagle-two-tone-cap-cream-lavender",
-      "name": "Eagle Two-Tone Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Cream Lavender",
-          "hex": "#e3e2c6"
-        }
-      ],
-      "price": 1499,
-      "isNew": true,
-      "description": "Soft cream crown with a lavender peak, button and strap, and a small embroidered eagle on the front.",
-      "draft": false,
-      "images": [
-        "/images/products/eagle-two-tone-cap-cream-lavender-1.jpg",
-        "/images/products/eagle-two-tone-cap-cream-lavender-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "wing-badge-two-tone-cap-white-red",
-      "name": "Wing Badge Two-Tone Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "White Red",
-          "hex": "#f6f5f1"
-        }
-      ],
-      "price": 1499,
-      "bestseller": true,
-      "description": "White cap with a contrast red peak, button and strap, finished with an embroidered winged badge.",
-      "draft": false,
-      "images": [
-        "/images/products/wing-badge-two-tone-cap-white-red-1.jpg",
-        "/images/products/wing-badge-two-tone-cap-white-red-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "wing-patch-cap-charcoal-khaki",
-      "name": "Wing Patch Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Charcoal Khaki",
-          "hex": "#4a4847"
-        }
-      ],
-      "price": 1599,
-      "bestseller": true,
-      "description": "Washed charcoal crown and khaki peak with a vintage-style winged patch on the front.",
-      "details": [
-        "100% washed cotton twill",
-        "Woven vintage-style patch",
-        "Adjustable strap with metal buckle",
-        "One size fits most",
-        "Spot clean only"
-      ],
-      "draft": false,
-      "images": [
-        "/images/products/wing-patch-cap-charcoal-khaki-1.jpg",
-        "/images/products/wing-patch-cap-charcoal-khaki-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "crest-patch-cap-grey",
-      "name": "Crest Patch Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Grey",
-          "hex": "#a2a2a0"
-        }
-      ],
-      "price": 1499,
-      "description": "Mid-grey cotton cap with an embroidered crest patch on the front.",
-      "draft": false,
-      "images": [
-        "/images/products/crest-patch-cap-grey-1.jpg",
-        "/images/products/crest-patch-cap-grey-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "minimal-logo-cap-navy",
-      "name": "Minimal Logo Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Navy",
-          "hex": "#1f2a44"
-        }
-      ],
-      "description": "Deep navy cap with a small embroidered logo on the side — quiet enough to wear with anything.",
-      "draft": false,
-      "images": [
-        "/images/products/minimal-logo-cap-navy-1.jpg",
-        "/images/products/minimal-logo-cap-navy-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
-    },
-    {
-      "slug": "classic-cotton-cap-red",
-      "name": "Classic Cotton Cap",
-      "category": "caps",
-      "colours": [
-        {
-          "name": "Red",
-          "hex": "#c8242b"
-        }
-      ],
-      "description": "A plain, bright red cotton cap — the simplest way to add a hit of colour to a look.",
-      "draft": false,
-      "images": [
-        "/images/products/classic-cotton-cap-red-1.jpg",
-        "/images/products/classic-cotton-cap-red-2.jpg"
-      ],
-      "source": "caps/SOL Caps"
     }
   ]
 }

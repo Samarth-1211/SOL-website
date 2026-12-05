@@ -78,6 +78,19 @@ export function Motion() {
     };
   }, []);
 
+  // Every page opens at the top. Lenis keeps its own scroll position, so on
+  // client navigation it would otherwise pull the new page back down to where
+  // the previous one was; the browser's own restoration does the same on reload.
+  useEffect(() => {
+    if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+  }, []);
+
+  useEffect(() => {
+    if (window.location.hash) return; // honour in-page anchors
+    lenis?.scrollTo(0, { immediate: true, force: true });
+    window.scrollTo(0, 0);
+  }, [pathname]);
+
   useEffect(() => {
     const root = document.documentElement;
     if (!root.classList.contains("motion")) return;

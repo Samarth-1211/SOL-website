@@ -12,7 +12,6 @@ import {
   HeartIcon,
   MenuIcon,
   SearchIcon,
-  UserIcon,
 } from "@/components/icons/UiIcons";
 import { useBag } from "@/components/bag/BagProvider";
 import { SoundToggle } from "@/components/layout/SoundToggle";
@@ -185,9 +184,6 @@ export function Header({ searchIndex }: { searchIndex: SearchItem[] }) {
               Search products
             </button>
             <SoundToggle />
-            <IconButton label="Account" href="/account" className="max-sm:hidden">
-              <UserIcon className="size-[22px]" />
-            </IconButton>
             <IconButton label={`Wishlist (${wishlist.length})`} href="/wishlist" className="max-sm:hidden">
               <HeartIcon className="size-[22px]" />
               <Badge n={wishlist.length} />
@@ -362,10 +358,7 @@ function MobileDrawer({ open, onClose }: { open: boolean; onClose: () => void })
             </li>
           </ul>
         </nav>
-        <div className="grid grid-cols-2 gap-2 border-t border-line p-4 text-[13px]">
-          <Link href="/account" onClick={onClose} className="flex h-11 items-center justify-center gap-2 border border-line">
-            <UserIcon className="size-5" /> Account
-          </Link>
+        <div className="border-t border-line p-4 text-[13px]">
           <Link href="/wishlist" onClick={onClose} className="flex h-11 items-center justify-center gap-2 border border-line">
             <HeartIcon className="size-5" /> Wishlist
           </Link>

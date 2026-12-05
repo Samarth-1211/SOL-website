@@ -1,6 +1,5 @@
 "use client";
 
-import Link from "next/link";
 import clsx from "clsx";
 import { useState } from "react";
 import { useBag } from "@/components/bag/BagProvider";
@@ -61,9 +60,6 @@ export function BuyBox({ product }: { product: Product }) {
             <legend className="text-[13px]">
               Size: <span className="font-semibold">{size ?? "Select a size"}</span>
             </legend>
-            <Link href="/help/size-guide" className="text-[13px] underline underline-offset-2 hover:no-underline">
-              Size guide
-            </Link>
           </div>
           <div className="mt-3 grid grid-cols-4 gap-2 sm:grid-cols-5 md:grid-cols-4 xl:grid-cols-5">
             {product.sizes.map((s) => (

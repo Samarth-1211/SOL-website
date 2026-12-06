@@ -396,7 +396,7 @@
       "slug": "hoodies",
       "label": "Hoodies",
       "department": "clothing",
-      "price": 2799,
+      "price": 1949,
       "sizes": [
         "S",
         "M",
@@ -1773,7 +1773,75 @@
         "/images/products/back-print-shirt-dusty-pink-mxae69ur-1.jpg",
         "/images/products/back-print-shirt-dusty-pink-mxae69ur-2.jpg"
       ],
-      "source": "Shirts/1_shirt"
+      "source": "Shirts/1_shirt",
+      "price": 1149,
+      "discount": 20
+    },
+    {
+      "slug": "embroidered-denim-shirt-dark-indigo",
+      "name": "Embroidered Denim Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Dark Indigo",
+          "hex": "#1e2a4a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Dark-indigo denim shirt with a small embroidered chest logo, a pointed collar and a curved hem.",
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-denim-shirt-dark-indigo-mxbrm6sg-1.jpg",
+        "/images/products/embroidered-denim-shirt-dark-indigo-mxbrm6sg-2.jpg"
+      ],
+      "source": "Shirts/2_shirt",
+      "price": 1149,
+      "discount": 20
+    },
+    {
+      "slug": "embroidered-denim-shirt-washed-black",
+      "name": "Embroidered Denim Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Washed Black",
+          "hex": "#35363a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Washed-black denim shirt with a small embroidered chest logo, a pointed collar and a curved hem.",
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-denim-shirt-washed-black-mxbrm6sg-1.jpg",
+        "/images/products/embroidered-denim-shirt-washed-black-mxbrm6sg-2.jpg"
+      ],
+      "source": "Shirts/3_shirt",
+      "price": 1149,
+      "discount": 20
+    },
+    {
+      "slug": "embroidered-denim-shirt-light-wash",
+      "name": "Embroidered Denim Shirt",
+      "category": "shirts",
+      "colours": [
+        {
+          "name": "Light Wash",
+          "hex": "#8fb0d0"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Light-wash denim shirt with a small embroidered chest logo, a pointed collar and a curved hem.",
+      "draft": false,
+      "images": [
+        "/images/products/embroidered-denim-shirt-light-wash-mxbrm6sg-1.jpg",
+        "/images/products/embroidered-denim-shirt-light-wash-mxbrm6sg-2.jpg"
+      ],
+      "source": "Shirts/4_shirt",
+      "price": 1149,
+      "discount": 20
     },
     {
       "slug": "stitched-pocket-baggy-jeans-light-vintage",
@@ -3535,7 +3603,49 @@
         "/images/products/chain-graphic-hoodie-black-2.jpg"
       ],
       "source": "Hoodies/1",
-      "price": 1199
+      "price": 1949
+    },
+    {
+      "slug": "eight-ball-web-hoodie-washed-blue",
+      "name": "Eight Ball Web Hoodie",
+      "category": "hoodies",
+      "colours": [
+        {
+          "name": "Washed Blue",
+          "hex": "#4f7cc4"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Sun-washed blue hoodie with raised web stitching, an 8-ball patch and a contrast-lined hood.",
+      "draft": false,
+      "images": [
+        "/images/products/eight-ball-web-hoodie-washed-blue-mxbrm6sg-1.jpg",
+        "/images/products/eight-ball-web-hoodie-washed-blue-mxbrm6sg-2.jpg"
+      ],
+      "source": "Hoodies/1_hoodie",
+      "price": 1949
+    },
+    {
+      "slug": "eight-ball-web-hoodie-washed-red",
+      "name": "Eight Ball Web Hoodie",
+      "category": "hoodies",
+      "colours": [
+        {
+          "name": "Washed Red",
+          "hex": "#e0605a"
+        }
+      ],
+      "isNew": true,
+      "bestseller": false,
+      "description": "Sun-washed red hoodie with raised web stitching, an 8-ball patch and a contrast-lined hood.",
+      "draft": false,
+      "images": [
+        "/images/products/eight-ball-web-hoodie-washed-red-mxbrm6sg-1.jpg",
+        "/images/products/eight-ball-web-hoodie-washed-red-mxbrm6sg-2.jpg"
+      ],
+      "source": "Hoodies/2_hoodie",
+      "price": 1949
     },
     {
       "slug": "cable-knit-polo-sweater-brown",

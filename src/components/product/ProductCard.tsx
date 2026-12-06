@@ -6,7 +6,8 @@ import { useState } from "react";
 import { SmartImage } from "@/components/ui/SmartImage";
 import { ArrowRightIcon, TurnIcon } from "@/components/icons/UiIcons";
 import { WishlistButton } from "./WishlistButton";
-import { formatPrice, productHref, type Product } from "@/data/catalog";
+import { PriceTag } from "./PriceTag";
+import { productHref, type Product } from "@/data/catalog";
 
 export const CARD_SIZES = "(min-width: 1280px) 23vw, (min-width: 768px) 31vw, 48vw";
 
@@ -45,15 +46,22 @@ export function ProductCard({ product, preload }: { product: Product; preload?: 
               <ArrowRightIcon className="size-4" />
             </span>
           )}
-          {product.isNew && (
-            <span className="absolute top-3 left-3 bg-white px-2 py-1 text-[10px] font-semibold tracking-[0.12em] uppercase">
-              New
+          {(product.isNew || product.discount) && (
+            <span className="absolute top-3 left-3 flex gap-1">
+              {product.discount ? (
+                <span className="bg-[#b3261e] px-2 py-1 text-[10px] font-semibold tracking-[0.12em] text-white uppercase">
+                  {product.discount}% off
+                </span>
+              ) : null}
+              {product.isNew && (
+                <span className="bg-white px-2 py-1 text-[10px] font-semibold tracking-[0.12em] uppercase">New</span>
+              )}
             </span>
           )}
         </div>
         <div className="mt-3">
           <h3 className="text-[13px] leading-snug md:text-[14px]">{product.name}</h3>
-          <p className="mt-1 text-[13px] font-semibold md:text-[14px]">{formatPrice(product.price)}</p>
+          <PriceTag product={product} badge={false} className="mt-1 text-[13px] font-semibold md:text-[14px]" />
         </div>
         <ul className="mt-2.5 flex items-center gap-1.5" aria-label={`Colour: ${product.colours.map((c) => c.name).join(", ")}`}>
           {product.colours.map((col) => (

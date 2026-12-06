@@ -66,6 +66,8 @@ export type StoreProduct = {
   name: string;
   category: string;
   price?: number;
+  /** Percent off the price (e.g. 20). The site shows the reduced price with the full one struck through. */
+  discount?: number;
   colours: Colour[];
   sizes?: string[];
   description?: string;
@@ -113,7 +115,12 @@ export type Product = {
   slug: string;
   name: string;
   category: string;
+  /** What the shopper pays — already reduced when the product is on sale. */
   price: number;
+  /** Full price before the sale, when there is one. */
+  compareAt?: number;
+  /** Sale percent, when on sale. */
+  discount?: number;
   colours: Colour[];
   sizes: string[];
   isNew?: boolean;
@@ -130,17 +137,23 @@ export type Product = {
   model?: string;
 };
 
+/** Reduced price, rounded to the nearest rupee (₹1,149 at 20% off → ₹919). */
+export const salePrice = (full: number, percent: number) => Math.round((full * (100 - percent)) / 100);
+
 export const products: Product[] = data.products
   .filter((p) => !p.draft)
   .flatMap((p): Product[] => {
     const cat = data.categories.find((c) => c.slug === p.category);
     if (!cat) return [];
+    const full = p.price ?? cat.price;
+    const off = p.discount && p.discount > 0 && p.discount < 100 ? p.discount : 0;
     return [
       {
         slug: p.slug,
         name: p.name,
         category: p.category,
-        price: p.price ?? cat.price,
+        price: off ? salePrice(full, off) : full,
+        ...(off ? { compareAt: full, discount: off } : {}),
         colours: p.colours,
         sizes: p.sizes?.length ? p.sizes : cat.sizes,
         isNew: p.isNew,

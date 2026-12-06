@@ -5,7 +5,6 @@ import { useState } from "react";
 import { useBag } from "@/components/bag/BagProvider";
 import { WishlistButton } from "./WishlistButton";
 import { formatPrice, type Product } from "@/data/catalog";
-import { PriceTag } from "./PriceTag";
 import { ChatIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 
 export function BuyBox({ product }: { product: Product }) {
@@ -26,10 +25,8 @@ export function BuyBox({ product }: { product: Product }) {
   return (
     <div>
       <h1 className="text-[22px] leading-snug font-semibold tracking-[-0.01em] md:text-[26px]">{product.name}</h1>
-      <PriceTag product={product} className="mt-2 text-[18px] font-semibold" />
-      <p className="mt-1 text-[12px] text-muted">
-        {product.compareAt ? `You save ${formatPrice(product.compareAt - product.price)} · ` : ""}Inclusive of all taxes
-      </p>
+      <p className="mt-2 text-[18px] font-semibold">{formatPrice(product.price)}</p>
+      <p className="mt-1 text-[12px] text-muted">Inclusive of all taxes</p>
 
       {/* Colour */}
       <fieldset className="mt-8">

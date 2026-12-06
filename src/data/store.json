@@ -1774,8 +1774,7 @@
         "/images/products/back-print-shirt-dusty-pink-mxae69ur-2.jpg"
       ],
       "source": "Shirts/1_shirt",
-      "price": 1149,
-      "discount": 20
+      "price": 1149
     },
     {
       "slug": "embroidered-denim-shirt-dark-indigo",
@@ -1796,8 +1795,7 @@
         "/images/products/embroidered-denim-shirt-dark-indigo-mxbrm6sg-2.jpg"
       ],
       "source": "Shirts/2_shirt",
-      "price": 1149,
-      "discount": 20
+      "price": 1149
     },
     {
       "slug": "embroidered-denim-shirt-washed-black",
@@ -1818,8 +1816,7 @@
         "/images/products/embroidered-denim-shirt-washed-black-mxbrm6sg-2.jpg"
       ],
       "source": "Shirts/3_shirt",
-      "price": 1149,
-      "discount": 20
+      "price": 1149
     },
     {
       "slug": "embroidered-denim-shirt-light-wash",
@@ -1840,8 +1837,7 @@
         "/images/products/embroidered-denim-shirt-light-wash-mxbrm6sg-2.jpg"
       ],
       "source": "Shirts/4_shirt",
-      "price": 1149,
-      "discount": 20
+      "price": 1149
     },
     {
       "slug": "stitched-pocket-baggy-jeans-light-vintage",

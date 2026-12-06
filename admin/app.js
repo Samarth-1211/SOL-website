@@ -55,8 +55,6 @@ const selected = new Set();
 
 const section = (slug) => store.categories.find((c) => c.slug === slug);
 const priceOf = (p) => p.price ?? section(p.category)?.price ?? 0;
-/** What the shopper pays — same rounding as the site (src/data/catalog.ts). */
-const paidOf = (p) => (p.discount ? Math.round((priceOf(p) * (100 - p.discount)) / 100) : priceOf(p));
 const singular = (label) => label.split(/\s*[&,]\s*/)[0].replace(/s$/i, "");
 
 /** A product ID not used by any product (or reserved by an import in progress). */
@@ -148,13 +146,12 @@ function cardHTML(p) {
           ${p.draft ? `<span class="badge draft">Draft</span>` : ""}
           ${p.isNew ? `<span class="badge">New</span>` : ""}
           ${p.bestseller ? `<span class="badge best">Best</span>` : ""}
-          ${p.discount ? `<span class="badge best">${p.discount}% off</span>` : ""}
         </div>
       </div>
       <p class="name">${esc(p.name)}</p>
       <div class="sub">
         ${colour ? `<span class="swatch" style="background:${esc(colour.hex)}" title="${esc(colour.name)}"></span>` : ""}
-        <b>${money(paidOf(p))}</b>${p.discount ? ` <s class="muted">${money(priceOf(p))}</s>` : ""}
+        <b>${money(priceOf(p))}</b>
         <span class="muted">· ${esc(cat?.label ?? "No section")}</span>
       </div>
     </button>
@@ -323,9 +320,6 @@ function renderEditor() {
       <label class="field"><span>Price (₹)</span>
         <input type="number" id="f-price" min="0" step="1" value="${p.price ?? ""}" placeholder="${cat ? cat.price : ""}">
         <small>Blank = section default (${money(cat?.price)})</small></label>
-      <label class="field"><span>Sale (% off)</span>
-        <input type="number" id="f-discount" min="0" max="90" step="1" value="${p.discount ?? ""}" placeholder="No sale">
-        <small>Shown on the site as the reduced price with the full price struck through${p.discount ? ` — now ${money(paidOf(p))}` : ""}</small></label>
     </div>
 
     <div class="field">
@@ -406,9 +400,6 @@ function readEditor() {
   const price = $("#f-price").value.trim();
   if (price === "") delete p.price;
   else p.price = Number(price);
-  const off = Number($("#f-discount").value.trim());
-  if (off > 0 && off < 100) p.discount = Math.round(off);
-  else delete p.discount;
   p.colours = [{ name: $("#f-colour").value.trim(), hex: $("#f-hex").value }];
   p.isNew = $("#f-new").checked;
   p.bestseller = $("#f-best").checked;

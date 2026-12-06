@@ -10,8 +10,7 @@ import { ButtonLink } from "@/components/ui/Button";
 import { MinusIcon, PlusIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 import { ProductCard } from "@/components/product/ProductCard";
 import { formatPrice, productHref, type Product } from "@/data/catalog";
-import { couponBase, discountFor, findCoupon, type AppliedCoupon } from "@/data/coupons";
-import { PriceTag } from "@/components/product/PriceTag";
+import { discountFor, findCoupon, type AppliedCoupon } from "@/data/coupons";
 
 const COUPON_KEY = "sol.coupon.v1";
 
@@ -46,8 +45,7 @@ export function BagView({ catalog }: { catalog: Product[] }) {
     .filter((x): x is typeof x & { product: Product } => Boolean(x.product));
 
   const subtotal = items.reduce((sum, { line, product }) => sum + product.price * line.qty, 0);
-  const discount = discountFor(couponBase(items), coupon);
-  const onSale = items.some(({ product }) => product.compareAt);
+  const discount = discountFor(subtotal, coupon);
   const total = subtotal - discount;
 
   if (!items.length) {
@@ -75,7 +73,7 @@ export function BagView({ catalog }: { catalog: Product[] }) {
                 <Link href={productHref(product)} className="text-[14px] font-medium hover:underline md:text-[15px]">
                   {product.name}
                 </Link>
-                <PriceTag product={product} qty={line.qty} className="shrink-0 justify-end text-right text-[14px] font-semibold md:text-[15px]" />
+                <p className="shrink-0 text-[14px] font-semibold md:text-[15px]">{formatPrice(product.price * line.qty)}</p>
               </div>
               <p className="mt-1.5 text-[13px] text-muted">
                 {line.colour} · Size {line.size}
@@ -133,9 +131,6 @@ export function BagView({ catalog }: { catalog: Product[] }) {
           </div>
         </dl>
         <CouponBox coupon={coupon} saving={discount} onApply={applyCoupon} onRemove={() => applyCoupon(null)} />
-        {onSale && (
-          <p className="mt-2 text-[12px] text-muted">Sale items are already reduced — coupon codes apply to full-price items only.</p>
-        )}
         <button
           type="button"
           onClick={() => setCheckout(true)}
@@ -153,7 +148,6 @@ export function BagView({ catalog }: { catalog: Product[] }) {
           onClose={() => setCheckout(false)}
           items={items.map(({ line, product }) => ({ line, product }))}
           subtotal={subtotal}
-          discount={discount}
           coupon={coupon}
           onSent={() => {
             clear();

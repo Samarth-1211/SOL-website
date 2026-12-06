@@ -6,7 +6,7 @@ import { CheckIcon, CloseIcon, WhatsAppIcon } from "@/components/icons/UiIcons";
 import { setScrollLock } from "@/components/motion/Motion";
 import { formatPrice, productHref, type Product } from "@/data/catalog";
 import { site, whatsappLink } from "@/data/site";
-import type { AppliedCoupon } from "@/data/coupons";
+import { discountFor, type AppliedCoupon } from "@/data/coupons";
 import type { BagLine } from "./BagProvider";
 
 export type CheckoutItem = { line: BagLine; product: Product };
@@ -30,13 +30,14 @@ const field =
   "h-12 w-full border border-ink/15 bg-white px-4 text-[14px] outline-none transition-colors placeholder:text-ink/35 focus:border-ink";
 
 /** The WhatsApp message the store receives. */
-function orderMessage(items: CheckoutItem[], subtotal: number, discount: number, coupon: AppliedCoupon | null, d: Details) {
+function orderMessage(items: CheckoutItem[], subtotal: number, coupon: AppliedCoupon | null, d: Details) {
+  const discount = discountFor(subtotal, coupon);
   const origin = typeof window === "undefined" ? "" : window.location.origin;
   const rows = items.map(({ line, product }, i) =>
     [
       `${i + 1}. *${product.name}*`,
       `   Colour: ${line.colour} · Size: ${line.size} · Qty: ${line.qty}`,
-      `   ${product.compareAt ? `~${formatPrice(product.compareAt)}~ ${formatPrice(product.price)} (${product.discount}% off)` : formatPrice(product.price)} × ${line.qty} = *${formatPrice(product.price * line.qty)}*`,
+      `   ${formatPrice(product.price)} × ${line.qty} = *${formatPrice(product.price * line.qty)}*`,
       `   ${origin}${productHref(product)}`,
     ].join("\n"),
   );
@@ -72,16 +73,13 @@ export function CheckoutDialog({
   onClose,
   items,
   subtotal,
-  discount,
   coupon,
   onSent,
 }: {
   onClose: () => void;
   items: CheckoutItem[];
   subtotal: number;
-  /** Coupon saving, worked out by the bag (full-price items only). */
-  discount: number;
-  /** Applied coupon, if any. */
+  /** Applied coupon, if any — its discount comes off the whole bill. */
   coupon: AppliedCoupon | null;
   /** Called after the shopper chooses to empty the bag. */
   onSent: () => void;
@@ -97,6 +95,7 @@ export function CheckoutDialog({
     }
   });
   const [sentUrl, setSentUrl] = useState<string | null>(null);
+  const discount = discountFor(subtotal, coupon);
   const total = subtotal - discount;
 
   useEffect(() => {
@@ -118,7 +117,7 @@ export function CheckoutDialog({
     } catch {
       /* storage unavailable */
     }
-    const url = whatsappLink(orderMessage(items, subtotal, discount, coupon, clean));
+    const url = whatsappLink(orderMessage(items, subtotal, coupon, clean));
     window.open(url, "_blank", "noopener");
     setSentUrl(url);
   }

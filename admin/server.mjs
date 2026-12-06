@@ -96,7 +96,6 @@ function validateStore(store) {
     if (!p.name?.trim()) throw new HttpError(400, `Product "${p.slug}" needs a name.`);
     if (!sections.has(p.category)) throw new HttpError(400, `"${p.name}" is in a section that doesn't exist.`);
     if (p.price != null && !(p.price >= 0)) throw new HttpError(400, `"${p.name}" has an invalid price.`);
-    if (p.discount != null && !(p.discount > 0 && p.discount < 100)) throw new HttpError(400, `"${p.name}" has an invalid sale percent.`);
     if (!Array.isArray(p.images) || p.images.some((i) => typeof i !== "string" || !i.startsWith("/images/"))) {
       throw new HttpError(400, `"${p.name}" has an invalid image list.`);
     }

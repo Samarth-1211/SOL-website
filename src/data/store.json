@@ -580,7 +580,7 @@
       "slug": "caps",
       "label": "Caps",
       "department": "accessories",
-      "price": 1299,
+      "price": 399,
       "sizes": [
         "One Size"
       ],
@@ -1287,6 +1287,7 @@
       "slug": "washed-cotton-cap-royal-blue",
       "name": "Washed Cotton Cap",
       "category": "caps",
+      "price": 699,
       "colours": [
         {
           "name": "Royal Blue",
@@ -1327,6 +1328,7 @@
       "slug": "varsity-letter-cap-maroon-white",
       "name": "Varsity Letter Cap",
       "category": "caps",
+      "price": 699,
       "colours": [
         {
           "name": "Maroon / White",

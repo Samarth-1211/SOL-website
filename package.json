@@ -3,14 +3,15 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "predev": "node scripts/gen-public-manifest.mjs",
+    "predev": "node scripts/gen-public-manifest.mjs && node scripts/gen-admin-files.mjs",
     "dev": "next dev",
-    "prebuild": "node scripts/gen-public-manifest.mjs",
+    "prebuild": "node scripts/gen-public-manifest.mjs && node scripts/gen-admin-files.mjs",
     "build": "next build",
     "build:cf": "opennextjs-cloudflare build",
     "start": "next start",
     "lint": "eslint",
     "admin": "node admin/server.mjs",
+    "admin:secrets": "node scripts/admin-secrets.mjs",
     "preview": "opennextjs-cloudflare build && opennextjs-cloudflare preview",
     "deploy": "opennextjs-cloudflare build && opennextjs-cloudflare deploy",
     "cf-typegen": "wrangler types --env-interface CloudflareEnv cloudflare-env.d.ts"

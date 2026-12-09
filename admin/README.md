@@ -1,7 +1,10 @@
-# S.O.L admin portal (local only)
+# S.O.L admin portal
 
-A private tool for adding and updating products. It runs on your computer only
-and is **not** part of the website — nothing in this folder is ever deployed.
+A private tool for adding and updating products. Two ways to use the same portal:
+
+- **Online** at `https://<your-domain>/admin/<ADMIN_PATH>` — password-protected, works from any computer or
+  phone. See [Hosted admin](#hosted-admin-online) below.
+- **Local** with `npm run admin` — runs on your computer only, writes the project files directly.
 
 ```bash
 npm run admin        # → http://localhost:4300
@@ -52,3 +55,34 @@ The dot on the button is amber when there are unpublished changes, green when ev
 
 The server listens on `127.0.0.1` only, refuses requests that don't come from `localhost`, and only writes
 inside `src/data/store.json` and `public/images/products/`.
+
+## Hosted admin (online)
+
+Served by the website itself (`src/app/admin/[key]/[[...path]]/route.ts`). The secret URL and password are
+checked on Cloudflare, never in the browser, so they can't be read from the page's code.
+
+**How it saves:** edits are kept *in your browser* (they survive closing the tab) until you press
+**Publish**. Publishing makes one commit to GitHub with `store.json` and the photos, and Cloudflare rebuilds the
+live site in about 2–4 minutes. Photos are resized to max 1600 × 2000 JPEG in the browser before upload.
+Unpublished edits exist only in the browser you made them in — publish before switching device.
+**Publish → Discard edits** throws them away.
+
+If someone else publishes (or a code change edits `store.json`) while you have unpublished edits, the next
+load asks whether to keep yours or take the live version, and a stale publish is refused rather than
+overwriting.
+
+### Setup (one time)
+
+1. **Secrets** — run `npm run admin:secrets`. It prints a random 64-character `ADMIN_PATH` and an `ADMIN_PASSWORD`.
+2. **GitHub token** — GitHub → Settings → Developer settings → Fine-grained tokens → *Generate new token*.
+   Repository access: *Only select repositories* → `SOL-website`. Permissions: *Contents → Read and write*.
+   Pick an expiry (e.g. 1 year) and note it — publishing stops working when the token expires.
+3. **Cloudflare** — Workers & Pages → `sol-website` → Settings → Variables and Secrets → add three
+   **Secrets**: `ADMIN_PATH`, `ADMIN_PASSWORD`, `GITHUB_TOKEN`. Optional plain variables: `GITHUB_REPO`
+   (default `Samarth-1211/SOL-website`), `GITHUB_BRANCH` (default `main`).
+4. Open `https://<your-domain>/admin/<ADMIN_PATH>` and log in.
+
+Until `ADMIN_PATH` (≥ 32 characters) and `ADMIN_PASSWORD` (≥ 12) are set, every `/admin/...` URL is a 404.
+To lock everyone out, change either secret — that also ends all logins. Sessions last 8 hours.
+
+To try it with `npm run dev`, put the same three values in `.env.local` (git-ignored).

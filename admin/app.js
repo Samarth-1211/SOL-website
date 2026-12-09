@@ -1,4 +1,10 @@
-/* S.O.L admin portal — plain browser JS, no build step. Talks to admin/server.mjs. */
+/* S.O.L admin portal — plain browser JS, no build step.
+   Local:  talks to admin/server.mjs (npm run admin), which writes files on this computer.
+   Hosted: served by the site at /admin/<key> (src/app/admin/…/route.ts). Edits are kept as a
+           draft in this browser and "Publish" sends them to the live site in one go. */
+import { validateStore } from "./validate.mjs";
+
+const HOSTED = window.SOL_ADMIN || null;
 
 /* ------------------------------------------------------------------ */
 /*  Basics                                                             */
@@ -26,7 +32,11 @@ function toast(msg, error = false) {
   toastTimer = setTimeout(() => t.classList.remove("show"), error ? 5000 : 2600);
 }
 
-async function api(path, { method = "GET", json, body, headers = {} } = {}) {
+async function api(path, opts = {}) {
+  return HOSTED ? hostedApi(path, opts) : localApi(path, opts);
+}
+
+async function localApi(path, { method = "GET", json, body, headers = {} } = {}) {
   const res = await fetch(path, {
     method,
     headers: { "X-SOL-Admin": "1", ...(json ? { "Content-Type": "application/json" } : {}), ...headers },
@@ -45,6 +55,171 @@ const uploadImage = (file, slug) =>
   }).then((r) => r.path);
 
 const deleteImages = (paths) => (paths.length ? api("/api/images/delete", { method: "POST", json: { paths } }) : null);
+
+/* ------------------------------------------------------------------ */
+/*  Hosted mode — same API as admin/server.mjs, answered in the browser */
+/* ------------------------------------------------------------------ */
+// Unpublished work lives in localStorage, so closing the tab loses nothing:
+//   base     version of store.json on the live branch that the draft started from
+//   store    the edited catalogue
+//   added    new photos: "/images/products/x.jpg" → { sha, bytes } (already uploaded to GitHub, not yet published)
+//   deleted  photos to remove from the repo on publish
+//   recent   photos published in the last 30 min (previewed until the rebuild finishes)
+const DRAFT_KEY = "sol-admin-draft-v1";
+const RECENT_MS = 30 * 60_000;
+let live = null; // { store, sha } — what the live site currently has
+let liveJSON = "";
+let draft = null;
+
+const freshDraft = () => ({ base: live.sha, store: clone(live.store), added: {}, deleted: [], recent: draft?.recent || {} });
+const persistDraft = () => {
+  try {
+    localStorage.setItem(DRAFT_KEY, JSON.stringify(draft));
+  } catch {
+    toast("Couldn't keep a backup of your edits in this browser — publish soon.", true);
+  }
+};
+const draftChanges = () =>
+  (JSON.stringify(draft.store) !== liveJSON ? 1 : 0) + Object.keys(draft.added).length + draft.deleted.length;
+
+async function remote(path, { method = "GET", json, body, headers = {} } = {}) {
+  const res = await fetch(HOSTED.api + path, {
+    method,
+    headers: { "X-SOL-Admin": "1", ...(json ? { "Content-Type": "application/json" } : {}), ...headers },
+    body: json ? JSON.stringify(json) : body,
+  });
+  const data = await res.json().catch(() => ({}));
+  if (!res.ok) throw new Error(data.error || `Request failed (${res.status})`);
+  return data;
+}
+
+async function hostedLoad() {
+  live = await remote("/live");
+  liveJSON = JSON.stringify(live.store);
+  let saved = null;
+  try {
+    saved = JSON.parse(localStorage.getItem(DRAFT_KEY) || "null");
+  } catch {
+    /* corrupt backup — start fresh */
+  }
+  const now = Date.now();
+  const recent = Object.fromEntries(Object.entries(saved?.recent || {}).filter(([, r]) => now - r.at < RECENT_MS));
+  if (saved?.base === live.sha) {
+    draft = { ...saved, recent };
+  } else if (saved && (JSON.stringify(saved.store) !== liveJSON || Object.keys(saved.added || {}).length || saved.deleted?.length)) {
+    const keep = confirm(
+      "The live site's catalogue has changed since you made the unpublished edits saved in this browser.\n\n" +
+        "OK — keep my edits (publishing them will replace those other changes)\nCancel — throw my edits away and load the live catalogue",
+    );
+    draft = keep ? { ...saved, base: live.sha, recent } : { ...freshDraft(), recent };
+  } else {
+    draft = { ...freshDraft(), recent };
+  }
+  persistDraft();
+}
+
+/** Resize + convert to JPEG in the browser (max 1600 × 2000, like the local portal). */
+async function toJpeg(file) {
+  let bmp;
+  try {
+    bmp = await createImageBitmap(file, { imageOrientation: "from-image" });
+  } catch {
+    throw new Error(`“${file.name}” isn't an image this browser can read — use JPG, PNG or WebP.`);
+  }
+  const scale = Math.min(1, 1600 / bmp.width, 2000 / bmp.height);
+  const canvas = document.createElement("canvas");
+  canvas.width = Math.round(bmp.width * scale);
+  canvas.height = Math.round(bmp.height * scale);
+  const ctx = canvas.getContext("2d");
+  ctx.fillStyle = "#fff"; // transparent PNGs → white, not black
+  ctx.fillRect(0, 0, canvas.width, canvas.height);
+  ctx.imageSmoothingQuality = "high";
+  ctx.drawImage(bmp, 0, 0, canvas.width, canvas.height);
+  bmp.close();
+  return new Promise((resolve, reject) =>
+    canvas.toBlob((b) => (b ? resolve(b) : reject(new Error("Couldn't convert that photo."))), "image/jpeg", 0.86),
+  );
+}
+
+async function hostedApi(path, { method = "GET", json, body } = {}) {
+  const [route, query = ""] = path.split("?");
+  const key = `${method} ${route}`;
+
+  if (key === "GET /api/store") return clone(draft.store);
+
+  if (key === "PUT /api/store") {
+    validateStore(json);
+    draft.store = clone(json);
+    persistDraft();
+    return { ok: true };
+  }
+
+  if (key === "POST /api/images") {
+    const slug = new URLSearchParams(query).get("slug") || "product";
+    const jpeg = await toJpeg(body);
+    const r = await remote(`/image?slug=${encodeURIComponent(slug)}`, { method: "POST", body: jpeg, headers: { "Content-Type": "image/jpeg" } });
+    draft.added[r.path] = { sha: r.sha, bytes: r.bytes };
+    persistDraft();
+    return { path: r.path };
+  }
+
+  if (key === "POST /api/images/delete") {
+    let deleted = 0;
+    for (const p of json.paths || []) {
+      if (draft.added[p]) delete draft.added[p];
+      else if (p.startsWith("/images/products/") && !draft.deleted.includes(p)) draft.deleted.push(p);
+      else continue;
+      deleted++;
+    }
+    persistDraft();
+    return { deleted };
+  }
+
+  if (key === "GET /api/images/unused") {
+    const { files } = await remote("/images");
+    const used = new Set(draft.store.products.flatMap((p) => p.images));
+    const all = [...files, ...Object.entries(draft.added).map(([p, a]) => ({ path: p, bytes: a.bytes }))];
+    const unused = all.filter((f) => !used.has(f.path) && !draft.deleted.includes(f.path));
+    return { unused: unused.map((f) => f.path), bytes: unused.reduce((n, f) => n + f.bytes, 0) };
+  }
+
+  if (key === "GET /api/git") return { repo: true, hosted: true, branch: "live site", changes: draftChanges(), remote: "github" };
+
+  if (key === "POST /api/publish") {
+    const added = Object.fromEntries(Object.entries(draft.added).map(([p, a]) => [p, a.sha]));
+    const r = await remote("/publish", {
+      method: "POST",
+      json: { store: draft.store, base: draft.base, added, deleted: draft.deleted, message: json?.message },
+    });
+    const at = Date.now();
+    for (const [p, sha] of Object.entries(added)) draft.recent[p] = { sha, at };
+    live = { store: clone(draft.store), sha: r.sha };
+    liveJSON = JSON.stringify(live.store);
+    draft = freshDraft();
+    persistDraft();
+    return r;
+  }
+
+  throw new Error(`Not available in the hosted admin: ${key}`);
+}
+
+function discardDraft() {
+  if (!confirm("Throw away all unpublished edits and go back to what the live site has?")) return;
+  draft = freshDraft();
+  persistDraft();
+  store = clone(draft.store);
+  closeModal();
+  render();
+  refreshGit();
+  toast("Unpublished edits discarded");
+}
+
+/** <img> source for a stored photo path — unpublished photos are previewed from GitHub. */
+function imgSrc(path) {
+  if (!HOSTED || !draft) return path;
+  const sha = draft.added[path]?.sha || draft.recent[path]?.sha;
+  return sha ? `${HOSTED.api}/blob/${sha}` : path;
+}
 
 /* ------------------------------------------------------------------ */
 /*  State                                                              */
@@ -67,6 +242,7 @@ function uniqueSlug(base, reserved = new Set()) {
 }
 
 async function load() {
+  if (HOSTED) await hostedLoad();
   store = await api("/api/store");
   render();
   refreshGit();
@@ -140,8 +316,8 @@ function cardHTML(p) {
     <label class="check" title="Select"><input type="checkbox" ${selected.has(p.slug) ? "checked" : ""} aria-label="Select ${esc(p.name)}"></label>
     <button class="card-open" type="button">
       <div class="thumb">
-        ${front ? `<img class="front" src="${esc(front)}" alt="" loading="lazy">` : `<span class="no-photo">No photo</span>`}
-        ${back ? `<img class="back" src="${esc(back)}" alt="" loading="lazy">` : ""}
+        ${front ? `<img class="front" src="${esc(imgSrc(front))}" alt="" loading="lazy">` : `<span class="no-photo">No photo</span>`}
+        ${back ? `<img class="back" src="${esc(imgSrc(back))}" alt="" loading="lazy">` : ""}
         <div class="badges">
           ${p.draft ? `<span class="badge draft">Draft</span>` : ""}
           ${p.isNew ? `<span class="badge">New</span>` : ""}
@@ -248,7 +424,7 @@ function detectColour(src) {
       resolve({ hex, name: nearestColourName(hex) });
     };
     img.onerror = () => resolve(null);
-    img.src = src;
+    img.src = imgSrc(src);
   });
 }
 
@@ -384,7 +560,7 @@ function photosHTML() {
   return editing.product.images
     .map(
       (src, i) => `<li class="photo" draggable="true" data-i="${i}">
-        <div class="thumb"><img src="${esc(src)}" alt=""></div>
+        <div class="thumb"><img src="${esc(imgSrc(src))}" alt=""></div>
         <div class="label">${labels[i] ?? `Photo ${i + 1}`}
           <span><button type="button" data-move="-1" data-i="${i}" title="Move left">◀</button><button type="button" data-move="1" data-i="${i}" title="Move right">▶</button><button type="button" data-remove="${i}" title="Remove">✕</button></span>
         </div></li>`,
@@ -1078,13 +1254,18 @@ async function openPublish() {
         the catalogue and photos and pushes them, and the host rebuilds the site.</div>`;
     return;
   }
+  const status = g.hosted
+    ? `${g.changes ? `<b>${g.changes}</b> unpublished change(s)` : "Nothing new to publish"} — edits are kept in this browser until you publish.
+       Publishing updates the live site in about 2–4 minutes.`
+    : `Branch <b>${esc(g.branch)}</b> · ${g.changes ? `<b>${g.changes}</b> unpublished change(s) to the catalogue/photos` : "nothing new to publish"}
+      ${g.remote ? "" : "<br>No remote is set — changes will be committed locally only."}`;
   $("#modal-body").innerHTML = `
-    <div class="notice">Branch <b>${esc(g.branch)}</b> · ${g.changes ? `<b>${g.changes}</b> unpublished change(s) to the catalogue/photos` : "nothing new to publish"}
-      ${g.remote ? "" : "<br>No remote is set — changes will be committed locally only."}</div>
+    <div class="notice">${status}</div>
     <label class="field"><span>What changed? <small>(optional)</small></span>
       <input type="text" id="pub-msg" placeholder="e.g. Added 12 new shirts, updated knit prices"></label>
     <pre class="log" id="pub-log" hidden></pre>`;
-  $("#modal-foot").innerHTML = `<button class="btn" data-close>Close</button><button class="btn solid" id="pub-go" ${g.changes ? "" : "disabled"}>Publish now</button>`;
+  $("#modal-foot").innerHTML = `${g.hosted && g.changes ? `<button class="btn ghost danger" id="pub-discard">Discard edits</button>` : ""}<button class="btn" data-close>Close</button><button class="btn solid" id="pub-go" ${g.changes ? "" : "disabled"}>Publish now</button>`;
+  $("#pub-discard")?.addEventListener("click", discardDraft);
   $("#pub-go").addEventListener("click", async () => {
     const btn = $("#pub-go");
     btn.disabled = true;
@@ -1181,6 +1362,16 @@ $("#select-all").addEventListener("change", (e) => {
   }
   render();
 });
+if (HOSTED) {
+  const out = document.createElement("button");
+  out.className = "btn ghost";
+  out.textContent = "Log out";
+  out.addEventListener("click", async () => {
+    await remote("/logout", { method: "POST" }).catch(() => {});
+    location.reload();
+  });
+  $(".top-actions").append(out);
+}
 $("#btn-add").addEventListener("click", () => openEditor(null));
 $("#btn-bulk").addEventListener("click", openBulk);
 $("#btn-sections").addEventListener("click", openSections);

@@ -15,7 +15,7 @@ Goal: an award-calibre site (Awwwards / FWA / CSSDA) that also converts as a sto
 | Smooth scroll | **Lenis** (driven by GSAP's ticker) | Weighted luxury scroll, perfectly synced with ScrollTrigger. |
 | WebGL | **three.js + React Three Fiber + drei** (added in Phase 2, lazy-loaded) | Image-distortion transitions, 3D product viewer, lookbook gallery. |
 | Page transitions | Next.js View Transitions + GSAP curtain | Seamless route changes (product → product, grid → PDP). |
-| Content & catalogue | **Local admin panel** (separate app, runs on the team's machine) | Products, collections, lookbooks and copy are managed locally; the admin writes typed data + optimised images into this repo, then changes ship by pushing (git → deploy). No hosted CMS. |
+| Content & catalogue | **Local admin panel** (separate app, runs on the team's machine) | Products, collections, lookbooks and copy are managed locally; the admin writes typed data + optimised images into this repo, then changes ship by pushing (git → deploy). No hosted CMS. The same panel is also served online at `/admin/<secret>` (password checked on the Worker; Publish commits via the GitHub API) — see `admin/README.md`. |
 | Commerce *(open)* | Payments / checkout provider to be chosen (e.g. Stripe or Razorpay) | Needed only for cart → checkout; catalogue data stays repo-owned. |
 | State | React context (UI) + server components (data); Zustand only if cart complexity demands it | Keep client JS small. |
 | Search | Shopify predictive search → Algolia later if catalogue grows | Instant results overlay. |
@@ -168,6 +168,7 @@ Art direction uses `<picture>` via `next/image`'s `getImageProps` — each devic
 ## 10. Decisions log
 
 - 2026-11-24 — Next.js 16 confirmed. Content managed by a **local admin panel** pushed via git (no hosted CMS).
+- 2026-12-09 — Admin also hosted at `/admin/<64-char secret>`: password + GitHub token are Cloudflare secrets, edits kept in the browser until Publish makes one commit to `main`.
 - 2026-11-24 — Brand mark: S.O.L wordmark redrawn as SVG (`src/components/brand/SolMark.tsx`) from `ASSETS/SOL_LOGO.jpg`.
 - Deferred: higher-resolution / layered hero art (revisit once the site is built).
 

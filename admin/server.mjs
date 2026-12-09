@@ -19,6 +19,7 @@ import { execFile } from "node:child_process";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import sharp from "sharp";
+import { validateStore } from "./validate.mjs";
 
 const PORT = Number(process.env.ADMIN_PORT) || 4300;
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -31,6 +32,7 @@ const MAX_UPLOAD = 40 * 1024 * 1024;
 const TYPES = {
   ".html": "text/html; charset=utf-8",
   ".js": "text/javascript; charset=utf-8",
+  ".mjs": "text/javascript; charset=utf-8",
   ".css": "text/css; charset=utf-8",
   ".json": "application/json",
   ".jpg": "image/jpeg",
@@ -77,35 +79,13 @@ function inside(base, urlPath) {
 
 const readStore = async () => JSON.parse(await readFile(STORE, "utf8"));
 
-function validateStore(store) {
-  if (!store || !Array.isArray(store.categories) || !Array.isArray(store.products) || !Array.isArray(store.palette)) {
-    throw new HttpError(400, "Store must have palette, categories and products.");
-  }
-  const sections = new Set();
-  for (const c of store.categories) {
-    if (!c.slug || !/^[a-z0-9-]+$/.test(c.slug)) throw new HttpError(400, `Bad section id "${c.slug}".`);
-    if (sections.has(c.slug)) throw new HttpError(400, `Duplicate section "${c.slug}".`);
-    if (!["clothing", "footwear", "accessories"].includes(c.department)) throw new HttpError(400, `Bad department for "${c.label}".`);
-    if (!(c.price >= 0)) throw new HttpError(400, `Section "${c.label}" needs a price.`);
-    sections.add(c.slug);
-  }
-  const slugs = new Set();
-  for (const p of store.products) {
-    if (!p.slug || !/^[a-z0-9-]+$/.test(p.slug)) throw new HttpError(400, `Bad product id "${p.slug}".`);
-    if (slugs.has(p.slug)) throw new HttpError(400, `Two products share the id "${p.slug}".`);
-    if (!p.name?.trim()) throw new HttpError(400, `Product "${p.slug}" needs a name.`);
-    if (!sections.has(p.category)) throw new HttpError(400, `"${p.name}" is in a section that doesn't exist.`);
-    if (p.price != null && !(p.price >= 0)) throw new HttpError(400, `"${p.name}" has an invalid price.`);
-    if (!Array.isArray(p.images) || p.images.some((i) => typeof i !== "string" || !i.startsWith("/images/"))) {
-      throw new HttpError(400, `"${p.name}" has an invalid image list.`);
-    }
-    slugs.add(p.slug);
-  }
-}
-
 /** Write via a temp file + rename, so a crash never leaves half a store.json. */
 async function writeStore(store) {
-  validateStore(store);
+  try {
+    validateStore(store);
+  } catch (e) {
+    throw new HttpError(400, e.message);
+  }
   const tmp = STORE + ".tmp";
   await writeFile(tmp, JSON.stringify(store, null, 2) + "\n");
   await rename(tmp, STORE);
@@ -255,7 +235,7 @@ const server = createServer(async (req, res) => {
     const file = url.pathname.startsWith("/images/")
       ? inside(PUBLIC, url.pathname)
       : inside(ADMIN, url.pathname === "/" ? "/index.html" : url.pathname);
-    if (file.endsWith(".mjs") || file.endsWith(".md")) throw new HttpError(404, "Not found.");
+    if (file.endsWith("server.mjs") || file.endsWith(".md")) throw new HttpError(404, "Not found.");
     const body = await readFile(file).catch(() => {
       throw new HttpError(404, "Not found.");
     });

@@ -222,6 +222,9 @@ input[type="color"] {
   display: flex;
   gap: 8px;
 }
+#btn-publish {
+  margin-left: -12px; /* sits beside the other actions (the bar's gap is wider) */
+}
 .publish .dot {
   width: 8px;
   height: 8px;
@@ -807,22 +810,284 @@ main {
   }
 }
 
+/* Tablet & phone ------------------------------------------------------ */
 @media (max-width: 900px) {
   .layout {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr); /* never wider than the screen */
+    min-height: 0;
   }
+  .side,
+  .side nav,
+  .side-tools {
+    min-width: 0;
+  }
+  /* Sidebar → a sticky strip of swipeable section chips. */
   .side {
-    position: static;
+    position: sticky;
+    top: 0;
+    z-index: 15;
     height: auto;
+    overflow: visible;
+    padding: 10px 0;
+    gap: 8px;
     border-right: 0;
     border-bottom: 1px solid var(--line);
   }
+  .side nav,
+  .side-tools {
+    display: flex;
+    gap: 6px;
+    overflow-x: auto;
+    padding: 0 16px;
+    scrollbar-width: none;
+    -webkit-overflow-scrolling: touch;
+  }
+  .side nav::-webkit-scrollbar,
+  .side-tools::-webkit-scrollbar {
+    display: none;
+  }
+  .side h3 {
+    flex: none;
+    align-self: center;
+    margin: 0 2px 0 8px;
+    font-size: 9.5px;
+  }
+  .side nav a {
+    flex: none;
+    gap: 6px;
+    padding: 0 12px;
+    height: 36px;
+    border: 1px solid var(--line);
+    white-space: nowrap;
+  }
+  .side nav a.active {
+    border-color: var(--ink);
+  }
+  .side-tools {
+    margin: 0;
+  }
+  .side-tools .btn {
+    flex: none;
+    border-color: var(--line);
+  }
   .top {
-    flex-wrap: wrap;
-    height: auto;
-    padding: 12px 16px;
+    position: static;
+  }
+  main {
+    padding: 18px 16px 80px;
   }
   .modal {
     inset: 0;
+  }
+  /* Small dialogs (Publish, Sections) rise from the bottom like a sheet. */
+  .modal.narrow {
+    inset: auto 0 0 0;
+    max-height: 92dvh;
+  }
+  /* Wide tables scroll sideways instead of squashing. */
+  .modal-body {
+    overflow-x: auto;
+  }
+  .review {
+    min-width: 760px;
+  }
+
+}
+
+@media (max-width: 700px) {
+  /* Top bar: brand + Publish / search / the other actions as equal buttons. */
+  .top {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 10px 6px;
+    height: auto;
+    padding: 12px 16px;
+  }
+  .brand {
+    grid-row: 1;
+    grid-column: 1 / 4;
+    align-self: center;
+  }
+  #btn-publish {
+    grid-row: 1;
+    grid-column: 4;
+    margin: 0;
+    height: 40px;
+    padding: 0 8px;
+  }
+  .search {
+    grid-row: 2;
+    grid-column: 1 / -1;
+    max-width: none;
+  }
+  .top-actions {
+    display: contents;
+  }
+  .top-actions .btn {
+    height: 40px;
+    padding: 0 4px;
+    border-color: var(--line);
+    font-size: 12px;
+    line-height: 1.15;
+    white-space: normal;
+    text-align: center;
+  }
+  .toolbar {
+    flex-wrap: wrap;
+    align-items: flex-start;
+    gap: 10px;
+  }
+  .toolbar h1 {
+    font-size: 21px;
+  }
+  .tools {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .grid {
+    grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));
+    gap: 18px 10px;
+  }
+  /* Bulk actions dock to the bottom of the screen. */
+  .bulkbar {
+    position: fixed;
+    inset: auto 0 0 0;
+    z-index: 30;
+    margin: 0;
+    max-height: 55vh;
+    overflow-y: auto;
+    padding: 12px 16px 16px;
+    gap: 10px;
+    box-shadow: 0 -8px 24px rgb(0 0 0 / 0.18);
+  }
+  .bulkbar strong {
+    flex-basis: 100%;
+  }
+  .bulkbar .group {
+    flex: 1 1 100%;
+  }
+  .bulkbar .group > input,
+  .bulkbar .group > select {
+    flex: 1;
+    width: auto;
+    min-width: 0;
+  }
+  main:has(.bulkbar:not([hidden])) {
+    padding-bottom: 260px;
+  }
+  .toast {
+    bottom: 16px;
+    max-width: calc(100vw - 32px);
+    text-align: center;
+  }
+  /* Editor & dialogs */
+  .drawer {
+    width: 100vw;
+  }
+  .drawer-head {
+    padding: 12px 16px;
+  }
+  .drawer-body,
+  .modal-body {
+    padding: 16px;
+  }
+  .grid2 {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    flex-wrap: wrap;
+  }
+  .drawer-foot {
+    flex-wrap: wrap;
+    padding: 12px 16px;
+  }
+  .drawer-foot > .btn {
+    flex: 1 1 0;
+  }
+  .drawer-foot .left {
+    order: 3;
+    flex-basis: 100%;
+    margin: 0;
+  }
+  .drawer-foot .left > .btn {
+    flex: 1;
+  }
+  .drawer-foot .left:not(:has(*)) {
+    display: none;
+  }
+  .drawer-foot .progress {
+    flex-basis: 100%;
+  }
+  /* Sections list: name, price and buttons only (department and count are in the editor). */
+  .sections-table th:nth-child(2),
+  .sections-table td:nth-child(2),
+  .sections-table th:nth-child(4),
+  .sections-table td:nth-child(4),
+  .sections-table td small {
+    display: none;
+  }
+  .sections-table td:last-child {
+    text-align: right;
+  }
+  .photos {
+    grid-template-columns: repeat(auto-fill, minmax(100px, 1fr));
+  }
+  .photo .label {
+    flex-wrap: wrap;
+  }
+  .photo .label span {
+    display: flex;
+    width: 100%;
+    justify-content: space-between;
+  }
+  .drop.big {
+    padding: 36px 16px;
+  }
+  /* 16px stops iPhones zooming in when a field is tapped. */
+  input[type="text"],
+  input[type="number"],
+  input[type="search"],
+  select,
+  textarea {
+    font-size: 16px;
+    height: 42px;
+  }
+  textarea {
+    height: auto;
+  }
+}
+
+/* Touch screens: no hover, so show checkboxes and enlarge small controls. */
+@media (hover: none), (pointer: coarse) {
+  .card .check {
+    opacity: 1;
+    width: 32px;
+    height: 32px;
+  }
+  .card .check input {
+    width: 18px;
+    height: 18px;
+  }
+  .btn.small {
+    height: 38px;
+    padding: 0 14px;
+  }
+  .icon-btn {
+    width: 44px;
+    height: 44px;
+  }
+  .photo .label button {
+    padding: 6px 8px;
+    font-size: 14px;
+  }
+  .photo .thumb {
+    cursor: default;
+  }
+  .card-open:hover .thumb img.front:not(:only-of-type) {
+    opacity: 1;
+    transform: none;
+  }
+  .card-open:hover .thumb img.back {
+    opacity: 0;
   }
 }

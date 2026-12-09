@@ -306,6 +306,12 @@ function renderSidebar() {
     html += cats.map((c) => link(c.slug, c.label, count((p) => p.category === c.slug))).join("");
   }
   $("#sections").innerHTML = html;
+  // On phones the sections are a sideways strip — keep the chosen one in view.
+  if (matchMedia("(max-width: 900px)").matches) {
+    const active = $("#sections a.active");
+    const nav = $("#sections");
+    if (active) nav.scrollLeft = active.offsetLeft - (nav.clientWidth - active.offsetWidth) / 2;
+  }
 }
 
 function cardHTML(p) {

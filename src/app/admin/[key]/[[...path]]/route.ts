@@ -73,7 +73,7 @@ function loginHtml(base: string) {
   form{width:min(360px,90vw);background:#fff;border:1px solid #e4e2dd;padding:32px}
   h1{margin:0 0 4px;font-size:20px;letter-spacing:.08em}h1 span{font-weight:400;color:#777}
   p{margin:0 0 20px;color:#777;font-size:13px}
-  input{width:100%;padding:11px 12px;border:1px solid #cfccc5;font:inherit;margin-bottom:12px}
+  input{width:100%;padding:11px 12px;border:1px solid #cfccc5;font:inherit;font-size:16px;margin-bottom:12px}
   button{width:100%;padding:12px;border:0;background:#141414;color:#fff;font:inherit;letter-spacing:.06em;cursor:pointer}
   button:disabled{opacity:.6}.err{color:#b3261e;font-size:13px;min-height:20px;margin:10px 0 0}
 </style></head>

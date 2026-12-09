@@ -4299,15 +4299,11 @@
       "slug": "leather-weekender-bag",
       "name": "Leather Weekender Bag",
       "category": "bags",
-      "price": 9990,
+      "price": 1999,
       "colours": [
         {
           "name": "Black",
           "hex": "#141414"
-        },
-        {
-          "name": "Chocolate",
-          "hex": "#4a3226"
         }
       ],
       "sizes": [
